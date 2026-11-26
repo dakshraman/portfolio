@@ -59,7 +59,7 @@ export default function ThemeToggle() {
       onClick={toggleTheme}
       aria-label={`Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`}
       title={`Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`}
-      className="relative w-9 h-9 rounded-full flex items-center justify-center border border-[var(--card-border)] bg-[var(--card-bg)] hover:border-[var(--accent)] text-[var(--fg-page)] transition-all cursor-pointer shadow-xs hover:scale-105 active:scale-95"
+      className="relative w-9 h-9 rounded-full flex items-center justify-center border border-[var(--card-border)] bg-[var(--card-bg)] hover:border-[var(--accent)] text-[var(--fg-page)] transition-colors cursor-pointer shadow-xs hover:scale-105 active:scale-95"
     >
       {theme === 'dark' ? (
         <Sun className="w-4 h-4 text-amber-400 transition-transform hover:rotate-45" />

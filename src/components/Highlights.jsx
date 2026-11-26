@@ -1,28 +1,22 @@
 'use client';
 
-import { 
-  ArrowUpRight, 
-  ExternalLink, 
-  Check 
-} from 'lucide-react';
-import { GithubIcon } from './Icons';
+import { ArrowUpRight, ExternalLink, Check, Lock } from 'lucide-react';
 
 function LiveBrowserFrame({ url, title }) {
   return (
-    <div className="rounded-2xl border border-[var(--card-border)] bg-[var(--card-bg)] shadow-2xl overflow-hidden flex flex-col group/browser">
-      {/* Browser Chrome Header */}
-      <div className="px-3 sm:px-4 py-2 sm:py-3 bg-[var(--muted-bg)] border-b border-[var(--subtle-border)] flex items-center justify-between gap-2 sm:gap-3">
-        {/* macOS Traffic Lights */}
-        <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
-          <span className="w-2.5 h-2.5 sm:w-3 sm:h-3 rounded-full bg-[#ff5f56]/90 border border-[#e0443e]" />
-          <span className="w-2.5 h-2.5 sm:w-3 sm:h-3 rounded-full bg-[#ffbd2e]/90 border border-[#dea123]" />
-          <span className="w-2.5 h-2.5 sm:w-3 sm:h-3 rounded-full bg-[#27c93f]/90 border border-[#1aab29]" />
+    <div className="sheet overflow-hidden flex flex-col group/browser">
+      {/* Editorial Frame Header */}
+      <div className="px-3.5 py-2.5 bg-[var(--color-paper-2)] border-b border-[var(--color-rule)] flex items-center justify-between gap-3 text-xs">
+        {/* Architectural Register Marks */}
+        <div className="flex items-center gap-1.5 shrink-0 text-[var(--color-muted)] text-[11px]">
+          <span className="w-2 h-2 rounded-full border border-[var(--color-muted)]" />
+          <span className="hidden sm:inline">live preview</span>
         </div>
 
         {/* Address Bar */}
-        <div className="flex-1 max-w-md mx-auto flex items-center gap-1.5 sm:gap-2 px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-lg bg-[var(--card-bg)] border border-[var(--subtle-border)] text-[11px] sm:text-xs font-mono text-[var(--muted-fg)] truncate">
-          <span className="text-emerald-500 font-bold text-[10px]">🔒</span>
-          <span className="truncate text-[var(--fg-page)]">{url}</span>
+        <div className="flex-1 max-w-sm mx-auto flex items-center gap-2 px-2.5 py-1 rounded-[2px] bg-[var(--color-paper)] border border-[var(--color-rule)] text-xs text-[var(--color-muted)] truncate">
+          <Lock className="w-3 h-3 text-[var(--color-accent)] shrink-0" aria-hidden="true" />
+          <span className="truncate text-[var(--color-ink)]">{url}</span>
         </div>
 
         {/* External Link Action */}
@@ -30,15 +24,15 @@ function LiveBrowserFrame({ url, title }) {
           href={url}
           target="_blank"
           rel="noopener noreferrer"
-          className="shrink-0 p-1.5 rounded-lg hover:bg-[var(--card-bg)] text-[var(--muted-fg)] hover:text-[var(--fg-page)] transition-colors"
+          className="shrink-0 p-1 text-[var(--color-muted)] hover:text-[var(--color-ink)] transition-colors focus-visible:outline-2 focus-visible:outline-[var(--color-focus)]"
           title={`Open ${title} in new tab`}
         >
-          <ExternalLink className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
+          <ExternalLink className="w-3.5 h-3.5" aria-label={`Open ${title} in new tab`} />
         </a>
       </div>
 
       {/* Live Site Container */}
-      <div className="relative w-full h-[260px] sm:h-[440px] lg:h-[560px] bg-[var(--card-bg)]">
+      <div className="relative w-full h-[280px] sm:h-[420px] lg:h-[500px] bg-[var(--color-paper)]">
         <iframe
           src={url}
           title={title}
@@ -47,17 +41,17 @@ function LiveBrowserFrame({ url, title }) {
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
         />
 
-        {/* Mobile Touch Overlay - Prevents iframe scrolling lock while allowing direct tap to open */}
-        <div className="absolute inset-x-0 bottom-0 sm:hidden p-2.5 bg-gradient-to-t from-black/80 via-black/40 to-transparent flex items-center justify-between pointer-events-auto">
-          <span className="text-[11px] font-mono text-white/90 truncate mr-2">Live Demo Sandbox</span>
+        {/* Mobile Touch Overlay */}
+        <div className="absolute inset-x-0 bottom-0 sm:hidden p-3 bg-gradient-to-t from-black/80 via-black/40 to-transparent flex items-center justify-between pointer-events-auto">
+          <span className="text-xs text-white truncate mr-2">Interactive demo</span>
           <a
             href={url}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[var(--accent)] text-white text-xs font-semibold shadow-md shrink-0 active:scale-95 transition-transform"
+            className="inline-flex items-center gap-1.5 px-3 py-1 rounded-[3px] bg-[var(--color-accent)] text-[var(--color-accent-ink)] text-xs font-medium shadow-xs"
           >
-            <span>Open Live</span>
-            <ExternalLink className="w-3 h-3" />
+            <span>Open</span>
+            <ExternalLink className="w-3 h-3" aria-hidden="true" />
           </a>
         </div>
       </div>
@@ -67,377 +61,338 @@ function LiveBrowserFrame({ url, title }) {
 
 export default function Highlights() {
   return (
-    <section id="highlights" className="py-20 md:py-32 relative">
-      <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 relative z-10">
+    <section id="highlights" className="py-20 md:py-32 relative border-t border-[var(--color-rule)]">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 relative z-10">
+        
         {/* Section Header */}
-        <div className="max-w-4xl mb-16 md:mb-24">
-          <div className="section-label">
-            Featured Flagships
-          </div>
-          <h2 className="text-3xl sm:text-5xl font-bold tracking-tight text-[var(--fg-page)] leading-tight mb-5">
-            Engineered for scale, speed, and real-world impact.
+        <div className="max-w-3xl mb-16 md:mb-20">
+          <p className="text-xs font-medium text-[var(--color-accent)] mb-3">
+            Selected Software
+          </p>
+          <h2 className="font-display text-3xl sm:text-5xl font-normal text-[var(--color-ink)] leading-tight mb-4">
+            Four production systems engineered from concept to deployment.
           </h2>
-          <p className="text-base sm:text-lg text-[var(--muted-fg)] leading-relaxed max-w-3xl font-normal">
-            Deep architectural breakdowns of four production systems engineered end-to-end — spanning high-concurrency cloud control panels, hyper-local Flutter mobile apps, modular TypeScript tooling, and campus enterprise ERPs.
+          <p className="text-base text-[var(--color-ink-2)] leading-relaxed">
+            Architectural breakdowns of production systems: compiled Go daemons, hyper-local Flutter mobile marketplaces, zero-dependency TypeScript tooling, and campus enterprise ERPs.
           </p>
         </div>
 
         {/* Flagship Showcases Stack */}
-        <div className="space-y-16 md:space-y-28">
+        <div className="space-y-16 md:space-y-24">
 
-          {/* ========================================================
-              FLAGSHIP 01: CloudDeck (Cloud & DevOps)
-              ======================================================== */}
-          <div className="bento-card p-6 sm:p-8 lg:p-10 border border-[var(--card-border)] relative overflow-hidden group">
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-              {/* Content Column */}
-              <div className="lg:col-span-6 space-y-6">
-                <div className="flex flex-wrap items-center gap-2.5">
-                  <span className="text-xs font-mono font-bold tracking-wider px-3 py-1 rounded-full bg-[var(--accent)]/10 text-[var(--accent)] border border-[var(--accent)]/20">
-                    FLAGSHIP #01 &bull; CLOUD &amp; DEVOPS
-                  </span>
-                  <span className="inline-flex items-center gap-1.5 text-[11px] font-mono text-emerald-500 bg-emerald-500/10 px-2.5 py-1 rounded-full border border-emerald-500/20">
-                    <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
-                    Live Production Release
-                  </span>
-                </div>
-
+          {/* FLAGSHIP 01: CloudDeck */}
+          <article className="sheet crop p-6 sm:p-8 lg:p-10">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+              
+              <div className="lg:col-span-5 space-y-5">
                 <div>
-                  <h3 className="text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight text-[var(--fg-page)] mb-3">
-                    CloudDeck — Open-Source Cloud Hosting Control Panel
+                  <span className="text-xs font-medium text-[var(--color-accent)]">
+                    01 / Cloud Infrastructure &amp; DevOps
+                  </span>
+                  <h3 className="font-display text-2xl sm:text-3xl font-normal text-[var(--color-ink)] mt-1 mb-2">
+                    CloudDeck: Linux Hosting Control Panel
                   </h3>
-                  <p className="text-sm sm:text-base text-[var(--muted-fg)] leading-relaxed">
-                    Traditional control panels consume over 1GB idle RAM before handling any traffic. CloudDeck was engineered with a Go daemon and Next.js frontend to idle under <strong className="text-[var(--fg-page)]">50MB RAM</strong>{' '}while managing multi-PHP (8.1–8.4), automated Let&apos;s Encrypt TLS, MariaDB, Postfix/Dovecot email, and PowerDNS.
+                  <p className="text-sm text-[var(--color-ink-2)] leading-relaxed">
+                    Traditional server control panels consume over 1GB idle RAM before handling traffic. CloudDeck combines a compiled Go background daemon with a Next.js interface to idle under 50MB RAM while orchestrating multi-PHP sockets, automated Let&apos;s Encrypt TLS, MariaDB, and PowerDNS.
                   </p>
                 </div>
 
-                {/* Technical Highlights Checklist */}
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs font-mono text-[var(--fg-page)]">
-                  <div className="flex items-center gap-2 bg-[var(--muted-bg)] px-3 py-2 rounded-xl border border-[var(--subtle-border)]">
-                    <Check className="w-3.5 h-3.5 text-[var(--accent)] shrink-0" />
-                    <span>Multi-PHP 8.1–8.4 Sockets</span>
+                {/* Technical Points */}
+                <div className="space-y-2 text-xs text-[var(--color-ink)]">
+                  <div className="flex items-center gap-2">
+                    <Check className="w-3.5 h-3.5 text-[var(--color-accent)] shrink-0" aria-hidden="true" />
+                    <span>Compiled Go background daemon idling under 50MB</span>
                   </div>
-                  <div className="flex items-center gap-2 bg-[var(--muted-bg)] px-3 py-2 rounded-xl border border-[var(--subtle-border)]">
-                    <Check className="w-3.5 h-3.5 text-[var(--accent)] shrink-0" />
-                    <span>1-Click Automated SSL/TLS</span>
+                  <div className="flex items-center gap-2">
+                    <Check className="w-3.5 h-3.5 text-[var(--color-accent)] shrink-0" aria-hidden="true" />
+                    <span>Automated Let&apos;s Encrypt TLS certificate provisioning</span>
                   </div>
-                  <div className="flex items-center gap-2 bg-[var(--muted-bg)] px-3 py-2 rounded-xl border border-[var(--subtle-border)]">
-                    <Check className="w-3.5 h-3.5 text-[var(--accent)] shrink-0" />
-                    <span>Polyglot: Go, Node, Python</span>
-                  </div>
-                  <div className="flex items-center gap-2 bg-[var(--muted-bg)] px-3 py-2 rounded-xl border border-[var(--subtle-border)]">
-                    <Check className="w-3.5 h-3.5 text-[var(--accent)] shrink-0" />
-                    <span>PowerDNS + Postfix/Dovecot</span>
+                  <div className="flex items-center gap-2">
+                    <Check className="w-3.5 h-3.5 text-[var(--color-accent)] shrink-0" aria-hidden="true" />
+                    <span>Isolated multi-PHP FPM sockets (8.1 through 8.4)</span>
                   </div>
                 </div>
 
-                {/* Performance Metrics Bento Row */}
-                <div className="grid grid-cols-3 gap-2 sm:gap-3 pt-2">
-                  <div className="p-2.5 sm:p-3.5 rounded-xl sm:rounded-2xl bg-[var(--muted-bg)] border border-[var(--subtle-border)] text-center sm:text-left">
-                    <div className="text-base sm:text-2xl font-bold text-[var(--accent)] font-mono">&lt; 50 MB</div>
-                    <div className="text-[10px] sm:text-[11px] font-mono text-[var(--muted-fg)] mt-0.5 truncate">Idle Memory</div>
+                {/* Metrics */}
+                <div className="grid grid-cols-3 gap-3 pt-2 border-t border-[var(--color-rule)]">
+                  <div>
+                    <div className="text-xl font-medium text-[var(--color-accent)] tabular-nums">&lt; 50 MB</div>
+                    <div className="text-xs text-[var(--color-muted)]">Idle RAM</div>
                   </div>
-                  <div className="p-2.5 sm:p-3.5 rounded-xl sm:rounded-2xl bg-[var(--muted-bg)] border border-[var(--subtle-border)] text-center sm:text-left">
-                    <div className="text-base sm:text-2xl font-bold text-[var(--fg-page)] font-mono">Multi-PHP</div>
-                    <div className="text-[10px] sm:text-[11px] font-mono text-[var(--muted-fg)] mt-0.5 truncate">8.1 to 8.4</div>
+                  <div>
+                    <div className="text-xl font-medium text-[var(--color-ink)] tabular-nums">Multi-PHP</div>
+                    <div className="text-xs text-[var(--color-muted)]">FPM Sockets</div>
                   </div>
-                  <div className="p-2.5 sm:p-3.5 rounded-xl sm:rounded-2xl bg-[var(--muted-bg)] border border-[var(--subtle-border)] text-center sm:text-left">
-                    <div className="text-base sm:text-2xl font-bold text-emerald-500 font-mono">100%</div>
-                    <div className="text-[10px] sm:text-[11px] font-mono text-[var(--muted-fg)] mt-0.5 truncate">Open Source</div>
+                  <div>
+                    <div className="text-xl font-medium text-[var(--color-ink)] tabular-nums">Open</div>
+                    <div className="text-xs text-[var(--color-muted)]">Source</div>
                   </div>
                 </div>
 
-                {/* CTAs */}
-                <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-2">
+                {/* Actions */}
+                <div className="pt-2 flex flex-wrap items-center gap-3">
                   <a
                     href="https://clouddeck.dakshraman.in"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="btn-primary w-full sm:w-auto"
+                    className="btn-primary"
                   >
-                    <span>Launch CloudDeck Demo</span>
-                    <ArrowUpRight className="w-4 h-4" />
+                    <span>Visit live platform</span>
+                    <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
                   </a>
-
                   <a
                     href="https://github.com/dakshraman/clouddeck"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="btn-ghost w-full sm:w-auto"
+                    className="btn-ghost"
                   >
-                    <GithubIcon className="w-4 h-4" />
-                    <span>Source Repository</span>
+                    <span>GitHub repository</span>
+                    <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
                   </a>
                 </div>
               </div>
 
-              {/* Live Site Preview Column */}
-              <div className="lg:col-span-6">
+              {/* Preview */}
+              <div className="lg:col-span-7">
                 <LiveBrowserFrame 
                   url="https://clouddeck.dakshraman.in" 
-                  title="CloudDeck Control Panel"
+                  title="CloudDeck Control Panel Demo"
                 />
               </div>
+
             </div>
-          </div>
+          </article>
 
 
-          {/* ========================================================
-              FLAGSHIP 02: Borrow Nearby (Flutter & Laravel Mobile Platform)
-              ======================================================== */}
-          <div className="bento-card p-6 sm:p-8 lg:p-10 border border-[var(--card-border)] relative overflow-hidden group">
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-              {/* Live Site Preview (Order 2 on mobile, Order 1 on lg) */}
-              <div className="lg:col-span-6 order-2 lg:order-1">
+          {/* FLAGSHIP 02: Borrow Nearby */}
+          <article className="sheet crop p-6 sm:p-8 lg:p-10">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+              
+              <div className="lg:col-span-7 order-2 lg:order-1">
                 <LiveBrowserFrame 
                   url="https://borrownearby.in" 
-                  title="Borrow Nearby Platform"
+                  title="Borrow Nearby Mobile Marketplace"
                 />
               </div>
 
-              {/* Content Column (Order 1 on mobile, Order 2 on lg) */}
-              <div className="lg:col-span-6 space-y-6 order-1 lg:order-2">
-                <div className="flex flex-wrap items-center gap-2.5">
-                  <span className="text-xs font-mono font-bold tracking-wider px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-500 border border-emerald-500/20">
-                    FLAGSHIP #02 &bull; MOBILE APP &amp; REST API
-                  </span>
-                  <span className="inline-flex items-center gap-1.5 text-[11px] font-mono text-[var(--muted-fg)] bg-[var(--muted-bg)] px-2.5 py-1 rounded-full border border-[var(--subtle-border)]">
-                    Flutter iOS/Android + Laravel
-                  </span>
-                </div>
-
+              <div className="lg:col-span-5 space-y-5 order-1 lg:order-2">
                 <div>
-                  <h3 className="text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight text-[var(--fg-page)] mb-3">
-                    Borrow Nearby — Hyperlocal Peer-to-Peer Mobile Marketplace
+                  <span className="text-xs font-medium text-[var(--color-accent)]">
+                    02 / Mobile Application &amp; Spatial Database
+                  </span>
+                  <h3 className="font-display text-2xl sm:text-3xl font-normal text-[var(--color-ink)] mt-1 mb-2">
+                    Borrow Nearby: Peer-to-Peer Marketplace
                   </h3>
-                  <p className="text-sm sm:text-base text-[var(--muted-fg)] leading-relaxed">
-                    A live location-based community sharing platform deployed to production on iOS and Android. Built from concept to app store release, allowing neighbors to discover, lend, and borrow items with sub-50ms spatial queries, WebSocket real-time chat, and escrow protections.
+                  <p className="text-sm text-[var(--color-ink-2)] leading-relaxed">
+                    A hyper-local equipment sharing ecosystem built on Flutter and Laravel. Features sub-50ms geospatial query execution using PostgreSQL PostGIS, real-time WebSocket negotiation, and offline-first state synchronization.
                   </p>
                 </div>
 
-                {/* Technical Highlights Checklist */}
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs font-mono text-[var(--fg-page)]">
-                  <div className="flex items-center gap-2 bg-[var(--muted-bg)] px-3 py-2 rounded-xl border border-[var(--subtle-border)]">
-                    <Check className="w-3.5 h-3.5 text-emerald-500 shrink-0" />
-                    <span>Cross-Platform Flutter Build</span>
+                <div className="space-y-2 text-xs text-[var(--color-ink)]">
+                  <div className="flex items-center gap-2">
+                    <Check className="w-3.5 h-3.5 text-[var(--color-accent)] shrink-0" aria-hidden="true" />
+                    <span>PostGIS spatial indexing with sub-50ms radius resolution</span>
                   </div>
-                  <div className="flex items-center gap-2 bg-[var(--muted-bg)] px-3 py-2 rounded-xl border border-[var(--subtle-border)]">
-                    <Check className="w-3.5 h-3.5 text-emerald-500 shrink-0" />
-                    <span>PostGIS Spatial Querying</span>
+                  <div className="flex items-center gap-2">
+                    <Check className="w-3.5 h-3.5 text-[var(--color-accent)] shrink-0" aria-hidden="true" />
+                    <span>Real-time WebSocket chat and delivery escrow updates</span>
                   </div>
-                  <div className="flex items-center gap-2 bg-[var(--muted-bg)] px-3 py-2 rounded-xl border border-[var(--subtle-border)]">
-                    <Check className="w-3.5 h-3.5 text-emerald-500 shrink-0" />
-                    <span>Encrypted In-App Chat</span>
-                  </div>
-                  <div className="flex items-center gap-2 bg-[var(--muted-bg)] px-3 py-2 rounded-xl border border-[var(--subtle-border)]">
-                    <Check className="w-3.5 h-3.5 text-emerald-500 shrink-0" />
-                    <span>Offline-First SQLite Caching</span>
+                  <div className="flex items-center gap-2">
+                    <Check className="w-3.5 h-3.5 text-[var(--color-accent)] shrink-0" aria-hidden="true" />
+                    <span>Cross-platform Flutter codebase shipped to iOS &amp; Android</span>
                   </div>
                 </div>
 
-                {/* Performance Metrics Bento Row */}
-                <div className="grid grid-cols-3 gap-2 sm:gap-3 pt-2">
-                  <div className="p-2.5 sm:p-3.5 rounded-xl sm:rounded-2xl bg-[var(--muted-bg)] border border-[var(--subtle-border)] text-center sm:text-left">
-                    <div className="text-base sm:text-2xl font-bold text-emerald-500 font-mono">&lt; 50 ms</div>
-                    <div className="text-[10px] sm:text-[11px] font-mono text-[var(--muted-fg)] mt-0.5 truncate">Spatial Latency</div>
+                <div className="grid grid-cols-3 gap-3 pt-2 border-t border-[var(--color-rule)]">
+                  <div>
+                    <div className="text-xl font-medium text-[var(--color-accent)] tabular-nums">&lt; 50ms</div>
+                    <div className="text-xs text-[var(--color-muted)]">Spatial queries</div>
                   </div>
-                  <div className="p-2.5 sm:p-3.5 rounded-xl sm:rounded-2xl bg-[var(--muted-bg)] border border-[var(--subtle-border)] text-center sm:text-left">
-                    <div className="text-base sm:text-2xl font-bold text-[var(--fg-page)] font-mono">60 FPS</div>
-                    <div className="text-[10px] sm:text-[11px] font-mono text-[var(--muted-fg)] mt-0.5 truncate">Native UI Feel</div>
+                  <div>
+                    <div className="text-xl font-medium text-[var(--color-ink)] tabular-nums">2 Apps</div>
+                    <div className="text-xs text-[var(--color-muted)]">iOS &amp; Android</div>
                   </div>
-                  <div className="p-2.5 sm:p-3.5 rounded-xl sm:rounded-2xl bg-[var(--muted-bg)] border border-[var(--subtle-border)] text-center sm:text-left">
-                    <div className="text-base sm:text-2xl font-bold text-[var(--accent)] font-mono">iOS &amp; Android</div>
-                    <div className="text-[10px] sm:text-[11px] font-mono text-[var(--muted-fg)] mt-0.5 truncate">One Codebase</div>
+                  <div>
+                    <div className="text-xl font-medium text-[var(--color-ink)] tabular-nums">Live</div>
+                    <div className="text-xs text-[var(--color-muted)]">Production</div>
                   </div>
                 </div>
 
-                {/* CTAs */}
-                <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-2">
+                <div className="pt-2 flex flex-wrap items-center gap-3">
                   <a
                     href="https://borrownearby.in"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="btn-primary w-full sm:w-auto"
+                    className="btn-primary"
                   >
-                    <span>Visit Live Platform</span>
-                    <ArrowUpRight className="w-4 h-4" />
+                    <span>Visit live platform</span>
+                    <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
                   </a>
                 </div>
               </div>
+
             </div>
-          </div>
+          </article>
 
 
-          {/* ========================================================
-              FLAGSHIP 03: Devkit (Developer Tools & SDK)
-              ======================================================== */}
-          <div className="bento-card p-6 sm:p-8 lg:p-10 border border-[var(--card-border)] relative overflow-hidden group">
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-              {/* Content Column */}
-              <div className="lg:col-span-6 space-y-6">
-                <div className="flex flex-wrap items-center gap-2.5">
-                  <span className="text-xs font-mono font-bold tracking-wider px-3 py-1 rounded-full bg-purple-500/10 text-purple-500 border border-purple-500/20">
-                    FLAGSHIP #03 &bull; DEVELOPER TOOLKIT &amp; SDK
-                  </span>
-                  <span className="inline-flex items-center gap-1.5 text-[11px] font-mono text-[var(--muted-fg)] bg-[var(--muted-bg)] px-2.5 py-1 rounded-full border border-[var(--subtle-border)]">
-                    TypeScript &bull; Dual ESM/CJS
-                  </span>
-                </div>
-
+          {/* FLAGSHIP 03: Devkit */}
+          <article className="sheet crop p-6 sm:p-8 lg:p-10">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+              
+              <div className="lg:col-span-5 space-y-5">
                 <div>
-                  <h3 className="text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight text-[var(--fg-page)] mb-3">
-                    Devkit — Zero-Dependency TypeScript Utility Toolkit
+                  <span className="text-xs font-medium text-[var(--color-accent)]">
+                    03 / Developer Tooling &amp; Runtime SDK
+                  </span>
+                  <h3 className="font-display text-2xl sm:text-3xl font-normal text-[var(--color-ink)] mt-1 mb-2">
+                    Devkit: Zero-Dependency TypeScript Toolkit
                   </h3>
-                  <p className="text-sm sm:text-base text-[var(--muted-fg)] leading-relaxed">
-                    Eliminating boilerplate across full-stack repositories. Devkit packages battle-tested, zero-external-dependency utilities for cryptographically secure tokens, strict payload validation, API contract generators, and standardized logging with 100% strict typing.
+                  <p className="text-sm text-[var(--color-ink-2)] leading-relaxed">
+                    Designed to eliminate repetitive boilerplate in full-stack applications. Devkit packages tree-shakeable, zero-external-dependency utilities for cryptographically secure token generation, schema validation, and typed HTTP contracts across Node, Bun, and Cloudflare Workers.
                   </p>
                 </div>
 
-                {/* Technical Highlights Checklist */}
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs font-mono text-[var(--fg-page)]">
-                  <div className="flex items-center gap-2 bg-[var(--muted-bg)] px-3 py-2 rounded-xl border border-[var(--subtle-border)]">
-                    <Check className="w-3.5 h-3.5 text-purple-500 shrink-0" />
-                    <span>0 External Dependencies</span>
+                <div className="space-y-2 text-xs text-[var(--color-ink)]">
+                  <div className="flex items-center gap-2">
+                    <Check className="w-3.5 h-3.5 text-[var(--color-accent)] shrink-0" aria-hidden="true" />
+                    <span>Zero external dependencies with 100% strict type safety</span>
                   </div>
-                  <div className="flex items-center gap-2 bg-[var(--muted-bg)] px-3 py-2 rounded-xl border border-[var(--subtle-border)]">
-                    <Check className="w-3.5 h-3.5 text-purple-500 shrink-0" />
-                    <span>Tree-Shakeable Bundles</span>
+                  <div className="flex items-center gap-2">
+                    <Check className="w-3.5 h-3.5 text-[var(--color-accent)] shrink-0" aria-hidden="true" />
+                    <span>1.4KB gzipped universal bundle for Node, Bun, and Workers</span>
                   </div>
-                  <div className="flex items-center gap-2 bg-[var(--muted-bg)] px-3 py-2 rounded-xl border border-[var(--subtle-border)]">
-                    <Check className="w-3.5 h-3.5 text-purple-500 shrink-0" />
-                    <span>Universal: Node, Bun, Workers</span>
-                  </div>
-                  <div className="flex items-center gap-2 bg-[var(--muted-bg)] px-3 py-2 rounded-xl border border-[var(--subtle-border)]">
-                    <Check className="w-3.5 h-3.5 text-purple-500 shrink-0" />
-                    <span>100% Strict Type Safety</span>
+                  <div className="flex items-center gap-2">
+                    <Check className="w-3.5 h-3.5 text-[var(--color-accent)] shrink-0" aria-hidden="true" />
+                    <span>Cryptographic token routines built on standard Web Crypto API</span>
                   </div>
                 </div>
 
-                {/* Performance Metrics Bento Row */}
-                <div className="grid grid-cols-3 gap-2 sm:gap-3 pt-2">
-                  <div className="p-2.5 sm:p-3.5 rounded-xl sm:rounded-2xl bg-[var(--muted-bg)] border border-[var(--subtle-border)] text-center sm:text-left">
-                    <div className="text-base sm:text-2xl font-bold text-purple-500 font-mono">0 Deps</div>
-                    <div className="text-[10px] sm:text-[11px] font-mono text-[var(--muted-fg)] mt-0.5 truncate">Zero CVE Risks</div>
+                <div className="grid grid-cols-3 gap-3 pt-2 border-t border-[var(--color-rule)]">
+                  <div>
+                    <div className="text-xl font-medium text-[var(--color-accent)] tabular-nums">0 Deps</div>
+                    <div className="text-xs text-[var(--color-muted)]">Zero CVE risks</div>
                   </div>
-                  <div className="p-2.5 sm:p-3.5 rounded-xl sm:rounded-2xl bg-[var(--muted-bg)] border border-[var(--subtle-border)] text-center sm:text-left">
-                    <div className="text-base sm:text-2xl font-bold text-[var(--fg-page)] font-mono">1.4 KB</div>
-                    <div className="text-[10px] sm:text-[11px] font-mono text-[var(--muted-fg)] mt-0.5 truncate">Gzipped Core</div>
+                  <div>
+                    <div className="text-xl font-medium text-[var(--color-ink)] tabular-nums">1.4 KB</div>
+                    <div className="text-xs text-[var(--color-muted)]">Gzipped size</div>
                   </div>
-                  <div className="p-2.5 sm:p-3.5 rounded-xl sm:rounded-2xl bg-[var(--muted-bg)] border border-[var(--subtle-border)] text-center sm:text-left">
-                    <div className="text-base sm:text-2xl font-bold text-emerald-500 font-mono">4+ Hours</div>
-                    <div className="text-[10px] sm:text-[11px] font-mono text-[var(--muted-fg)] mt-0.5 truncate">Saved per Repo</div>
+                  <div>
+                    <div className="text-xl font-medium text-[var(--color-ink)] tabular-nums">100%</div>
+                    <div className="text-xs text-[var(--color-muted)]">Type coverage</div>
                   </div>
                 </div>
 
-                {/* CTAs */}
-                <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-2">
+                <div className="pt-2 flex flex-wrap items-center gap-3">
                   <a
                     href="https://devkit.dakshraman.in"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="btn-primary w-full sm:w-auto"
+                    className="btn-primary"
                   >
-                    <span>Explore Devkit Docs</span>
-                    <ArrowUpRight className="w-4 h-4" />
+                    <span>Read documentation</span>
+                    <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
+                  </a>
+                  <a
+                    href="https://github.com/dakshraman/devkit"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn-ghost"
+                  >
+                    <span>GitHub repository</span>
+                    <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
                   </a>
                 </div>
               </div>
 
-              {/* Live Site Preview Column */}
-              <div className="lg:col-span-6">
+              <div className="lg:col-span-7">
                 <LiveBrowserFrame 
                   url="https://devkit.dakshraman.in" 
-                  title="Devkit Documentation"
+                  title="Devkit Documentation Demo"
                 />
               </div>
+
             </div>
-          </div>
+          </article>
 
 
-          {/* ========================================================
-              FLAGSHIP 04: Advanced School ERP (Enterprise Platform)
-              ======================================================== */}
-          <div className="bento-card p-6 sm:p-8 lg:p-10 border border-[var(--card-border)] relative overflow-hidden group">
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-              {/* Live Site Preview (Order 2 on mobile, Order 1 on lg) */}
-              <div className="lg:col-span-6 order-2 lg:order-1">
+          {/* FLAGSHIP 04: Advanced School ERP */}
+          <article className="sheet crop p-6 sm:p-8 lg:p-10">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+              
+              <div className="lg:col-span-7 order-2 lg:order-1">
                 <LiveBrowserFrame 
                   url="https://erp-web-lctn.onrender.com/" 
-                  title="Advanced School ERP Platform"
+                  title="Advanced School ERP Platform Demo"
                 />
               </div>
 
-              {/* Content Column (Order 1 on mobile, Order 2 on lg) */}
-              <div className="lg:col-span-6 space-y-6 order-1 lg:order-2">
-                <div className="flex flex-wrap items-center gap-2.5">
-                  <span className="text-xs font-mono font-bold tracking-wider px-3 py-1 rounded-full bg-amber-500/10 text-amber-500 border border-amber-500/20">
-                    FLAGSHIP #04 &bull; ENTERPRISE CAMPUS AUTOMATION
-                  </span>
-                  <span className="inline-flex items-center gap-1.5 text-[11px] font-mono text-[var(--muted-fg)] bg-[var(--muted-bg)] px-2.5 py-1 rounded-full border border-[var(--subtle-border)]">
-                    Laravel &bull; PostgreSQL &bull; RBAC
-                  </span>
-                </div>
-
+              <div className="lg:col-span-5 space-y-5 order-1 lg:order-2">
                 <div>
-                  <h3 className="text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight text-[var(--fg-page)] mb-3">
-                    Advanced School ERP — Enterprise Campus Operations System
+                  <span className="text-xs font-medium text-[var(--color-accent)]">
+                    04 / Enterprise Campus Management
+                  </span>
+                  <h3 className="font-display text-2xl sm:text-3xl font-normal text-[var(--color-ink)] mt-1 mb-2">
+                    Advanced School ERP: Campus Operations SaaS
                   </h3>
-                  <p className="text-sm sm:text-base text-[var(--muted-fg)] leading-relaxed">
-                    Educational institutions often struggle with fragmented paperwork, delayed fee collections, and manual report card generation. Built an end-to-end Laravel platform managing student admissions, online payment gateway reconciliation, automated gradebooks, and staff payroll for 500+ active campus members.
+                  <p className="text-sm text-[var(--color-ink-2)] leading-relaxed">
+                    Campus operations SaaS managing student admissions, online fee gateway reconciliation, automated gradebook generation, and staff payroll for 500+ active campus members across 5 permission tiers.
                   </p>
                 </div>
 
-                {/* Technical Highlights Checklist */}
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs font-mono text-[var(--fg-page)]">
-                  <div className="flex items-center gap-2 bg-[var(--muted-bg)] px-3 py-2 rounded-xl border border-[var(--subtle-border)]">
-                    <Check className="w-3.5 h-3.5 text-amber-500 shrink-0" />
-                    <span>Granular 5-Role RBAC Security</span>
+                <div className="space-y-2 text-xs text-[var(--color-ink)]">
+                  <div className="flex items-center gap-2">
+                    <Check className="w-3.5 h-3.5 text-[var(--color-accent)] shrink-0" aria-hidden="true" />
+                    <span>Granular 5-role RBAC permissions (Admin, Teacher, Parent)</span>
                   </div>
-                  <div className="flex items-center gap-2 bg-[var(--muted-bg)] px-3 py-2 rounded-xl border border-[var(--subtle-border)]">
-                    <Check className="w-3.5 h-3.5 text-amber-500 shrink-0" />
-                    <span>Payment Gateway Reconciliation</span>
+                  <div className="flex items-center gap-2">
+                    <Check className="w-3.5 h-3.5 text-[var(--color-accent)] shrink-0" aria-hidden="true" />
+                    <span>Automated payment reconciliation with instant receipt generation</span>
                   </div>
-                  <div className="flex items-center gap-2 bg-[var(--muted-bg)] px-3 py-2 rounded-xl border border-[var(--subtle-border)]">
-                    <Check className="w-3.5 h-3.5 text-amber-500 shrink-0" />
-                    <span>Automated PDF Gradebook Engine</span>
-                  </div>
-                  <div className="flex items-center gap-2 bg-[var(--muted-bg)] px-3 py-2 rounded-xl border border-[var(--subtle-border)]">
-                    <Check className="w-3.5 h-3.5 text-amber-500 shrink-0" />
-                    <span>SMS/Email Notification Dispatch</span>
+                  <div className="flex items-center gap-2">
+                    <Check className="w-3.5 h-3.5 text-[var(--color-accent)] shrink-0" aria-hidden="true" />
+                    <span>Automated gradebook compiler delivering verified transcripts</span>
                   </div>
                 </div>
 
-                {/* Performance Metrics Bento Row */}
-                <div className="grid grid-cols-3 gap-2 sm:gap-3 pt-2">
-                  <div className="p-2.5 sm:p-3.5 rounded-xl sm:rounded-2xl bg-[var(--muted-bg)] border border-[var(--subtle-border)] text-center sm:text-left">
-                    <div className="text-base sm:text-2xl font-bold text-amber-500 font-mono">500+</div>
-                    <div className="text-[10px] sm:text-[11px] font-mono text-[var(--muted-fg)] mt-0.5 truncate">Active Users</div>
+                <div className="grid grid-cols-3 gap-3 pt-2 border-t border-[var(--color-rule)]">
+                  <div>
+                    <div className="text-xl font-medium text-[var(--color-accent)] tabular-nums">500+</div>
+                    <div className="text-xs text-[var(--color-muted)]">Active users</div>
                   </div>
-                  <div className="p-2.5 sm:p-3.5 rounded-xl sm:rounded-2xl bg-[var(--muted-bg)] border border-[var(--subtle-border)] text-center sm:text-left">
-                    <div className="text-base sm:text-2xl font-bold text-[var(--fg-page)] font-mono">35%</div>
-                    <div className="text-[10px] sm:text-[11px] font-mono text-[var(--muted-fg)] mt-0.5 truncate">Time Saved</div>
+                  <div>
+                    <div className="text-xl font-medium text-[var(--color-ink)] tabular-nums">5 Tiers</div>
+                    <div className="text-xs text-[var(--color-muted)]">Role access</div>
                   </div>
-                  <div className="p-2.5 sm:p-3.5 rounded-xl sm:rounded-2xl bg-[var(--muted-bg)] border border-[var(--subtle-border)] text-center sm:text-left">
-                    <div className="text-base sm:text-2xl font-bold text-emerald-500 font-mono">Zero</div>
-                    <div className="text-[10px] sm:text-[11px] font-mono text-[var(--muted-fg)] mt-0.5 truncate">Discrepancy</div>
+                  <div>
+                    <div className="text-xl font-medium text-[var(--color-ink)] tabular-nums">PostgreSQL</div>
+                    <div className="text-xs text-[var(--color-muted)]">Relational core</div>
                   </div>
                 </div>
 
-                {/* CTAs */}
-                <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-2">
+                <div className="pt-2 flex flex-wrap items-center gap-3">
                   <a
                     href="https://erp-web-lctn.onrender.com/"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="btn-primary w-full sm:w-auto"
+                    className="btn-primary"
                   >
-                    <span>Launch ERP Live Demo</span>
-                    <ArrowUpRight className="w-4 h-4" />
+                    <span>Launch live ERP demo</span>
+                    <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
+                  </a>
+                  <a
+                    href="https://github.com/dakshraman/eduai"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn-ghost"
+                  >
+                    <span>GitHub repository</span>
+                    <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
                   </a>
                 </div>
               </div>
+
             </div>
-          </div>
+          </article>
 
         </div>
       </div>

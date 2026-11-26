@@ -107,7 +107,7 @@ export default function CustomCursor() {
           marginLeft: -3,
           marginTop: -3,
           borderRadius: '50%',
-          backgroundColor: '#FE7F2D',
+          backgroundColor: 'var(--color-accent)',
           pointerEvents: 'none',
           zIndex: 99999,
         }}

@@ -87,7 +87,7 @@ export default async function ServicePage({ params }) {
   const gmailComposeUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(
     siteConfig.email
   )}&su=${encodeURIComponent(`Inquiry regarding ${service.title}`)}&body=${encodeURIComponent(
-    `Hi Raman,\n\nI am interested in your ${service.title} services. Here is an overview of what we are building:\n\n- Project Stage: [Idea / MVP / Scaling]\n- Budget Range: [$3,000 – $6,000+]\n- Target Launch: [e.g. 1 Month]\n\nBest,\n`
+    `Hi Raman,\n\nI am interested in your ${service.title} services. Here is an overview of what we are building:\n\n- Project Stage: [Idea / MVP / Scaling]\n- Budget Range: [$3,000 to $6,000+]\n- Target Launch: [e.g. 1 Month]\n\nBest,\n`
   )}`;
 
   return (
@@ -106,7 +106,7 @@ export default async function ServicePage({ params }) {
         <div className="mb-8">
           <Link
             href="/#services"
-            className="inline-flex items-center gap-1.5 text-xs font-mono text-[var(--muted-fg)] hover:text-[var(--accent)] transition-colors"
+            className="inline-flex items-center gap-1.5 text-xs text-[var(--muted-fg)] hover:text-[var(--accent)] transition-colors"
           >
             <ArrowLeft className="w-3.5 h-3.5" />
             <span>Back to All Services</span>
@@ -115,15 +115,14 @@ export default async function ServicePage({ params }) {
 
         {/* Hero Section */}
         <div className="mb-14">
-          <div className="w-12 h-12 rounded-2xl bg-[var(--accent)]/10 text-[var(--accent)] flex items-center justify-center border border-[var(--accent)]/20 shadow-xs mb-6">
+          <div className="w-12 h-12 rounded-[2px] bg-[var(--color-paper-2)] text-[var(--accent)] flex items-center justify-center border border-[var(--color-rule)] mb-6">
             <ServiceIcon icon={service.icon} />
           </div>
 
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[var(--card-bg)] border border-[var(--card-border)] text-xs font-mono text-[var(--muted-fg)] shadow-xs mb-4">
-            <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-            <span className="text-[var(--fg-page)] font-semibold">Specialized Capability</span>
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-[2px] bg-[var(--color-paper-2)] border border-[var(--color-rule)] text-xs text-[var(--muted-fg)] mb-4">
+            <span className="text-[var(--fg-page)] font-medium">Specialized Capability</span>
             <span>•</span>
-            <span className="text-amber-500 font-medium">★ 5.0 Rating</span>
+            <span className="text-[var(--color-accent)] font-medium">5.0 Client Rating</span>
           </div>
 
           <h1 className="text-3xl sm:text-5xl font-bold tracking-tight text-[var(--fg-page)] leading-[1.15] mb-5">
@@ -158,14 +157,11 @@ export default async function ServicePage({ params }) {
         <div className="bento-card p-6 sm:p-9 mb-14">
           <div className="flex items-center justify-between mb-6 pb-4 border-b border-[var(--subtle-border)]">
             <div>
-              <div className="text-xs font-mono uppercase tracking-wider text-[var(--accent)] font-semibold mb-1">
-                Standard Inclusions
-              </div>
-              <h2 className="text-xl sm:text-2xl font-bold text-[var(--fg-page)]">
+              <h2 className="text-xl sm:text-2xl font-bold font-display text-[var(--fg-page)]">
                 Core Deliverables in this Engagement
               </h2>
             </div>
-            <div className="hidden sm:flex items-center gap-1.5 text-xs text-emerald-500 font-mono font-medium">
+            <div className="hidden sm:flex items-center gap-1.5 text-xs text-[var(--color-accent)] font-medium">
               <ShieldCheck className="w-4 h-4" />
               <span>30-Day Bug Warranty Included</span>
             </div>
@@ -195,11 +191,11 @@ export default async function ServicePage({ params }) {
 
         {/* Value Proposition & Guarantees Bento */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-16">
-          <div className="bento-card p-6">
-            <div className="text-xs font-mono uppercase tracking-wider text-[var(--accent)] font-semibold mb-2">
+          <div className="sheet p-6">
+            <div className="text-xs text-[var(--color-accent)] font-medium mb-2">
               01. Direct Execution
             </div>
-            <h3 className="text-base font-bold text-[var(--fg-page)] mb-2">
+            <h3 className="text-base font-normal font-display text-[var(--fg-page)] mb-2">
               No Agency Overhead
             </h3>
             <p className="text-xs sm:text-sm text-[var(--muted-fg)] leading-relaxed">
@@ -207,23 +203,23 @@ export default async function ServicePage({ params }) {
             </p>
           </div>
 
-          <div className="bento-card p-6">
-            <div className="text-xs font-mono uppercase tracking-wider text-emerald-500 font-semibold mb-2">
+          <div className="sheet p-6">
+            <div className="text-xs text-[var(--color-accent)] font-medium mb-2">
               02. Speed &amp; Precision
             </div>
-            <h3 className="text-base font-bold text-[var(--fg-page)] mb-2">
-              3–5 Week MVP Sprints
+            <h3 className="text-base font-normal font-display text-[var(--fg-page)] mb-2">
+              3 to 5 Week MVP Sprints
             </h3>
             <p className="text-xs sm:text-sm text-[var(--muted-fg)] leading-relaxed">
-              Milestone-driven sprint velocity with weekly testable builds on staging environments and async video Loom updates.
+              Milestone-driven sprint velocity with weekly testable builds on staging environments and async video updates.
             </p>
           </div>
 
-          <div className="bento-card p-6">
-            <div className="text-xs font-mono uppercase tracking-wider text-blue-500 font-semibold mb-2">
+          <div className="sheet p-6">
+            <div className="text-xs text-[var(--color-accent)] font-medium mb-2">
               03. Total Peace of Mind
             </div>
-            <h3 className="text-base font-bold text-[var(--fg-page)] mb-2">
+            <h3 className="text-base font-normal font-display text-[var(--fg-page)] mb-2">
               30-Day Defect Warranty
             </h3>
             <p className="text-xs sm:text-sm text-[var(--muted-fg)] leading-relaxed">

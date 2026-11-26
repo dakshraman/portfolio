@@ -231,6 +231,9 @@ export default function RootLayout({ children }) {
       <head>
         {/* Early Preconnect & DNS-Prefetch for Flagship Live Projects (loads them early on initial page visit) */}
         <link rel="preconnect" href="https://clouddeck.dakshraman.in" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link href="https://fonts.googleapis.com/css2?family=Hedvig+Letters+Serif:opsz@12..24&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
         <link rel="dns-prefetch" href="https://clouddeck.dakshraman.in" />
         <link rel="preconnect" href="https://borrownearby.in" />
         <link rel="dns-prefetch" href="https://borrownearby.in" />

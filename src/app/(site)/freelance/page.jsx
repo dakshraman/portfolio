@@ -1,6 +1,6 @@
 import Link from 'next/link';
-import { ArrowUpRight, Check, ShieldCheck, Mail, Clock, Star, Terminal, Zap, Layers, Rocket } from 'lucide-react';
-import { siteConfig, services, skills, testimonials } from '@/data/portfolio';
+import { ArrowUpRight, Check, ShieldCheck, Mail, Clock, Rocket } from 'lucide-react';
+import { siteConfig, services, testimonials } from '@/data/portfolio';
 
 export const metadata = {
   title: 'Hire Senior Freelance Laravel & Flutter Developer',
@@ -35,11 +35,11 @@ const freelanceFaqs = [
   },
   {
     q: 'Do you work with clients in US, UK, and European timezones?',
-    a: 'Yes. Over 80% of my client base is international. I offer 3 to 4 hours of live synchronous daily overlap with EST/PST/GMT hours, paired with clear async Loom screen recordings and daily Slack/Discord standup reports.',
+    a: 'Yes. Over 80% of my client base is international. I offer 3 to 4 hours of live synchronous daily overlap with EST, PST, or GMT hours, paired with clear async Loom screen recordings and daily Slack or Discord standup reports.',
   },
   {
     q: 'What are your standard engagement models?',
-    a: 'I offer two transparent models: Fixed-Price Product Sprints (best for MVPs and scoped milestones with 30-day bug warranty) and Fractional Retainers ($45–$65/hour, 10–30 hours/week embedded into your engineering team).',
+    a: 'I offer two transparent models: Fixed-Price Product Sprints (best for MVPs and scoped milestones with 30-day bug warranty) and Fractional Retainers ($45 to $65 per hour, 10 to 30 hours per week embedded into your engineering team).',
   },
   {
     q: 'What happens after the product is launched?',
@@ -81,44 +81,38 @@ export default function FreelancePage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
       />
 
-      <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-12">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6">
         {/* Breadcrumb Navigation */}
         <div className="mb-8">
           <Link
             href="/"
-            className="inline-flex items-center gap-1.5 text-xs font-mono text-[var(--muted-fg)] hover:text-[var(--accent)] transition-colors"
+            className="inline-flex items-center gap-1.5 text-xs text-[var(--color-muted)] hover:text-[var(--color-ink)] transition-colors"
           >
-            <span>← Back to Home</span>
+            <span>Back to Home</span>
           </Link>
         </div>
 
         {/* Hero Banner */}
-        <div className="max-w-4xl mb-16">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[var(--card-bg)] border border-[var(--card-border)] text-xs font-mono text-[var(--muted-fg)] shadow-xs mb-4">
-            <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-            <span className="text-[var(--fg-page)] font-semibold">Senior Freelance Engineering</span>
-            <span>•</span>
-            <span className="text-amber-500 font-medium">★ 5.0 Rated</span>
-          </div>
-
-          <h1 className="text-3xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-[var(--fg-page)] leading-[1.1] mb-6">
-            Hire a senior Laravel &amp; Flutter developer for your next{' '}
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[var(--accent)] via-[#47a3ff] to-[#70baff] dark:from-[var(--accent)] dark:via-[#60a5fa] dark:to-[#93c5fd]">
-              critical product milestone.
-            </span>
-          </h1>
-
-          <p className="text-base sm:text-lg text-[var(--muted-fg)] leading-relaxed max-w-3xl mb-8">
-            I help startups, venture studios, and scaling product companies build battle-tested Laravel backends, ultra-responsive REST APIs, and native iOS &amp; Android Flutter apps. Direct founder-to-engineer collaboration with zero agency bureaucracy.
+        <div className="max-w-4xl mb-16 space-y-4">
+          <p className="text-xs font-medium text-[var(--color-accent)]">
+            Senior Freelance Engineering
           </p>
 
-          <div className="flex flex-wrap items-center gap-3 sm:gap-4">
+          <h1 className="font-display text-4xl sm:text-6xl font-normal text-[var(--color-ink)] leading-[1.06] mb-4">
+            Hire a senior Laravel and Flutter developer for your next critical product milestone.
+          </h1>
+
+          <p className="text-base text-[var(--color-ink-2)] leading-relaxed max-w-2xl mb-6">
+            Direct founder-to-engineer collaboration with zero agency bureaucracy. Building battle-tested Laravel backends, ultra-responsive REST APIs, and native iOS and Android Flutter applications.
+          </p>
+
+          <div className="flex flex-wrap items-center gap-3 pt-2">
             <Link
               href="/#contact"
               className="btn-primary"
             >
-              <Mail className="w-4 h-4" />
-              <span>Discuss Project Scope</span>
+              <Mail className="w-3.5 h-3.5" aria-hidden="true" />
+              <span>Discuss project scope</span>
             </Link>
 
             <a
@@ -127,160 +121,157 @@ export default function FreelancePage() {
               rel="noopener noreferrer"
               className="btn-ghost"
             >
-              <span>Instant Telegram Chat</span>
-              <ArrowUpRight className="w-4 h-4" />
+              <span>Instant Telegram chat</span>
+              <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
             </a>
 
-            <div className="flex items-center gap-1 text-xs text-[var(--muted-fg)] font-mono ml-2">
-              <ShieldCheck className="w-4 h-4 text-emerald-500" />
-              <span>30-Day Bug Warranty Included</span>
+            <div className="flex items-center gap-1.5 text-xs text-[var(--color-muted)] sm:ml-2">
+              <ShieldCheck className="w-4 h-4 text-[var(--color-accent)] shrink-0" aria-hidden="true" />
+              <span>30-day bug warranty included</span>
             </div>
           </div>
         </div>
 
-        {/* Key Metrics Bento */}
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-20">
-          <div className="bento-card p-5">
-            <div className="text-3xl font-extrabold font-mono text-[var(--fg-page)]">4+ Years</div>
-            <div className="text-xs text-[var(--muted-fg)] mt-1 font-medium">Hands-On Engineering</div>
-            <div className="text-[11px] text-[var(--accent)] font-mono mt-0.5">Laravel, Flutter, APIs</div>
+        {/* Value Props Strip */}
+        <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 p-5 mb-16 sheet">
+          <div>
+            <div className="text-xl font-medium text-[var(--color-accent)] tabular-nums">4+ Years</div>
+            <div className="text-xs text-[var(--color-ink)] font-medium mt-0.5">Production Experience</div>
+            <div className="text-[11px] text-[var(--color-muted)]">Verified track record</div>
           </div>
-          <div className="bento-card p-5">
-            <div className="text-3xl font-extrabold font-mono text-[var(--accent)]">20+</div>
-            <div className="text-xs text-[var(--muted-fg)] mt-1 font-medium">Production Launches</div>
-            <div className="text-[11px] text-[var(--muted-fg)] font-mono mt-0.5">Startups &amp; Businesses</div>
+          <div>
+            <div className="text-xl font-medium text-[var(--color-ink)] tabular-nums">Sub-50ms</div>
+            <div className="text-xs text-[var(--color-ink)] font-medium mt-0.5">API Latency Target</div>
+            <div className="text-[11px] text-[var(--color-muted)]">Redis &amp; query optimization</div>
           </div>
-          <div className="bento-card p-5">
-            <div className="text-3xl font-extrabold font-mono text-emerald-500">30 Days</div>
-            <div className="text-xs text-[var(--muted-fg)] mt-1 font-medium">Post-Launch Warranty</div>
-            <div className="text-[11px] text-emerald-500 font-mono mt-0.5">Zero-cost defect fixes</div>
+          <div>
+            <div className="text-xl font-medium text-[var(--color-ink)] tabular-nums">4h Overlap</div>
+            <div className="text-xs text-[var(--color-ink)] font-medium mt-0.5">International Timezones</div>
+            <div className="text-[11px] text-[var(--color-muted)]">US, UK, and European clients</div>
           </div>
-          <div className="bento-card p-5">
-            <div className="text-3xl font-extrabold font-mono text-[var(--fg-page)]">100%</div>
-            <div className="text-xs text-[var(--muted-fg)] mt-1 font-medium">Code &amp; IP Ownership</div>
-            <div className="text-[11px] text-[var(--muted-fg)] font-mono mt-0.5">Direct repository access</div>
+          <div>
+            <div className="text-xl font-medium text-[var(--color-ink)] tabular-nums">100% IP</div>
+            <div className="text-xs text-[var(--color-ink)] font-medium mt-0.5">Code Ownership</div>
+            <div className="text-[11px] text-[var(--color-muted)]">Direct repository access</div>
           </div>
         </div>
 
-        {/* Services & Capabilities */}
+        {/* Technical Offerings */}
         <div className="mb-20">
-          <div className="section-label mb-2">Technical Offerings</div>
-          <h2 className="text-2xl sm:text-3xl font-bold text-[var(--fg-page)] mb-8">
-            How I Can Partner With Your Team
+          <p className="text-xs font-medium text-[var(--color-accent)] mb-2">Technical Capabilities</p>
+          <h2 className="font-display text-2xl sm:text-3xl font-normal text-[var(--color-ink)] mb-8">
+            How I partner with engineering teams
           </h2>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {services.map((service) => (
-              <div key={service.slug} className="bento-card p-6 flex flex-col justify-between group hover:-translate-y-1">
+              <article key={service.slug} className="sheet p-6 flex flex-col justify-between">
                 <div>
-                  <h3 className="text-lg font-bold text-[var(--fg-page)] mb-2 group-hover:text-[var(--accent)] transition-colors">
+                  <h3 className="font-display text-lg font-normal text-[var(--color-ink)] mb-2">
                     {service.title}
                   </h3>
-                  <p className="text-xs sm:text-sm text-[var(--muted-fg)] leading-relaxed mb-4">
+                  <p className="text-xs sm:text-sm text-[var(--color-ink-2)] leading-relaxed mb-4">
                     {service.description}
                   </p>
                 </div>
-                <div className="pt-4 border-t border-[var(--subtle-border)] flex items-center justify-between">
+                <div className="pt-3 border-t border-[var(--color-rule)]">
                   <Link
                     href={`/services/${service.slug}`}
-                    className="text-xs font-semibold text-[var(--accent)] hover:underline inline-flex items-center gap-1"
+                    className="text-xs font-medium text-[var(--color-accent)] hover:underline inline-flex items-center gap-1"
                   >
-                    <span>View Specifications</span>
-                    <ArrowUpRight className="w-3.5 h-3.5" />
+                    <span>View specifications</span>
+                    <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
                   </Link>
                 </div>
-              </div>
+              </article>
             ))}
           </div>
         </div>
 
-        {/* Engagement Models (Fixed Sprints vs Fractional Retainer) */}
+        {/* Engagement Models */}
         <div className="mb-20">
-          <div className="section-label mb-2">Pricing &amp; Collaboration</div>
-          <h2 className="text-2xl sm:text-3xl font-bold text-[var(--fg-page)] mb-8">
-            Transparent Engagement Structures
+          <p className="text-xs font-medium text-[var(--color-accent)] mb-2">Pricing &amp; Collaboration</p>
+          <h2 className="font-display text-2xl sm:text-3xl font-normal text-[var(--color-ink)] mb-8">
+            Transparent engagement structures
           </h2>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-            <div className="bento-card p-8 border-2 border-[var(--accent)]">
-              <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[var(--accent)] text-white text-xs font-mono font-bold uppercase tracking-wider mb-4">
-                <Rocket className="w-3.5 h-3.5" />
-                <span>Fixed-Price Product Sprints</span>
-              </div>
-              <h3 className="text-2xl font-bold text-[var(--fg-page)] mb-2">Full-Cycle MVP Builds</h3>
-              <p className="text-sm text-[var(--muted-fg)] mb-6 leading-relaxed">
-                Ideal for launching new products from scratch. Complete ownership of backend, database, mobile apps, and cloud deployment with fixed milestones.
-              </p>
-              <div className="p-4 rounded-2xl bg-black/[0.03] dark:bg-white/[0.04] border border-[var(--subtle-border)] mb-6">
-                <div className="text-2xl font-mono font-bold text-[var(--fg-page)]">$3,500 – $7,500</div>
-                <div className="text-xs text-[var(--muted-fg)] mt-1">3–5 weeks delivery · 30-day bug warranty</div>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <article className="sheet crop p-8 flex flex-col justify-between">
+              <div>
+                <span className="text-xs font-medium text-[var(--color-accent)] mb-2 block">
+                  Fixed-price product sprints
+                </span>
+                <h3 className="font-display text-2xl font-normal text-[var(--color-ink)] mb-2">Full-Cycle MVP Builds</h3>
+                <p className="text-sm text-[var(--color-ink-2)] mb-6 leading-relaxed">
+                  Ideal for launching new products from concept. Complete ownership across backend architecture, database design, mobile apps, and cloud deployment with fixed milestones.
+                </p>
+                <div className="p-4 rounded-[2px] bg-[var(--color-paper-2)] border border-[var(--color-rule)] mb-6">
+                  <div className="text-2xl font-display text-[var(--color-ink)] tabular-nums">$3,500 to $7,500</div>
+                  <div className="text-xs text-[var(--color-muted)] mt-1">3 to 5 weeks delivery, 30-day bug warranty</div>
+                </div>
               </div>
               <Link href="/#contact" className="w-full btn-primary justify-center">
-                Inquire About Sprint Slots
+                Inquire about sprint slots
               </Link>
-            </div>
+            </article>
 
-            <div className="bento-card p-8">
-              <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[var(--muted-bg)] text-[var(--muted-fg)] text-xs font-mono font-bold uppercase tracking-wider mb-4 border border-[var(--subtle-border)]">
-                <Clock className="w-3.5 h-3.5" />
-                <span>Fractional Staff Engineer</span>
-              </div>
-              <h3 className="text-2xl font-bold text-[var(--fg-page)] mb-2">Embedded Developer Retainer</h3>
-              <p className="text-sm text-[var(--muted-fg)] mb-6 leading-relaxed">
-                Add senior technical capacity to your team. Work on roadmap features, refactoring critical bottlenecks, and reviewing PRs with daily async updates.
-              </p>
-              <div className="p-4 rounded-2xl bg-[var(--muted-bg)] border border-[var(--subtle-border)] mb-6">
-                <div className="text-2xl font-mono font-bold text-[var(--fg-page)]">$45 – $65 / hour</div>
-                <div className="text-xs text-[var(--muted-fg)] mt-1">10–30 hrs/week · Weekly billing · Cancel anytime</div>
+            <article className="sheet p-8 flex flex-col justify-between">
+              <div>
+                <span className="text-xs font-medium text-[var(--color-accent)] mb-2 block">
+                  Fractional staff engineer
+                </span>
+                <h3 className="font-display text-2xl font-normal text-[var(--color-ink)] mb-2">Embedded Developer Retainer</h3>
+                <p className="text-sm text-[var(--color-ink-2)] mb-6 leading-relaxed">
+                  Add senior technical capacity to your team. Work on roadmap features, refactoring critical bottlenecks, and reviewing PRs with daily async updates.
+                </p>
+                <div className="p-4 rounded-[2px] bg-[var(--color-paper-2)] border border-[var(--color-rule)] mb-6">
+                  <div className="text-2xl font-display text-[var(--color-ink)] tabular-nums">$45 to $65 / hour</div>
+                  <div className="text-xs text-[var(--color-muted)] mt-1">10 to 30 hrs/week, weekly billing, cancel anytime</div>
+                </div>
               </div>
               <Link href="/#contact" className="w-full btn-ghost justify-center">
-                Check Retainer Availability
+                Check retainer availability
               </Link>
-            </div>
+            </article>
           </div>
         </div>
 
         {/* Client Endorsements */}
         <div className="mb-20">
-          <div className="section-label mb-2">Verified Feedback</div>
-          <h2 className="text-2xl sm:text-3xl font-bold text-[var(--fg-page)] mb-8">
-            What Founders Say
+          <p className="text-xs font-medium text-[var(--color-accent)] mb-2">Verified Feedback</p>
+          <h2 className="font-display text-2xl sm:text-3xl font-normal text-[var(--color-ink)] mb-8">
+            What founders and leads say
           </h2>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {testimonials.map((t, idx) => (
-              <div key={idx} className="bento-card p-7 flex flex-col justify-between">
-                <p className="text-sm sm:text-base text-[var(--fg-page)] italic leading-relaxed mb-6">
+              <article key={idx} className="sheet p-6 flex flex-col justify-between">
+                <p className="text-sm text-[var(--color-ink)] leading-relaxed mb-6 font-normal">
                   &ldquo;{t.quote}&rdquo;
                 </p>
-                <div className="flex items-center gap-3 pt-4 border-t border-[var(--subtle-border)]">
-                  <div className="w-9 h-9 rounded-full bg-[var(--accent)]/10 text-[var(--accent)] font-bold text-xs flex items-center justify-center">
-                    {t.avatar}
-                  </div>
-                  <div>
-                    <div className="text-sm font-semibold text-[var(--fg-page)]">{t.name}</div>
-                    <div className="text-xs text-[var(--muted-fg)] font-mono">{t.role}</div>
-                  </div>
+                <div className="pt-4 border-t border-[var(--color-rule)]">
+                  <div className="text-sm font-medium text-[var(--color-ink)]">{t.name}</div>
+                  <div className="text-xs text-[var(--color-muted)]">{t.role}</div>
                 </div>
-              </div>
+              </article>
             ))}
           </div>
         </div>
 
-        {/* SEO FAQ Accordion with Schema */}
+        {/* FAQ */}
         <div className="mb-20">
-          <div className="section-label mb-2">Direct Answers</div>
-          <h2 className="text-2xl sm:text-3xl font-bold text-[var(--fg-page)] mb-8">
-            Frequently Asked Questions
+          <p className="text-xs font-medium text-[var(--color-accent)] mb-2">Direct Answers</p>
+          <h2 className="font-display text-2xl sm:text-3xl font-normal text-[var(--color-ink)] mb-8">
+            Frequently asked questions
           </h2>
 
           <div className="space-y-4">
             {freelanceFaqs.map((faq, i) => (
-              <div key={i} className="bento-card p-6">
-                <h3 className="text-base font-bold text-[var(--fg-page)] mb-2">
+              <div key={i} className="sheet p-6">
+                <h3 className="font-display text-base font-normal text-[var(--color-ink)] mb-2">
                   {faq.q}
                 </h3>
-                <p className="text-sm text-[var(--muted-fg)] leading-relaxed">
+                <p className="text-xs sm:text-sm text-[var(--color-ink-2)] leading-relaxed">
                   {faq.a}
                 </p>
               </div>
@@ -288,20 +279,19 @@ export default function FreelancePage() {
           </div>
         </div>
 
-        {/* High-Converting Bottom Inbound Banner */}
-        <div className="bento-card p-8 sm:p-12 text-center border-2 border-[var(--accent)] shadow-2xl relative overflow-hidden">
-          <div className="editorial-glow top-0 left-1/2 -translate-x-1/2 w-[500px] h-[250px]" />
-          <div className="relative z-10 max-w-2xl mx-auto space-y-4">
-            <h2 className="text-3xl sm:text-4xl font-bold text-[var(--fg-page)]">
+        {/* Bottom Inbound Banner */}
+        <div className="sheet crop p-8 sm:p-12 text-center">
+          <div className="max-w-2xl mx-auto space-y-4">
+            <h2 className="font-display text-3xl sm:text-4xl font-normal text-[var(--color-ink)]">
               Ready to ship your application?
             </h2>
-            <p className="text-sm sm:text-base text-[var(--muted-fg)] leading-relaxed">
-              Submit your project scope or book a 15-minute technical discovery call. Transparent quote within 24 hours.
+            <p className="text-xs sm:text-sm text-[var(--color-ink-2)] leading-relaxed">
+              Submit your project scope or book a technical discovery conversation. Transparent quote within 24 hours.
             </p>
             <div className="pt-4 flex flex-col sm:flex-row items-center justify-center gap-3">
               <Link href="/#contact" className="btn-primary w-full sm:w-auto">
-                <Mail className="w-4 h-4" />
-                <span>Start Project Inquiry</span>
+                <Mail className="w-3.5 h-3.5" aria-hidden="true" />
+                <span>Start project inquiry</span>
               </Link>
               <a
                 href={siteConfig.telegram}
@@ -309,7 +299,8 @@ export default function FreelancePage() {
                 rel="noopener noreferrer"
                 className="btn-ghost w-full sm:w-auto"
               >
-                <span>Chat via Telegram ↗</span>
+                <span>Chat via Telegram</span>
+                <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
               </a>
             </div>
           </div>

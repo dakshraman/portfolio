@@ -57,7 +57,7 @@ export default function AmbientBackground() {
         overflow: 'hidden',
         pointerEvents: 'none',
         zIndex: 0,
-        background: '#000',
+        background: 'var(--color-paper)',
       }}
     />
   );

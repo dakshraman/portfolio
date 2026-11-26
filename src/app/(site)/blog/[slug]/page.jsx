@@ -104,12 +104,12 @@ function renderContent(content) {
     if (line.startsWith('```') && inCodeBlock) {
       inCodeBlock = false;
       elements.push(
-        <div key={`code-${i}`} style={{ margin: '2rem 0', borderRadius: '12px', overflow: 'hidden', background: '#0f172a', border: '1px solid rgba(51, 65, 85, 0.4)', boxShadow: '0 10px 30px -10px rgba(0,0,0,0.5)' }}>
-          {/* Mac Header */}
-          <div style={{ display: 'flex', gap: '6px', padding: '12px 16px', background: 'rgba(255,255,255,0.03)', borderBottom: '1px solid rgba(255,255,255,0.05)' }}>
-            <div style={{ width: '10px', height: '10px', borderRadius: '50%', background: '#ff5f56' }} />
-            <div style={{ width: '10px', height: '10px', borderRadius: '50%', background: '#ffbd2e' }} />
-            <div style={{ width: '10px', height: '10px', borderRadius: '50%', background: '#27c93f' }} />
+        <div key={`code-${i}`} style={{ margin: '2rem 0', borderRadius: '4px', overflow: 'hidden', background: 'var(--color-paper-2)', border: '1px solid var(--color-rule)' }}>
+          {/* Header */}
+          <div style={{ display: 'flex', gap: '6px', padding: '10px 14px', background: 'var(--color-paper-3)', borderBottom: '1px solid var(--color-rule)' }}>
+            <div style={{ width: '8px', height: '8px', borderRadius: '50%', border: '1px solid var(--color-muted)' }} />
+            <div style={{ width: '8px', height: '8px', borderRadius: '50%', border: '1px solid var(--color-muted)' }} />
+            <div style={{ width: '8px', height: '8px', borderRadius: '50%', border: '1px solid var(--color-muted)' }} />
           </div>
           <pre style={{
             padding: '1.25rem',
@@ -117,7 +117,7 @@ function renderContent(content) {
             fontSize: '0.85rem',
             lineHeight: 1.7,
             fontFamily: 'var(--font-mono)',
-            color: '#e2e8f0',
+            color: 'var(--color-ink)',
             margin: 0,
           }}>
             <code>{codeLines.join('\n')}</code>
@@ -193,14 +193,14 @@ function renderContent(content) {
     } else if (line.startsWith('> ')) {
       elements.push(
         <blockquote key={i} style={{
-          borderLeft: '4px solid var(--accent)',
-          padding: '1rem 1.5rem',
+          border: '1px solid var(--color-rule)',
+          padding: '1.25rem 1.5rem',
           margin: '2rem 0',
-          background: 'var(--muted-bg)',
-          borderRadius: '0 8px 8px 0',
+          background: 'var(--color-paper-2)',
+          borderRadius: '3px',
           fontStyle: 'italic',
-          color: 'var(--fg)',
-          fontSize: '1.1rem',
+          color: 'var(--color-ink)',
+          fontSize: '1.05rem',
           lineHeight: 1.7,
         }}>
           {parseInlineMarkup(line.slice(2))}
