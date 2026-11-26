@@ -18,7 +18,7 @@ export const experiences = [
     role: 'Laravel Developer',
     company: 'InsideSoftwares',
     period: '2025 – Present',
-    location: 'Remote',
+    location: 'Dehradun, India',
     description:
       'Architecting and shipping Laravel applications from concept to production — delivering clean code that scales globally.',
     technologies: ['Laravel', 'Flutter', 'REST APIs'],

@@ -89,7 +89,7 @@ function generateResume(outputPath) {
   const experiences = [
     {
       company: 'InsideSoftwares',
-      location: 'Remote',
+      location: 'Dehradun, India',
       role: 'Laravel Developer / Full-Stack Engineer',
       period: 'June 2025 – Present',
       bullets: [
