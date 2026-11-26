@@ -1,63 +1,71 @@
 'use client';
 
 import Link from 'next/link';
-import { ArrowUpRight } from 'lucide-react';
+import { ArrowUpRight, Clock, Calendar } from 'lucide-react';
 import { blogs } from '@/data/portfolio';
 
 export default function Blog() {
   const featuredBlogs = blogs.slice(0, 4);
 
   return (
-    <section id="blog" className="py-20 md:py-28 relative border-t border-[var(--color-rule)]">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6">
-        
+    <section id="blog" className="py-20 md:py-28 relative">
+      <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-12">
         {/* Section Header */}
-        <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+        <div className="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-4">
           <div>
-            <p className="text-xs font-medium text-[var(--color-accent)] mb-2">
-              Engineering Notes
-            </p>
-            <h2 className="font-display text-3xl sm:text-5xl font-normal text-[var(--color-ink)] leading-tight">
+            <div className="section-label">
+              Engineering Notes &amp; Thoughts
+            </div>
+            <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-[var(--fg-page)]">
               Latest technical writing.
             </h2>
           </div>
-          <p className="text-xs sm:text-sm text-[var(--color-ink-2)] max-w-md leading-relaxed">
+          <p className="text-sm text-[var(--muted-fg)] max-w-md">
             Architectural patterns, benchmark studies, and practical guides on Laravel, Flutter, real-time systems, and software security.
           </p>
         </div>
 
-        {/* Blog Grid */}
+        {/* Blog Bento Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {featuredBlogs.map((article) => (
             <Link
               key={article.slug}
               href={`/blog/${article.slug}`}
-              className="sheet p-6 sm:p-8 flex flex-col justify-between group block"
+              className="bento-card p-6 sm:p-8 flex flex-col justify-between group hover:-translate-y-1 block"
             >
               <div>
-                <div className="flex items-center justify-between mb-3 text-xs text-[var(--color-muted)]">
-                  <div className="flex items-center gap-2">
-                    <span>{article.date}</span>
-                    <span>/</span>
-                    <span>{article.readTime}</span>
+                <div className="flex items-center justify-between mb-4">
+                  <div className="flex items-center gap-3 text-xs font-mono text-[var(--muted-fg)]">
+                    <span className="flex items-center gap-1">
+                      <Calendar className="w-3.5 h-3.5" />
+                      {article.date}
+                    </span>
+                    <span>•</span>
+                    <span className="flex items-center gap-1">
+                      <Clock className="w-3.5 h-3.5" />
+                      {article.readTime}
+                    </span>
                   </div>
-                  <ArrowUpRight className="w-3.5 h-3.5 text-[var(--color-muted)] group-hover:text-[var(--color-accent)] transition-colors" aria-hidden="true" />
+
+                  <div className="w-7 h-7 rounded-full border border-[var(--subtle-border)] flex items-center justify-center text-[var(--muted-fg)] group-hover:text-[var(--accent)] group-hover:border-[var(--card-hover-border)] transition-colors">
+                    <ArrowUpRight className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+                  </div>
                 </div>
 
-                <h3 className="font-display text-xl font-normal text-[var(--color-ink)] mb-3 group-hover:text-[var(--color-accent)] transition-colors">
+                <h3 className="text-xl font-bold text-[var(--fg-page)] mb-3 group-hover:text-[var(--accent)] transition-colors">
                   {article.title}
                 </h3>
 
-                <p className="text-xs sm:text-sm text-[var(--color-ink-2)] leading-relaxed mb-6">
+                <p className="text-sm text-[var(--muted-fg)] leading-relaxed mb-6">
                   {article.excerpt}
                 </p>
               </div>
 
-              <div className="pt-3 border-t border-[var(--color-rule)] flex flex-wrap gap-1.5">
+              <div className="pt-4 border-t border-[var(--subtle-border)] flex flex-wrap gap-1.5">
                 {article.tags.map((tag) => (
                   <span
                     key={tag}
-                    className="text-[11px] px-2 py-0.5 rounded-[2px] bg-[var(--color-paper-2)] text-[var(--color-muted)] border border-[var(--color-rule)]"
+                    className="text-[11px] font-mono px-2 py-0.5 rounded-md bg-[var(--muted-bg)] text-[var(--muted-fg)]"
                   >
                     {tag}
                   </span>
@@ -66,7 +74,6 @@ export default function Blog() {
             </Link>
           ))}
         </div>
-
       </div>
     </section>
   );

@@ -26,31 +26,30 @@ export default function Projects() {
   });
 
   return (
-    <section id="projects" className="py-20 md:py-28 relative border-t border-[var(--color-rule)]">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6">
-        
+    <section id="projects" className="py-20 md:py-28 relative">
+      <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-12">
         {/* Section Header */}
-        <div className="flex flex-col lg:flex-row lg:items-end justify-between mb-12 gap-6">
+        <div className="flex flex-col lg:flex-row lg:items-end justify-between mb-10 gap-5">
           <div>
-            <p className="text-xs font-medium text-[var(--color-accent)] mb-2">
+            <div className="section-label">
               Production Archive
-            </p>
-            <h2 className="font-display text-3xl sm:text-4xl font-normal text-[var(--color-ink)]">
+            </div>
+            <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-[var(--fg-page)]">
               Client systems delivered to production.
             </h2>
           </div>
 
-          {/* Category Filter Tabs */}
+          {/* Category Filter Tabs (Apple Pill Design - Smooth Touch-Scroll on Mobile) */}
           <div className="w-full sm:w-auto overflow-x-auto no-scrollbar py-1">
-            <div className="inline-flex items-center gap-1 p-1 rounded-[3px] border border-[var(--color-rule)] bg-[var(--color-paper-2)]">
+            <div className="inline-flex items-center gap-1 sm:gap-1.5 p-1 rounded-full border border-[var(--card-border)] bg-[var(--card-bg)] shadow-xs">
               {categories.map((category) => (
                 <button
                   key={category}
                   onClick={() => setActiveCategory(category)}
-                  className={`whitespace-nowrap shrink-0 px-3 py-1 rounded-[2px] text-xs font-medium transition-colors cursor-pointer ${
+                  className={`whitespace-nowrap shrink-0 px-3 sm:px-3.5 py-1.5 rounded-full text-xs font-medium transition-all cursor-pointer ${
                     activeCategory === category
-                      ? 'bg-[var(--color-accent)] text-[var(--color-accent-ink)] font-semibold'
-                      : 'text-[var(--color-muted)] hover:text-[var(--color-ink)] hover:bg-[var(--color-paper-3)]'
+                      ? 'bg-[var(--accent)] text-white shadow-xs font-semibold'
+                      : 'text-[var(--muted-fg)] hover:text-[var(--fg-page)] hover:bg-[var(--muted-bg)]'
                   }`}
                 >
                   {category}
@@ -62,30 +61,35 @@ export default function Projects() {
 
         {/* Projects Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {filteredProjects.map((project) => (
-            <article
+          {filteredProjects.map((project, idx) => (
+            <div
               key={project.title}
-              className="sheet p-6 flex flex-col justify-between"
+              className="bento-card p-6 flex flex-col justify-between group hover:-translate-y-1"
             >
               <div>
                 <div className="flex items-center justify-between mb-4">
-                  <span className="text-xs px-2 py-0.5 rounded-[2px] bg-[var(--color-paper-2)] text-[var(--color-ink)] border border-[var(--color-rule)] font-normal">
+                  <span className="text-[11px] font-mono tracking-wider uppercase px-2.5 py-1 rounded-md bg-[var(--muted-bg)] text-[var(--muted-fg)] border border-[var(--subtle-border)]">
                     {project.category}
                   </span>
-                  {(project.link || project.github) && (
-                    <a
-                      href={project.link || project.github}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="w-7 h-7 rounded-[2px] border border-[var(--color-rule)] flex items-center justify-center text-[var(--color-muted)] hover:text-[var(--color-accent)] hover:border-[var(--color-accent)] transition-colors"
-                      aria-label={`Open ${project.title}`}
-                    >
-                      <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
-                    </a>
-                  )}
+                  <div className="flex items-center gap-2">
+                    <span className="text-xs font-mono text-[var(--muted-fg)]">
+                      #{String(idx + 1).padStart(2, '0')}
+                    </span>
+                    {(project.link || project.github) && (
+                      <a
+                        href={project.link || project.github}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="w-7 h-7 rounded-full border border-[var(--subtle-border)] flex items-center justify-center text-[var(--muted-fg)] hover:text-[var(--accent)] hover:border-[var(--card-hover-border)] transition-colors"
+                        aria-label={`Open ${project.title}`}
+                      >
+                        <ArrowUpRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+                      </a>
+                    )}
+                  </div>
                 </div>
 
-                <h3 className="font-display text-lg font-normal text-[var(--color-ink)] mb-2">
+                <h3 className="text-lg font-bold text-[var(--fg-page)] mb-2.5 group-hover:text-[var(--accent)] transition-colors">
                   {(project.link || project.github) ? (
                     <a
                       href={project.link || project.github}
@@ -99,27 +103,26 @@ export default function Projects() {
                     project.title
                   )}
                 </h3>
-
-                <p className="text-xs sm:text-sm text-[var(--color-ink-2)] leading-relaxed mb-4">
+                <p className="text-xs sm:text-sm text-[var(--muted-fg)] leading-relaxed mb-6">
                   {project.description}
                 </p>
               </div>
 
-              {/* Tags */}
-              <div className="flex flex-wrap gap-1.5 pt-3 border-t border-[var(--color-rule)]">
-                {project.tags.map((tag) => (
-                  <span
-                    key={tag}
-                    className="text-[11px] text-[var(--color-muted)] font-normal"
-                  >
-                    #{tag}
-                  </span>
-                ))}
+              <div className="pt-4 border-t border-[var(--subtle-border)]">
+                <div className="flex flex-wrap gap-1.5">
+                  {project.tags.map((tag) => (
+                    <span
+                      key={tag}
+                      className="text-[10px] font-mono px-2 py-0.5 rounded-full bg-[var(--muted-bg)] text-[var(--fg-page)] border border-[var(--subtle-border)]"
+                    >
+                      {tag}
+                    </span>
+                  ))}
+                </div>
               </div>
-            </article>
+            </div>
           ))}
         </div>
-
       </div>
     </section>
   );

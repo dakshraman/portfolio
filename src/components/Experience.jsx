@@ -1,90 +1,88 @@
 'use client';
 
-import { Calendar, MapPin, FileText, ArrowUpRight } from 'lucide-react';
+import { Calendar, MapPin, ArrowUpRight, FileText } from 'lucide-react';
 import { experiences } from '@/data/portfolio';
 
 export default function Experience() {
   return (
-    <section id="experience" className="py-20 md:py-28 relative border-t border-[var(--color-rule)]">
-      <div className="max-w-5xl mx-auto px-4 sm:px-6">
-        
+    <section id="experience" className="py-20 md:py-28 relative">
+      <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-12">
         {/* Section Header */}
-        <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+        <div className="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-4">
           <div>
-            <p className="text-xs font-medium text-[var(--color-accent)] mb-2">
-              Career Experience
-            </p>
-            <h2 className="font-display text-3xl sm:text-4xl font-normal text-[var(--color-ink)]">
-              Work history &amp; engineering leadership.
+            <div className="section-label">
+              Career Journey
+            </div>
+            <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-[var(--fg-page)]">
+              Experience &amp; track record.
             </h2>
           </div>
           <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4">
-            <p className="text-xs sm:text-sm text-[var(--color-ink-2)] max-w-sm">
-              4+ years engineering scalable web APIs, real-time mobile platforms, and Linux cloud infrastructure.
+            <p className="text-sm text-[var(--muted-fg)] max-w-md">
+              4+ years partnering with remote engineering teams and scaling distributed software products across healthcare, edtech, and SaaS.
             </p>
             <a
               href="/Raman-Daksh.pdf"
               target="_blank"
               rel="noopener noreferrer"
-              className="btn-ghost text-xs shrink-0 inline-flex items-center gap-1.5"
+              className="btn-ghost text-xs font-mono shrink-0 inline-flex items-center gap-1.5"
               title="Download Raman Daksh Resume PDF"
             >
-              <FileText className="w-3.5 h-3.5 text-[var(--color-accent)]" aria-hidden="true" />
+              <FileText className="w-3.5 h-3.5 text-[var(--accent)]" />
               <span>Resume PDF</span>
-              <ArrowUpRight className="w-3 h-3" aria-hidden="true" />
+              <ArrowUpRight className="w-3 h-3" />
             </a>
           </div>
         </div>
 
-        {/* Studio Specimen Set Rows */}
-        <div className="border-t border-[var(--color-ink)]">
+        {/* Timeline List */}
+        <div className="relative border-l border-[var(--subtle-border)] ml-3 md:ml-6 space-y-10">
           {experiences.map((exp) => (
-            <article 
-              key={`${exp.company}-${exp.period}`}
-              className="py-8 border-b border-[var(--color-rule)] grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-6 items-start"
-            >
-              {/* Left Column: Period & Location */}
-              <div className="md:col-span-3 text-xs text-[var(--color-muted)] space-y-1">
-                <div className="font-medium text-[var(--color-ink)] tabular-nums">
-                  {exp.period}
-                </div>
-                <div className="flex items-center gap-1">
-                  <MapPin className="w-3 h-3 text-[var(--color-accent)] shrink-0" aria-hidden="true" />
-                  <span>{exp.location}</span>
-                </div>
-              </div>
+            <div key={`${exp.company}-${exp.period}`} className="relative pl-7 md:pl-10 group">
+              {/* Timeline marker */}
+              <span className="absolute -left-[5px] top-1.5 w-2.5 h-2.5 rounded-full bg-[var(--card-border)] group-hover:bg-[var(--accent)] transition-colors ring-4 ring-[var(--bg-page)]" />
 
-              {/* Middle Column: Role & Company & Description */}
-              <div className="md:col-span-9 space-y-3">
-                <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
-                  <h3 className="font-display text-xl sm:text-2xl font-normal text-[var(--color-ink)]">
-                    {exp.role}
-                  </h3>
-                  <span className="text-xs font-medium text-[var(--color-accent)]">
-                    {exp.company}
-                  </span>
+              <div className="bento-card p-6 md:p-8 hover:-translate-y-0.5 transition-all">
+                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
+                  <div>
+                    <h3 className="text-xl font-bold text-[var(--fg-page)] group-hover:text-[var(--accent)] transition-colors">
+                      {exp.role}
+                    </h3>
+                    <div className="text-sm font-semibold text-[var(--accent)] mt-0.5">
+                      {exp.company}
+                    </div>
+                  </div>
+
+                  <div className="flex items-center gap-3 text-xs font-mono text-[var(--muted-fg)]">
+                    <span className="inline-flex items-center gap-1">
+                      <Calendar className="w-3.5 h-3.5" />
+                      {exp.period}
+                    </span>
+                    <span className="inline-flex items-center gap-1">
+                      <MapPin className="w-3.5 h-3.5" />
+                      {exp.location}
+                    </span>
+                  </div>
                 </div>
 
-                <p className="text-sm text-[var(--color-ink-2)] leading-relaxed">
+                <p className="text-sm text-[var(--muted-fg)] leading-relaxed mb-5">
                   {exp.description}
                 </p>
 
-                {/* Technologies List */}
-                <div className="flex flex-wrap gap-1.5 pt-1">
+                <div className="flex flex-wrap gap-2">
                   {exp.technologies.map((tech) => (
                     <span
                       key={tech}
-                      className="text-xs px-2 py-0.5 rounded-[2px] bg-[var(--color-paper-2)] text-[var(--color-ink)] border border-[var(--color-rule)]"
+                      className="text-xs font-mono px-2.5 py-1 rounded-md bg-[var(--muted-bg)] text-[var(--fg-page)] border border-[var(--subtle-border)]"
                     >
                       {tech}
                     </span>
                   ))}
                 </div>
               </div>
-            </article>
+            </div>
           ))}
         </div>
-
       </div>
     </section>
   );

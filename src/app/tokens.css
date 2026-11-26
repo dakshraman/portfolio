@@ -30,7 +30,7 @@
   --color-dot: color-mix(in oklab, var(--color-ink) 20%, transparent);
   --color-mark: color-mix(in oklab, var(--color-ink) 72%, transparent);
   --font-display: "Hedvig Letters Serif", ui-serif, Georgia, serif;
-  --font-body: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Geist", ui-sans-serif, system-ui, sans-serif;
   --font-outlier: "Sofia Sans Extra Condensed", "Arial Narrow", ui-sans-serif, sans-serif;
   --radius-card: 3px;
   --radius-pill: 3px;
@@ -69,21 +69,6 @@
   --z-tooltip: 600;
   --rule-hair: 1px;
   --display-weight: 400;
-}
-:root.dark, :root[data-theme="dark"] {
-  --color-paper: oklch(16% 0.015 245);
-  --color-paper-2: oklch(20% 0.02 245);
-  --color-paper-3: oklch(24% 0.025 245);
-  --color-paper-hi: oklch(18% 0.018 245);
-  --color-ink: oklch(96% 0.008 215);
-  --color-ink-2: oklch(80% 0.012 220);
-  --color-muted: oklch(65% 0.016 225);
-  --color-rule: oklch(28% 0.012 245);
-  --color-accent: oklch(72% 0.17 50);
-  --color-accent-ink: oklch(14% 0.03 250);
-  --color-focus: oklch(62% 0.16 48);
-  --color-dot: color-mix(in oklab, var(--color-ink) 12%, transparent);
-  --color-mark: color-mix(in oklab, var(--color-ink) 45%, transparent);
 }
 @media (max-width: 60rem) { :root { --gutter: 24px; --section-gap-s: 80px; --section-gap: 96px; --section-gap-l: 120px; } }
 @media (max-width: 40rem) { :root { --gutter: 16px; --section-gap-s: 56px; --section-gap: 72px; --section-gap-l: 96px; --gap-columns: 16px; } }

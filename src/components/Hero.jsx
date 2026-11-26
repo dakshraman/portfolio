@@ -2,11 +2,13 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
-import { Copy, Check, FileText, ArrowDown } from 'lucide-react';
+import { ArrowUpRight, Copy, Check, ArrowDown, FileText, Download } from 'lucide-react';
 import { siteConfig } from '@/data/portfolio';
+import { useLocale } from '@/context/LocaleContext';
 
 export default function Hero() {
   const [copied, setCopied] = useState(false);
+  const { country, localTimeStr } = useLocale();
 
   const copyEmail = () => {
     navigator.clipboard.writeText(siteConfig.email);
@@ -15,86 +17,93 @@ export default function Hero() {
   };
 
   return (
-    <section className="relative pt-28 pb-16 md:pt-36 md:pb-24 overflow-hidden bg-grid-pattern">
-      <div className="max-w-5xl mx-auto px-4 sm:px-6">
+    <section className="relative pt-24 pb-8 md:pt-32 md:pb-16 overflow-hidden bg-grid-pattern">
+      <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 relative z-10">
         
-        <div className="py-4 md:py-8 space-y-8">
-          
-          {/* Studio Wordmark & Heading Group */}
+        <div className="max-w-4xl py-6 md:py-12 space-y-8 md:space-y-10">
+          {/* Eyebrow Status */}
           <div className="space-y-4">
-            <p className="text-xs font-medium text-[var(--color-muted)]">
-              Raman Daksh, Senior Software Engineer
-            </p>
-            <h1 className="font-display text-4xl sm:text-6xl md:text-7xl font-normal text-[var(--color-ink)] leading-[1.04] max-w-3xl">
+            <div className="flex flex-wrap items-center gap-2 text-xs font-mono uppercase tracking-wider text-[var(--muted-fg)]">
+              <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse shrink-0" />
+              <span className="text-[var(--fg-page)] font-bold">Raman Daksh</span>
+              <span>&bull;</span>
+              <span>Senior Software Engineer &bull; Full-Stack Architect</span>
+              {country && (
+                <>
+                  <span className="hidden sm:inline">&bull;</span>
+                  <span className="hidden sm:inline text-emerald-500 font-medium">
+                    {country.flag} {country.name} ({country.overlap})
+                  </span>
+                </>
+              )}
+            </div>
+
+            {/* Swiss Large Statement Headline */}
+            <h1 className="text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tight text-[var(--fg-page)] leading-[1.05]">
               Engineering resilient systems and fluid interfaces.
             </h1>
           </div>
 
-          {/* Lead Sentence in Geist */}
-          <p className="text-base sm:text-lg text-[var(--color-ink-2)] leading-relaxed max-w-2xl font-normal">
-            Architecting high-throughput Laravel APIs, cross-platform Flutter applications, and compiled Go daemons.
+          {/* Subtext */}
+          <p className="text-lg sm:text-xl text-[var(--muted-fg)] leading-relaxed max-w-2xl font-normal">
+            I help startups turn complex ideas into production software — from relational schemas and high-throughput APIs to store-ready iOS &amp; Android apps.
           </p>
 
-          {/* Actions: Cadmium Orange Primary + Ghost CV + Email */}
-          <div className="flex flex-wrap items-center gap-3 pt-2">
-            <a
-              href="#highlights"
-              className="btn-primary"
-            >
-              <span>Inspect flagships</span>
-              <ArrowDown className="w-3.5 h-3.5" />
-            </a>
-
-            <a
-              href="/Raman-Daksh.pdf"
-              download="Raman-Daksh-Resume.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn-ghost"
-              title="Download Raman Daksh Resume PDF"
-            >
-              <FileText className="w-3.5 h-3.5" />
-              <span>Download CV (PDF)</span>
-            </a>
-
-            <button
-              type="button"
-              onClick={copyEmail}
-              className="btn-ghost"
-              title="Copy email to clipboard"
-            >
-              {copied ? (
-                <span className="flex items-center gap-1.5 text-[var(--color-accent)] font-medium">
-                  <Check className="w-3.5 h-3.5" /> Copied {siteConfig.email}
-                </span>
-              ) : (
-                <span className="flex items-center gap-1.5">
-                  <Copy className="w-3.5 h-3.5" /> {siteConfig.email}
-                </span>
-              )}
-            </button>
-          </div>
-
-          {/* Studio Proof Specifications Strip */}
-          <div className="pt-8 border-t border-[var(--color-rule)] grid grid-cols-2 sm:grid-cols-4 gap-4 text-xs">
-            <div>
-              <span className="block text-[var(--color-muted)] font-normal">Location</span>
-              <span className="text-[var(--color-ink)] font-medium">Dehradun, India</span>
+          {/* Single Quiet Hairline with Metadata and Minimal Links */}
+          <div className="pt-8 border-t border-[var(--subtle-border)] flex flex-col sm:flex-row sm:items-center justify-between gap-4 text-xs font-mono text-[var(--muted-fg)]">
+            <div className="flex flex-wrap items-center gap-3">
+              <span className="text-[var(--fg-page)] font-bold">4+ Years Experience</span>
+              <span>&bull;</span>
+              <span>20+ Products Shipped</span>
+              <span>&bull;</span>
+              <span className="text-emerald-500 font-semibold">Available for Hire</span>
             </div>
-            <div>
-              <span className="block text-[var(--color-muted)] font-normal">Experience</span>
-              <span className="text-[var(--color-ink)] font-medium">4+ years production</span>
-            </div>
-            <div>
-              <span className="block text-[var(--color-muted)] font-normal">Core Stack</span>
-              <span className="text-[var(--color-ink)] font-medium">Laravel, Flutter, Go, SQL</span>
-            </div>
-            <div>
-              <span className="block text-[var(--color-muted)] font-normal">Availability</span>
-              <span className="text-[var(--color-accent)] font-medium">Staff &amp; Contract</span>
+
+            <div className="flex flex-wrap items-center gap-4 text-[var(--fg-page)] font-medium">
+              <Link 
+                href="#contact" 
+                className="hover:text-[var(--accent)] transition-colors underline underline-offset-4"
+              >
+                Get in touch &rarr;
+              </Link>
+              
+              <Link 
+                href="#highlights" 
+                className="hover:text-[var(--accent)] transition-colors underline underline-offset-4"
+              >
+                See work &darr;
+              </Link>
+
+              <a
+                href="/Raman-Daksh.pdf"
+                download="Raman-Daksh-Resume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-[var(--accent)] text-[var(--accent)] transition-colors underline underline-offset-4 inline-flex items-center gap-1 font-semibold"
+                title="Download Raman Daksh Resume PDF"
+              >
+                <FileText className="w-3.5 h-3.5" />
+                <span>Download CV &darr;</span>
+              </a>
+
+              <button
+                type="button"
+                onClick={copyEmail}
+                className="hover:text-[var(--accent)] transition-colors cursor-pointer text-left"
+                title="Copy email to clipboard"
+              >
+                {copied ? (
+                  <span className="text-emerald-500 font-semibold flex items-center gap-1">
+                    <Check className="w-3.5 h-3.5" /> Copied Email
+                  </span>
+                ) : (
+                  <span className="flex items-center gap-1 text-[var(--muted-fg)] hover:text-[var(--fg-page)]">
+                    <Copy className="w-3.5 h-3.5" /> {siteConfig.email}
+                  </span>
+                )}
+              </button>
             </div>
           </div>
-
         </div>
 
       </div>

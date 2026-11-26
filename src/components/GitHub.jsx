@@ -95,7 +95,7 @@ export default function GitHub() {
             <div style={{ display: 'flex', alignItems: 'center', gap: '12px', marginTop: 'auto' }}>
               {repo.lang && (
                 <span style={{ display: 'flex', alignItems: 'center', gap: '5px' }}>
-                  <span style={{ width: '8px', height: '8px', borderRadius: '50%', background: langColors[repo.lang] || 'var(--color-muted)' }} />
+                  <span style={{ width: '8px', height: '8px', borderRadius: '50%', background: langColors[repo.lang] || '#999' }} />
                   <span style={{ fontSize: '0.65rem', color: 'var(--fg-dim)', fontFamily: 'var(--font-heading)', fontWeight: 600 }}>{repo.lang}</span>
                 </span>
               )}

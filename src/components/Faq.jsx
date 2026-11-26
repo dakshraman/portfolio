@@ -12,19 +12,18 @@ export default function Faq() {
   };
 
   return (
-    <section className="py-20 md:py-28 relative border-t border-[var(--color-rule)]">
-      <div className="max-w-4xl mx-auto px-4 sm:px-6">
-        
+    <section className="py-20 md:py-28 relative">
+      <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
-        <div className="text-left mb-12">
-          <p className="text-xs font-medium text-[var(--color-accent)] mb-2">
+        <div className="text-center mb-14">
+          <div className="section-label">
             Frequently Asked Questions
-          </p>
-          <h2 className="font-display text-3xl sm:text-4xl font-normal text-[var(--color-ink)] mb-3">
-            Engagement terms and project details.
+          </div>
+          <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-[var(--fg-page)] mb-3">
+            Everything you need to know.
           </h2>
-          <p className="text-xs sm:text-sm text-[var(--color-ink-2)] max-w-lg">
-            Answers regarding rates, timezone overlap, delivery timelines, and project collaboration.
+          <p className="text-sm text-[var(--muted-fg)] max-w-lg mx-auto">
+            Clear answers regarding rates, timezone overlap, delivery timelines, and project engagements.
           </p>
         </div>
 
@@ -36,26 +35,25 @@ export default function Faq() {
             return (
               <div
                 key={item.question}
-                className="sheet"
+                className="bento-card transition-all"
               >
                 <button
                   onClick={() => toggle(idx)}
-                  className="w-full py-4 px-5 text-left flex items-center justify-between gap-4 focus:outline-none cursor-pointer"
+                  className="w-full py-5 px-6 text-left flex items-center justify-between gap-4 focus:outline-none cursor-pointer"
                   aria-expanded={isOpen}
                 >
-                  <span className="text-sm font-medium text-[var(--color-ink)]">
+                  <span className="text-base font-semibold text-[var(--fg-page)] tracking-tight">
                     {item.question}
                   </span>
                   <ChevronDown
-                    className={`w-4 h-4 text-[var(--color-muted)] shrink-0 transition-transform duration-200 ${
-                      isOpen ? 'rotate-180 text-[var(--color-accent)]' : ''
+                    className={`w-5 h-5 text-[var(--muted-fg)] shrink-0 transition-transform duration-200 ${
+                      isOpen ? 'rotate-180 text-[var(--accent)]' : ''
                     }`}
-                    aria-hidden="true"
                   />
                 </button>
 
                 {isOpen && (
-                  <div className="px-5 pb-5 text-xs sm:text-sm text-[var(--color-ink-2)] leading-relaxed border-t border-[var(--color-rule)] pt-3">
+                  <div className="px-6 pb-6 text-sm text-[var(--muted-fg)] leading-relaxed border-t border-[var(--subtle-border)] pt-4 animate-in fade-in duration-200">
                     {item.answer}
                   </div>
                 )}
@@ -63,7 +61,6 @@ export default function Faq() {
             );
           })}
         </div>
-
       </div>
     </section>
   );
