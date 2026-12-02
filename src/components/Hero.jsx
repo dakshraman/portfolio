@@ -27,14 +27,6 @@ export default function Hero() {
               <span className="text-[var(--fg-page)] font-medium">Raman Daksh</span>
               <span>&middot;</span>
               <span>Senior Software Engineer &amp; Full-Stack Architect</span>
-              {country && (
-                <>
-                  <span className="hidden sm:inline">&middot;</span>
-                  <span className="hidden sm:inline text-emerald-500 font-medium">
-                    {country.name} &middot; {country.overlap}
-                  </span>
-                </>
-              )}
             </div>
 
             {/* Swiss Large Statement Headline */}
