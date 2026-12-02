@@ -3,42 +3,35 @@
 import { 
   ArrowUpRight, 
   ExternalLink, 
-  Check 
+  Check,
+  Lock
 } from 'lucide-react';
 import { GithubIcon } from './Icons';
 
 function LiveBrowserFrame({ url, title }) {
   return (
-    <div className="rounded-2xl border border-[var(--card-border)] bg-[var(--card-bg)] shadow-2xl overflow-hidden flex flex-col group/browser">
-      {/* Browser Chrome Header */}
-      <div className="px-3 sm:px-4 py-2 sm:py-3 bg-[var(--muted-bg)] border-b border-[var(--subtle-border)] flex items-center justify-between gap-2 sm:gap-3">
-        {/* macOS Traffic Lights */}
-        <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
-          <span className="w-2.5 h-2.5 sm:w-3 sm:h-3 rounded-full bg-[#ff5f56]/90 border border-[#e0443e]" />
-          <span className="w-2.5 h-2.5 sm:w-3 sm:h-3 rounded-full bg-[#ffbd2e]/90 border border-[#dea123]" />
-          <span className="w-2.5 h-2.5 sm:w-3 sm:h-3 rounded-full bg-[#27c93f]/90 border border-[#1aab29]" />
-        </div>
-
-        {/* Address Bar */}
-        <div className="flex-1 max-w-md mx-auto flex items-center gap-1.5 sm:gap-2 px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-lg bg-[var(--card-bg)] border border-[var(--subtle-border)] text-[11px] sm:text-xs font-mono text-[var(--muted-fg)] truncate">
-          <span className="text-emerald-500 font-bold text-[10px]">🔒</span>
+    <div className="rounded-xl border border-[var(--card-border)] bg-[var(--card-bg)] overflow-hidden flex flex-col isolate">
+      {/* Minimal Preview Header */}
+      <div className="px-3 sm:px-4 py-2.5 bg-[var(--muted-bg)] border-b border-[var(--subtle-border)] flex items-center justify-between gap-3">
+        <div className="flex items-center gap-2 min-w-0 text-xs font-mono text-[var(--muted-fg)]">
+          <Lock className="w-3.5 h-3.5 text-[var(--muted-fg)] shrink-0" />
           <span className="truncate text-[var(--fg-page)]">{url}</span>
         </div>
 
-        {/* External Link Action */}
         <a
           href={url}
           target="_blank"
           rel="noopener noreferrer"
-          className="shrink-0 p-1.5 rounded-lg hover:bg-[var(--card-bg)] text-[var(--muted-fg)] hover:text-[var(--fg-page)] transition-colors"
+          className="shrink-0 inline-flex items-center gap-1 px-2.5 py-1 rounded-lg hover:bg-[var(--card-bg)] text-xs font-mono text-[var(--muted-fg)] hover:text-[var(--fg-page)] transition-colors"
           title={`Open ${title} in new tab`}
         >
-          <ExternalLink className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
+          <span className="hidden sm:inline">Open</span>
+          <ExternalLink className="w-3.5 h-3.5" />
         </a>
       </div>
 
       {/* Live Site Container */}
-      <div className="relative w-full h-[260px] sm:h-[440px] lg:h-[560px] bg-[var(--card-bg)]">
+      <div className="relative w-full h-[260px] sm:h-[420px] lg:h-[520px] bg-[var(--bg-page)] z-0 overflow-hidden">
         <iframe
           src={url}
           title={title}
@@ -47,16 +40,16 @@ function LiveBrowserFrame({ url, title }) {
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
         />
 
-        {/* Mobile Touch Overlay - Prevents iframe scrolling lock while allowing direct tap to open */}
+        {/* Mobile Touch Overlay */}
         <div className="absolute inset-x-0 bottom-0 sm:hidden p-2.5 bg-gradient-to-t from-black/80 via-black/40 to-transparent flex items-center justify-between pointer-events-auto">
-          <span className="text-[11px] font-mono text-white/90 truncate mr-2">Live Demo Sandbox</span>
+          <span className="text-[11px] font-mono text-white/90 truncate mr-2">Live preview</span>
           <a
             href={url}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[var(--accent)] text-white text-xs font-semibold shadow-md shrink-0 active:scale-95 transition-transform"
+            className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-[var(--accent)] text-white text-xs font-medium shrink-0 active:scale-[0.97] transition-transform"
           >
-            <span>Open Live</span>
+            <span>Open live</span>
             <ExternalLink className="w-3 h-3" />
           </a>
         </div>
@@ -67,14 +60,14 @@ function LiveBrowserFrame({ url, title }) {
 
 export default function Highlights() {
   return (
-    <section id="highlights" className="py-20 md:py-32 relative">
+    <section id="highlights" className="py-16 md:py-24 relative">
       <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 relative z-10">
         {/* Section Header */}
-        <div className="max-w-4xl mb-16 md:mb-24">
+        <div className="max-w-4xl mb-12 md:mb-16">
           <div className="section-label">
-            Featured Flagships
+            Featured flagships
           </div>
-          <h2 className="text-3xl sm:text-5xl font-bold tracking-tight text-[var(--fg-page)] leading-tight mb-5">
+          <h2 className="text-3xl sm:text-5xl font-semibold tracking-tight text-[var(--fg-page)] leading-tight mb-4">
             Engineered for scale, speed, and real-world impact.
           </h2>
           <p className="text-base sm:text-lg text-[var(--muted-fg)] leading-relaxed max-w-3xl font-normal">
@@ -83,22 +76,22 @@ export default function Highlights() {
         </div>
 
         {/* Flagship Showcases Stack */}
-        <div className="space-y-16 md:space-y-28">
+        <div className="space-y-12 md:space-y-20">
 
           {/* ========================================================
               FLAGSHIP 01: CloudDeck (Cloud & DevOps)
               ======================================================== */}
-          <div className="bento-card p-6 sm:p-8 lg:p-10 border border-[var(--card-border)] relative overflow-hidden group">
+          <div className="bento-card p-6 sm:p-8 lg:p-10 border border-[var(--card-border)] relative overflow-hidden">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
               {/* Content Column */}
               <div className="lg:col-span-6 space-y-6">
-                <div className="flex flex-wrap items-center gap-2.5">
-                  <span className="text-xs font-mono font-bold tracking-wider px-3 py-1 rounded-full bg-[var(--accent)]/10 text-[var(--accent)] border border-[var(--accent)]/20">
-                    FLAGSHIP #01 &bull; CLOUD &amp; DEVOPS
+                <div className="flex flex-wrap items-center gap-3 text-xs font-mono">
+                  <span className="text-[var(--accent)] font-medium">
+                    Flagship 01 &middot; Cloud &amp; DevOps
                   </span>
-                  <span className="inline-flex items-center gap-1.5 text-[11px] font-mono text-emerald-500 bg-emerald-500/10 px-2.5 py-1 rounded-full border border-emerald-500/20">
-                    <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
-                    Live Production Release
+                  <span className="inline-flex items-center gap-1.5 text-emerald-500">
+                    <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
+                    Live production
                   </span>
                 </div>
 
@@ -246,7 +239,7 @@ export default function Highlights() {
                     <div className="text-[10px] sm:text-[11px] font-mono text-[var(--muted-fg)] mt-0.5 truncate">Native UI Feel</div>
                   </div>
                   <div className="p-2.5 sm:p-3.5 rounded-xl sm:rounded-2xl bg-[var(--muted-bg)] border border-[var(--subtle-border)] text-center sm:text-left">
-                    <div className="text-base sm:text-2xl font-bold text-[var(--accent)] font-mono">iOS &amp; Android</div>
+                    <div className="text-base sm:text-xl font-semibold text-[var(--accent)] font-mono whitespace-nowrap">iOS / Android</div>
                     <div className="text-[10px] sm:text-[11px] font-mono text-[var(--muted-fg)] mt-0.5 truncate">One Codebase</div>
                   </div>
                 </div>

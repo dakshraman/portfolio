@@ -125,7 +125,7 @@ export default function Footer() {
                 {copied ? 'Copied ✓' : siteConfig.email}
               </button>
               <div className="text-emerald-500 font-medium flex items-center gap-1.5">
-                <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
+                <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
                 <span>Available for Hire</span>
               </div>
             </div>

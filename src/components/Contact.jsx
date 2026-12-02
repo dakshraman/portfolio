@@ -257,7 +257,7 @@ ${formState.message}
               {/* Worldwide Localization Trust Card (Auto-detected Region) */}
               <div className="bento-card p-3.5 sm:p-4 flex items-center justify-between text-xs font-mono">
                 <div className="flex items-center gap-3 min-w-0">
-                  <span className="text-2xl leading-none shrink-0">{country.flag}</span>
+                  <span className="text-xs font-mono font-semibold px-2 py-0.5 rounded bg-[var(--muted-bg)] border border-[var(--subtle-border)] text-[var(--fg-page)] shrink-0">{country.code}</span>
                   <div className="truncate min-w-0">
                     <div className="text-[var(--fg-page)] font-bold flex items-center gap-1.5 truncate">
                       <span className="truncate">{country.name}</span>

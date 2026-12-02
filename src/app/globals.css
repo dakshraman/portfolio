@@ -145,123 +145,103 @@
     linear-gradient(to bottom, var(--grid-color) 1px, transparent 1px);
 }
 
-/* Apple Ambient Radial Glow */
-.editorial-glow {
-  position: absolute;
-  border-radius: 9999px;
-  filter: blur(100px);
-  pointer-events: none;
-  opacity: 0.35;
-  background: radial-gradient(circle, var(--accent-glow-strong) 0%, rgba(0, 113, 227, 0) 70%);
-}
+/* Editorial Glow removed per unslop */
 
-/* Apple Bento Card Base with Full Frosted Glass */
+/* Card Base with quiet hairline & surface step */
 .bento-card {
   background: var(--card-bg);
-  backdrop-filter: blur(24px) saturate(190%);
-  -webkit-backdrop-filter: blur(24px) saturate(190%);
   border: 1px solid var(--card-border);
-  border-radius: 1.5rem;
-  box-shadow: var(--glass-inner-highlight), 0 4px 24px -4px rgba(0, 0, 0, 0.04);
-  transition: border-color 0.3s cubic-bezier(0.16, 1, 0.3, 1), transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  border-radius: 1.25rem;
+  box-shadow: 0 2px 10px -2px rgba(0, 0, 0, 0.04);
+  transition: border-color 180ms cubic-bezier(0.22, 1, 0.36, 1), background-color 180ms cubic-bezier(0.22, 1, 0.36, 1);
   position: relative;
   overflow: hidden;
 }
 
 .bento-card:hover {
-  border-color: var(--card-hover-border);
-  box-shadow: var(--glass-inner-highlight), 0 16px 40px -10px var(--accent-glow);
+  border-color: var(--border-thick);
 }
 
-/* Frosted Glass Navigation Pill */
+/* Frosted Glass Navigation Pill (Apple-style translucent material) */
 .nav-glass {
   background-color: var(--nav-bg);
-  backdrop-filter: blur(28px) saturate(190%);
-  -webkit-backdrop-filter: blur(28px) saturate(190%);
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
   border: 1px solid var(--card-border);
-  box-shadow: var(--glass-inner-highlight), 0 8px 32px -4px rgba(0, 0, 0, 0.2);
+  box-shadow: 0 4px 24px -4px rgba(0, 0, 0, 0.12);
 }
 
 /* Compatibility classes for existing subpages */
 .card {
   background: var(--card-bg);
-  backdrop-filter: blur(24px) saturate(190%);
-  -webkit-backdrop-filter: blur(24px) saturate(190%);
   border: 1px solid var(--card-border);
-  border-radius: 1.5rem;
+  border-radius: 1.25rem;
   padding: 1.75rem;
-  box-shadow: var(--glass-inner-highlight), 0 4px 24px -6px rgba(0, 0, 0, 0.04);
+  box-shadow: 0 2px 10px -2px rgba(0, 0, 0, 0.04);
 }
 
 .section-label {
-  font-family: var(--font-heading);
-  font-size: 0.72rem;
-  text-transform: uppercase;
-  letter-spacing: 0.12em;
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  letter-spacing: 0.01em;
   color: var(--accent);
   margin-bottom: 0.75rem;
   display: inline-block;
-  font-weight: 600;
+  font-weight: 500;
 }
 
-/* Apple Pill Primary Button */
+/* Primary Button - Instant press feedback, no colored glow */
 .btn-primary {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 8px;
   font-family: var(--font-body);
-  font-size: 0.85rem;
+  font-size: 0.875rem;
   font-weight: 500;
   letter-spacing: -0.01em;
-  padding: 12px 24px;
-  border-radius: var(--radius-full);
+  padding: 10px 20px;
+  border-radius: var(--radius-sm);
   background: var(--accent);
   color: #ffffff !important;
   text-decoration: none;
-  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
-  box-shadow: 0 4px 16px var(--accent-glow);
+  transition: background-color 150ms ease-out, transform 100ms ease-out;
 }
 
 .btn-primary:hover {
   background: var(--accent-hover);
-  transform: scale(1.02);
-  box-shadow: 0 6px 20px var(--accent-glow-strong);
 }
 
 .btn-primary:active {
-  transform: scale(0.98);
+  transform: scale(0.97);
 }
 
-/* Apple Frosted Ghost Button */
+/* Ghost Button - Instant press feedback */
 .btn-ghost {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 8px;
   font-family: var(--font-body);
-  font-size: 0.85rem;
+  font-size: 0.875rem;
   font-weight: 500;
   letter-spacing: -0.01em;
-  padding: 12px 24px;
-  border-radius: var(--radius-full);
+  padding: 10px 20px;
+  border-radius: var(--radius-sm);
   background: var(--muted-bg);
   color: var(--fg-page) !important;
   border: 1px solid var(--card-border);
   text-decoration: none;
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: background-color 150ms ease-out, border-color 150ms ease-out, transform 100ms ease-out;
 }
 
 .btn-ghost:hover {
   background: var(--card-bg);
-  border-color: var(--card-hover-border);
-  transform: scale(1.02);
+  border-color: var(--border-thick);
 }
 
 .btn-ghost:active {
-  transform: scale(0.98);
+  transform: scale(0.97);
 }
 
 /* Continuous Marquee Animation for Technical Arsenal */

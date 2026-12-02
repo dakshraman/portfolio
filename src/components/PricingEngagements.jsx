@@ -456,7 +456,7 @@ export default function PricingEngagements() {
 
         {/* Dynamic Country Localization Banner (Auto-detected for Visitor Region) */}
         <div className="mt-8 p-3.5 sm:p-4 rounded-2xl bg-[var(--muted-bg)] border border-[var(--subtle-border)] flex items-center gap-2.5 sm:gap-3 text-xs font-mono">
-          <span className="text-xl leading-none shrink-0">{country.flag}</span>
+          <span className="text-xs font-mono font-semibold px-2 py-0.5 rounded bg-[var(--muted-bg)] border border-[var(--subtle-border)] text-[var(--fg-page)] shrink-0">{country.code}</span>
           <div className="leading-snug text-[var(--fg-page)]">
             Rates automatically localized for <strong className="text-[var(--fg-page)]">{country.name}</strong> ({country.currency} &bull; {country.symbol}) &bull;{' '}
             <span className="text-emerald-500 font-medium">{country.overlap}</span>
