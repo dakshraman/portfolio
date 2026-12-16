@@ -62,7 +62,7 @@ export default function ThemeToggle() {
       className="relative w-9 h-9 rounded-full flex items-center justify-center border border-[var(--card-border)] bg-[var(--card-bg)] hover:border-[var(--accent)] text-[var(--fg-page)] transition-all cursor-pointer shadow-xs hover:scale-105 active:scale-95"
     >
       {theme === 'dark' ? (
-        <Sun className="w-4 h-4 text-amber-400 transition-transform hover:rotate-45" />
+        <Sun className="w-4 h-4 text-current transition-transform hover:rotate-45" />
       ) : (
         <Moon className="w-4 h-4 text-zinc-700 transition-transform hover:-rotate-12" />
       )}

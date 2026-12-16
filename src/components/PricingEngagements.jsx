@@ -3,19 +3,16 @@
 import { useState, useRef } from 'react';
 import Link from 'next/link';
 import { motion, AnimatePresence } from 'framer-motion';
-import { 
-  Check, 
-  ArrowRight, 
-  Zap, 
-  ShieldCheck, 
-  Sparkles, 
-  Clock, 
-  Code2, 
-  Rocket, 
-  Layers, 
-  HelpCircle,
+import {
+  Check,
+  ArrowRight,
+  Zap,
+  ShieldCheck,
+  Sparkles,
+  Clock,
+  Code2,
+  Rocket,
   Calendar,
-  Globe
 } from 'lucide-react';
 import { useLocale } from '@/context/LocaleContext';
 
@@ -30,7 +27,7 @@ export default function PricingEngagements() {
   const [tilt, setTilt] = useState({ rotateX: 0, rotateY: 0 });
 
   const handleMouseMove = (e) => {
-    if (typeof window !== 'undefined' && window.matchMedia('(hover: none)').matches) return;
+    if (typeof window !== 'undefined' && window.matchMedia('(hover: none), (prefers-reduced-motion: reduce)').matches) return;
     if (!cardRef.current) return;
     const rect = cardRef.current.getBoundingClientRect();
     const x = e.clientX - rect.left;
@@ -55,15 +52,8 @@ export default function PricingEngagements() {
       <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-12">
         {/* Section Header */}
         <div className="text-center max-w-2xl mx-auto mb-12">
-          <div className="section-label">
-            Transparent Engagements
-          </div>
-          <h2 className="text-3xl sm:text-5xl font-bold tracking-tight text-[var(--fg-page)] mb-4">
-            Straightforward pricing. No surprise invoices.
-          </h2>
-          <p className="text-base text-[var(--muted-fg)] leading-relaxed font-normal">
-            Choose between fixed-price product sprints with guaranteed milestone delivery, or flexible fractional capacity embedded directly into your engineering team.
-          </p>
+          <h2 className="text-3xl sm:text-5xl font-bold tracking-tight text-[var(--fg-page)] mb-4">Ways to work together</h2>
+          <p className="text-base text-[var(--muted-fg)] leading-relaxed font-normal">Choose a fixed-price sprint for a defined release or reserve engineering time for ongoing work.</p>
         </div>
 
         {/* Animate-UI Sliding Pill Tabs */}
@@ -149,7 +139,7 @@ export default function PricingEngagements() {
                   <div className="flex items-center justify-between mb-4">
                     <span className="inline-flex items-center gap-1.5 text-xs font-mono font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-[var(--accent)] text-white shadow-xs">
                       <Sparkles className="w-3.5 h-3.5" />
-                      Most Popular
+                      Fixed sprint
                     </span>
                     <span className="text-xs font-mono text-[var(--muted-fg)] flex items-center gap-1">
                       <Clock className="w-3.5 h-3.5 text-[var(--accent)]" />

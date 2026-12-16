@@ -12,21 +12,14 @@ const projectTags = [
 
 export default function Testimonials() {
   return (
-    <section className="py-20 md:py-32 relative">
+    <section id="testimonials" className="py-20 md:py-32 relative">
       <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-12">
         {/* Section Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
           <div>
-            <div className="section-label">
-              Client Endorsements
-            </div>
-            <h2 className="text-3xl sm:text-5xl font-bold tracking-tight text-[var(--fg-page)] leading-tight">
-              Trusted by engineering leads &amp; founders.
-            </h2>
+            <h2 className="text-3xl sm:text-5xl font-bold tracking-tight text-[var(--fg-page)] leading-tight">Client stories</h2>
           </div>
-          <p className="text-sm sm:text-base text-[var(--muted-fg)] max-w-md leading-relaxed font-normal">
-            Direct feedback from CTOs, product managers, and founders on production software shipped end-to-end.
-          </p>
+          <p className="text-sm sm:text-base text-[var(--muted-fg)] max-w-md leading-relaxed font-normal">Feedback from founders, engineering leads and product managers on the software we shipped together.</p>
         </div>
 
         {/* Testimonials Grid */}

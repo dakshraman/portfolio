@@ -1,14 +1,16 @@
 'use client';
 
-import { 
-  ArrowUpRight, 
-  ExternalLink, 
+import { useState } from 'react';
+import {
+  ArrowUpRight,
+  ExternalLink,
   Check,
-  Lock
+  Lock, Cloud, MapPin, Terminal, GraduationCap
 } from 'lucide-react';
 import { GithubIcon } from './Icons';
 
-function LiveBrowserFrame({ url, title }) {
+function LiveBrowserFrame({ url, title, icon: Icon, name, detail }) {
+  const [live, setLive] = useState(false);
   return (
     <div className="rounded-xl border border-[var(--card-border)] bg-[var(--card-bg)] overflow-hidden flex flex-col isolate">
       {/* Minimal Preview Header */}
@@ -23,55 +25,41 @@ function LiveBrowserFrame({ url, title }) {
           target="_blank"
           rel="noopener noreferrer"
           className="shrink-0 inline-flex items-center gap-1 px-2.5 py-1 rounded-lg hover:bg-[var(--card-bg)] text-xs font-mono text-[var(--muted-fg)] hover:text-[var(--fg-page)] transition-colors"
-          title={`Open ${title} in new tab`}
+          aria-label={`Open ${title} in new tab`}
         >
           <span className="hidden sm:inline">Open</span>
           <ExternalLink className="w-3.5 h-3.5" />
         </a>
       </div>
 
-      {/* Live Site Container */}
-      <div className="relative w-full h-[260px] sm:h-[420px] lg:h-[520px] bg-[var(--bg-page)] z-0 overflow-hidden">
-        <iframe
-          src={url}
-          title={title}
-          loading="eager"
-          className="w-full h-full border-0 pointer-events-none sm:pointer-events-auto"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-        />
-
-        {/* Mobile Touch Overlay */}
-        <div className="absolute inset-x-0 bottom-0 sm:hidden p-2.5 bg-gradient-to-t from-black/80 via-black/40 to-transparent flex items-center justify-between pointer-events-auto">
-          <span className="text-[11px] font-mono text-white/90 truncate mr-2">Live preview</span>
-          <a
-            href={url}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-[var(--accent)] text-white text-xs font-medium shrink-0 active:scale-[0.97] transition-transform"
-          >
-            <span>Open live</span>
-            <ExternalLink className="w-3 h-3" />
-          </a>
+      {live ? (
+        <div>
+          <iframe src={url} title={title} className="w-full h-[400px] border-0" />
+          <button className="close-preview" onClick={() => setLive(false)}>Close preview</button>
         </div>
-      </div>
+      ) : (
+        <button className="product-stage" onClick={() => setLive(true)} aria-label={`Load live preview of ${name}`}>
+          <span className="product-mark"><Icon size={64} strokeWidth={1.4}/></span>
+          <strong>{name}</strong>
+          <span>{detail}</span>
+          <span className="preview-link">Load live preview <ArrowUpRight size={16}/></span>
+        </button>
+      )}
     </div>
   );
 }
 
 export default function Highlights() {
   return (
-    <section id="highlights" className="py-16 md:py-24 relative">
+    <section id="highlights" className="scroll-mt-20 pt-8 pb-16 md:pb-24 relative">
       <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 relative z-10">
         {/* Section Header */}
-        <div className="max-w-4xl mb-12 md:mb-16">
-          <div className="section-label">
-            Featured flagships
-          </div>
+        <div className="max-w-4xl mb-8 md:mb-10">
           <h2 className="text-3xl sm:text-5xl font-semibold tracking-tight text-[var(--fg-page)] leading-tight mb-4">
-            Engineered for scale, speed, and real-world impact.
+            Selected projects
           </h2>
           <p className="text-base sm:text-lg text-[var(--muted-fg)] leading-relaxed max-w-3xl font-normal">
-            Deep architectural breakdowns of four production systems engineered end-to-end — spanning high-concurrency cloud control panels, hyper-local Flutter mobile apps, modular TypeScript tooling, and campus enterprise ERPs.
+            Explore the software I’ve shipped, from a cloud hosting panel to a neighborhood lending app.
           </p>
         </div>
 
@@ -85,20 +73,9 @@ export default function Highlights() {
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
               {/* Content Column */}
               <div className="lg:col-span-6 space-y-6">
-                <div className="flex flex-wrap items-center gap-3 text-xs font-mono">
-                  <span className="text-[var(--accent)] font-medium">
-                    Flagship 01 &middot; Cloud &amp; DevOps
-                  </span>
-                  <span className="inline-flex items-center gap-1.5 text-emerald-500">
-                    <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
-                    Live production
-                  </span>
-                </div>
-
+                <div>Open-source cloud hosting</div>
                 <div>
-                  <h3 className="text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight text-[var(--fg-page)] mb-3">
-                    CloudDeck — Open-Source Cloud Hosting Control Panel
-                  </h3>
+                  <h3 className="mb-3">CloudDeck</h3>
                   <p className="text-sm sm:text-base text-[var(--muted-fg)] leading-relaxed">
                     Traditional control panels consume over 1GB idle RAM before handling any traffic. CloudDeck was engineered with a Go daemon and Next.js frontend to idle under <strong className="text-[var(--fg-page)]">50MB RAM</strong>{' '}while managing multi-PHP (8.1–8.4), automated Let&apos;s Encrypt TLS, MariaDB, Postfix/Dovecot email, and PowerDNS.
                   </p>
@@ -148,7 +125,7 @@ export default function Highlights() {
                     rel="noopener noreferrer"
                     className="btn-primary w-full sm:w-auto"
                   >
-                    <span>Launch CloudDeck Demo</span>
+                    <span>Open CloudDeck</span>
                     <ArrowUpRight className="w-4 h-4" />
                   </a>
 
@@ -159,15 +136,16 @@ export default function Highlights() {
                     className="btn-ghost w-full sm:w-auto"
                   >
                     <GithubIcon className="w-4 h-4" />
-                    <span>Source Repository</span>
+                    <span>GitHub</span>
                   </a>
                 </div>
               </div>
 
               {/* Live Site Preview Column */}
               <div className="lg:col-span-6">
-                <LiveBrowserFrame 
-                  url="https://clouddeck.dakshraman.in" 
+                <LiveBrowserFrame
+                  icon={Cloud} name="CloudDeck" detail="Go and Next.js"
+                  url="https://clouddeck.dakshraman.in"
                   title="CloudDeck Control Panel"
                 />
               </div>
@@ -182,27 +160,18 @@ export default function Highlights() {
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
               {/* Live Site Preview (Order 2 on mobile, Order 1 on lg) */}
               <div className="lg:col-span-6 order-2 lg:order-1">
-                <LiveBrowserFrame 
-                  url="https://borrownearby.in" 
+                <LiveBrowserFrame
+                  icon={MapPin} name="Borrow Nearby" detail="Flutter and Laravel"
+                  url="https://borrownearby.in"
                   title="Borrow Nearby Platform"
                 />
               </div>
 
               {/* Content Column (Order 1 on mobile, Order 2 on lg) */}
               <div className="lg:col-span-6 space-y-6 order-1 lg:order-2">
-                <div className="flex flex-wrap items-center gap-2.5">
-                  <span className="text-xs font-mono font-bold tracking-wider px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-500 border border-emerald-500/20">
-                    FLAGSHIP #02 &bull; MOBILE APP &amp; REST API
-                  </span>
-                  <span className="inline-flex items-center gap-1.5 text-[11px] font-mono text-[var(--muted-fg)] bg-[var(--muted-bg)] px-2.5 py-1 rounded-full border border-[var(--subtle-border)]">
-                    Flutter iOS/Android + Laravel
-                  </span>
-                </div>
-
+                <div>Neighborhood lending marketplace</div>
                 <div>
-                  <h3 className="text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight text-[var(--fg-page)] mb-3">
-                    Borrow Nearby — Hyperlocal Peer-to-Peer Mobile Marketplace
-                  </h3>
+                  <h3 className="mb-3">Borrow Nearby</h3>
                   <p className="text-sm sm:text-base text-[var(--muted-fg)] leading-relaxed">
                     A live location-based community sharing platform deployed to production on iOS and Android. Built from concept to app store release, allowing neighbors to discover, lend, and borrow items with sub-50ms spatial queries, WebSocket real-time chat, and escrow protections.
                   </p>
@@ -252,7 +221,7 @@ export default function Highlights() {
                     rel="noopener noreferrer"
                     className="btn-primary w-full sm:w-auto"
                   >
-                    <span>Visit Live Platform</span>
+                    <span>Visit Borrow Nearby</span>
                     <ArrowUpRight className="w-4 h-4" />
                   </a>
                 </div>
@@ -268,19 +237,9 @@ export default function Highlights() {
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
               {/* Content Column */}
               <div className="lg:col-span-6 space-y-6">
-                <div className="flex flex-wrap items-center gap-2.5">
-                  <span className="text-xs font-mono font-bold tracking-wider px-3 py-1 rounded-full bg-purple-500/10 text-purple-500 border border-purple-500/20">
-                    FLAGSHIP #03 &bull; DEVELOPER TOOLKIT &amp; SDK
-                  </span>
-                  <span className="inline-flex items-center gap-1.5 text-[11px] font-mono text-[var(--muted-fg)] bg-[var(--muted-bg)] px-2.5 py-1 rounded-full border border-[var(--subtle-border)]">
-                    TypeScript &bull; Dual ESM/CJS
-                  </span>
-                </div>
-
+                <div>TypeScript developer tools</div>
                 <div>
-                  <h3 className="text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight text-[var(--fg-page)] mb-3">
-                    Devkit — Zero-Dependency TypeScript Utility Toolkit
-                  </h3>
+                  <h3 className="mb-3">Devkit</h3>
                   <p className="text-sm sm:text-base text-[var(--muted-fg)] leading-relaxed">
                     Eliminating boilerplate across full-stack repositories. Devkit packages battle-tested, zero-external-dependency utilities for cryptographically secure tokens, strict payload validation, API contract generators, and standardized logging with 100% strict typing.
                   </p>
@@ -330,7 +289,7 @@ export default function Highlights() {
                     rel="noopener noreferrer"
                     className="btn-primary w-full sm:w-auto"
                   >
-                    <span>Explore Devkit Docs</span>
+                    <span>Read the docs</span>
                     <ArrowUpRight className="w-4 h-4" />
                   </a>
                 </div>
@@ -338,8 +297,9 @@ export default function Highlights() {
 
               {/* Live Site Preview Column */}
               <div className="lg:col-span-6">
-                <LiveBrowserFrame 
-                  url="https://devkit.dakshraman.in" 
+                <LiveBrowserFrame
+                  icon={Terminal} name="Devkit" detail="ES modules and CommonJS"
+                  url="https://devkit.dakshraman.in"
                   title="Devkit Documentation"
                 />
               </div>
@@ -354,27 +314,18 @@ export default function Highlights() {
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
               {/* Live Site Preview (Order 2 on mobile, Order 1 on lg) */}
               <div className="lg:col-span-6 order-2 lg:order-1">
-                <LiveBrowserFrame 
-                  url="https://erp-web-lctn.onrender.com/" 
+                <LiveBrowserFrame
+                  icon={GraduationCap} name="Advanced School ERP" detail="Laravel and PostgreSQL"
+                  url="https://erp-web-lctn.onrender.com/"
                   title="Advanced School ERP Platform"
                 />
               </div>
 
               {/* Content Column (Order 1 on mobile, Order 2 on lg) */}
               <div className="lg:col-span-6 space-y-6 order-1 lg:order-2">
-                <div className="flex flex-wrap items-center gap-2.5">
-                  <span className="text-xs font-mono font-bold tracking-wider px-3 py-1 rounded-full bg-amber-500/10 text-amber-500 border border-amber-500/20">
-                    FLAGSHIP #04 &bull; ENTERPRISE CAMPUS AUTOMATION
-                  </span>
-                  <span className="inline-flex items-center gap-1.5 text-[11px] font-mono text-[var(--muted-fg)] bg-[var(--muted-bg)] px-2.5 py-1 rounded-full border border-[var(--subtle-border)]">
-                    Laravel &bull; PostgreSQL &bull; RBAC
-                  </span>
-                </div>
-
+                <div>School administration</div>
                 <div>
-                  <h3 className="text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight text-[var(--fg-page)] mb-3">
-                    Advanced School ERP — Enterprise Campus Operations System
-                  </h3>
+                  <h3 className="mb-3">Advanced School ERP</h3>
                   <p className="text-sm sm:text-base text-[var(--muted-fg)] leading-relaxed">
                     Educational institutions often struggle with fragmented paperwork, delayed fee collections, and manual report card generation. Built an end-to-end Laravel platform managing student admissions, online payment gateway reconciliation, automated gradebooks, and staff payroll for 500+ active campus members.
                   </p>
@@ -424,7 +375,7 @@ export default function Highlights() {
                     rel="noopener noreferrer"
                     className="btn-primary w-full sm:w-auto"
                   >
-                    <span>Launch ERP Live Demo</span>
+                    <span>Open the demo</span>
                     <ArrowUpRight className="w-4 h-4" />
                   </a>
                 </div>

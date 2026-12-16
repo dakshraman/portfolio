@@ -1,17 +1,14 @@
 'use client';
 
 import { useState } from 'react';
-import { 
-  Mail, 
-  Send, 
-  Check, 
-  Copy, 
-  ShieldCheck,
-  Globe
+import {
+  Mail,
+  Send,
+  Check,
+  Copy,
 } from 'lucide-react';
 import { LinkedinIcon, TelegramIcon } from './Icons';
 import { siteConfig } from '@/data/portfolio';
-import { useLocale } from '@/context/LocaleContext';
 
 export default function Contact() {
   const [copied, setCopied] = useState(false);
@@ -19,7 +16,6 @@ export default function Contact() {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
   const [errorMsg, setErrorMsg] = useState(null);
-  const { country } = useLocale();
 
   const [formState, setFormState] = useState({
     name: '',
@@ -53,20 +49,30 @@ export default function Contact() {
     { id: 'Flexible / Ongoing', label: 'Flexible / Ongoing' },
   ];
 
-  const copyEmail = () => {
-    navigator.clipboard.writeText(siteConfig.email);
+  const copyEmail = async () => {
+    try {
+      await navigator.clipboard.writeText(siteConfig.email);
+    } catch {
+      setCopied('failed');
+      return;
+    }
     setCopied(true);
     setTimeout(() => setCopied(false), 2000);
   };
 
-  const copyFormDetails = () => {
+  const copyFormDetails = async () => {
     const text = `Name: ${formState.name}
 Email: ${formState.email}
 Service: ${formState.service}
 Budget: ${formState.budget}
 Timeline: ${formState.timeline}
 Message: ${formState.message}`;
-    navigator.clipboard.writeText(text);
+    try {
+      await navigator.clipboard.writeText(text);
+    } catch {
+      setCopiedDetails('failed');
+      return;
+    }
     setCopiedDetails(true);
     setTimeout(() => setCopiedDetails(false), 2000);
   };
@@ -153,18 +159,11 @@ ${formState.message}
   return (
     <section id="contact" className="py-20 md:py-32 relative">
       <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 relative z-10">
-        
+
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-14">
-          <div className="section-label">
-            Let&apos;s Build Together
-          </div>
-          <h2 className="text-3xl sm:text-5xl font-bold tracking-tight text-[var(--fg-page)] leading-tight mb-4">
-            Ready to ship? Let&apos;s discuss your roadmap.
-          </h2>
-          <p className="text-base sm:text-lg text-[var(--muted-fg)] leading-relaxed font-normal">
-            Direct collaboration with founders and product teams. No agency middlemen, no sales gatekeepers.
-          </p>
+          <h2 className="text-3xl sm:text-5xl font-bold tracking-tight text-[var(--fg-page)] leading-tight mb-4">Tell me about your project</h2>
+          <p className="text-base sm:text-lg text-[var(--muted-fg)] leading-relaxed font-normal">Share your goals, budget and timeline. I’ll reply with a proposal within 24 hours.</p>
         </div>
 
         {/* ========================================================
@@ -175,11 +174,11 @@ ${formState.message}
             <div className="w-14 h-14 rounded-full bg-emerald-500/15 text-emerald-500 flex items-center justify-center mx-auto shadow-xs">
               <Check className="w-7 h-7" />
             </div>
-            
+
             <h4 className="text-2xl sm:text-3xl font-bold text-[var(--fg-page)]">
               Inquiry Dispatched Successfully!
             </h4>
-            
+
             {errorMsg ? (
               <div className="max-w-md mx-auto p-4 rounded-2xl bg-amber-500/10 border border-amber-500/20 text-left space-y-2">
                 <p className="text-xs text-[var(--fg-page)] leading-relaxed">
@@ -198,7 +197,7 @@ ${formState.message}
                 href={gmailWebUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-white text-xs font-semibold shadow-xs transition-transform hover:scale-105"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-white text-xs font-semibold shadow-xs transition-transform"
               >
                 <Mail className="w-4 h-4" />
                 <span>Open in Web Gmail ↗</span>
@@ -208,8 +207,8 @@ ${formState.message}
                 onClick={copyFormDetails}
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full border border-[var(--card-border)] bg-[var(--card-bg)] text-xs text-[var(--fg-page)] font-medium hover:bg-[var(--muted-bg)] transition-colors cursor-pointer"
               >
-                {copiedDetails ? <Check className="w-4 h-4 text-emerald-500" /> : <Copy className="w-4 h-4 text-[var(--muted-fg)]" />}
-                <span>{copiedDetails ? 'Details Copied!' : 'Copy Brief Summary'}</span>
+                {copiedDetails === true ? <Check className="w-4 h-4 text-emerald-500" /> : <Copy className="w-4 h-4 text-[var(--muted-fg)]" />}
+                <span>{copiedDetails === 'failed' ? 'Clipboard unavailable' : copiedDetails ? 'Details copied' : 'Copy brief summary'}</span>
               </button>
             </div>
 
@@ -262,13 +261,13 @@ ${formState.message}
                 <div className="text-sm font-bold font-mono text-[var(--fg-page)] break-all">
                   {siteConfig.email}
                 </div>
-                
+
                 <div className="pt-2 flex items-center gap-2">
                   <button
                     onClick={copyEmail}
                     className="flex-1 py-2.5 rounded-xl bg-[var(--muted-bg)] hover:bg-[var(--card-bg)] border border-[var(--card-border)] text-xs font-mono text-[var(--fg-page)] transition-colors cursor-pointer text-center"
                   >
-                    {copied ? 'Copied to Clipboard!' : 'Copy Email'}
+                    {copied === 'failed' ? 'Select the address above to copy' : copied ? 'Email copied' : 'Copy email'}
                   </button>
 
                   <a

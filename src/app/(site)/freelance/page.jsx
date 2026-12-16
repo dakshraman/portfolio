@@ -1,6 +1,6 @@
 import Link from 'next/link';
-import { ArrowUpRight, Check, ShieldCheck, Mail, Clock, Star, Terminal, Zap, Layers, Rocket } from 'lucide-react';
-import { siteConfig, services, skills, testimonials } from '@/data/portfolio';
+import { ArrowUpRight, ShieldCheck, Mail, Clock, Rocket } from 'lucide-react';
+import { siteConfig, services, testimonials } from '@/data/portfolio';
 
 export const metadata = {
   title: 'Hire Senior Freelance Laravel & Flutter Developer',
@@ -94,22 +94,11 @@ export default function FreelancePage() {
 
         {/* Hero Banner */}
         <div className="max-w-4xl mb-16">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[var(--card-bg)] border border-[var(--card-border)] text-xs font-mono text-[var(--muted-fg)] shadow-xs mb-4">
-            <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-            <span className="text-[var(--fg-page)] font-semibold">Senior Freelance Engineering</span>
-            <span>•</span>
-            <span className="text-amber-500 font-medium">★ 5.0 Rated</span>
-          </div>
 
-          <h1 className="text-3xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-[var(--fg-page)] leading-[1.1] mb-6">
-            Hire a senior Laravel &amp; Flutter developer for your next{' '}
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[var(--accent)] via-[#47a3ff] to-[#70baff] dark:from-[var(--accent)] dark:via-[#60a5fa] dark:to-[#93c5fd]">
-              critical product milestone.
-            </span>
-          </h1>
+          <h1 className="text-3xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-[var(--fg-page)] leading-[1.1] mb-6">Freelance Laravel and Flutter development</h1>
 
           <p className="text-base sm:text-lg text-[var(--muted-fg)] leading-relaxed max-w-3xl mb-8">
-            I help startups, venture studios, and scaling product companies build battle-tested Laravel backends, ultra-responsive REST APIs, and native iOS &amp; Android Flutter apps. Direct founder-to-engineer collaboration with zero agency bureaucracy.
+            Work directly with me to design your API, build your Laravel backend and ship your Flutter app on iOS and Android.
           </p>
 
           <div className="flex flex-wrap items-center gap-3 sm:gap-4">

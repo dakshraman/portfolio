@@ -31,22 +31,18 @@ export default function Projects() {
         {/* Section Header */}
         <div className="flex flex-col lg:flex-row lg:items-end justify-between mb-10 gap-5">
           <div>
-            <div className="section-label">
-              Production Archive
-            </div>
-            <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-[var(--fg-page)]">
-              Client systems delivered to production.
-            </h2>
+            <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-[var(--fg-page)]">More projects</h2>
           </div>
 
           {/* Category Filter Tabs (Apple Pill Design - Smooth Touch-Scroll on Mobile) */}
           <div className="w-full sm:w-auto overflow-x-auto no-scrollbar py-1">
-            <div className="inline-flex items-center gap-1 sm:gap-1.5 p-1 rounded-full border border-[var(--card-border)] bg-[var(--card-bg)] shadow-xs">
+            <div className="inline-flex flex-wrap items-center gap-1 p-1 rounded-2xl border border-[var(--card-border)] bg-[var(--card-bg)] shadow-xs">
               {categories.map((category) => (
                 <button
                   key={category}
+                  aria-pressed={activeCategory === category}
                   onClick={() => setActiveCategory(category)}
-                  className={`whitespace-nowrap shrink-0 px-3 sm:px-3.5 py-1.5 rounded-full text-xs font-medium transition-all cursor-pointer ${
+                  className={`whitespace-nowrap shrink-0 px-3 sm:px-3.5 py-1.5 rounded-full text-xs font-medium transition-colors cursor-pointer ${
                     activeCategory === category
                       ? 'bg-[var(--accent)] text-white shadow-xs font-semibold'
                       : 'text-[var(--muted-fg)] hover:text-[var(--fg-page)] hover:bg-[var(--muted-bg)]'

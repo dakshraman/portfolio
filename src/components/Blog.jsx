@@ -13,16 +13,9 @@ export default function Blog() {
         {/* Section Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-4">
           <div>
-            <div className="section-label">
-              Engineering Notes &amp; Thoughts
-            </div>
-            <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-[var(--fg-page)]">
-              Latest technical writing.
-            </h2>
+            <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-[var(--fg-page)]">Engineering notes</h2>
           </div>
-          <p className="text-sm text-[var(--muted-fg)] max-w-md">
-            Architectural patterns, benchmark studies, and practical guides on Laravel, Flutter, real-time systems, and software security.
-          </p>
+          <p className="text-sm text-[var(--muted-fg)] max-w-md">Practical guides to Laravel, Flutter, real-time systems and software security.</p>
         </div>
 
         {/* Blog Bento Grid */}

@@ -10,12 +10,7 @@ export default function Experience() {
         {/* Section Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-4">
           <div>
-            <div className="section-label">
-              Career Journey
-            </div>
-            <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-[var(--fg-page)]">
-              Experience &amp; track record.
-            </h2>
+            <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-[var(--fg-page)]">Experience</h2>
           </div>
           <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4">
             <p className="text-sm text-[var(--muted-fg)] max-w-md">
@@ -42,7 +37,7 @@ export default function Experience() {
               {/* Timeline marker */}
               <span className="absolute -left-[5px] top-1.5 w-2.5 h-2.5 rounded-full bg-[var(--card-border)] group-hover:bg-[var(--accent)] transition-colors ring-4 ring-[var(--bg-page)]" />
 
-              <div className="bento-card p-6 md:p-8 hover:-translate-y-0.5 transition-all">
+              <div className="bento-card p-6 md:p-8 hover:-translate-y-0.5 transition-colors">
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
                   <div>
                     <h3 className="text-xl font-bold text-[var(--fg-page)] group-hover:text-[var(--accent)] transition-colors">

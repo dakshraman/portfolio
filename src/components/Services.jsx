@@ -16,7 +16,7 @@ const serviceIcons = {
 export default function Services() {
   // 2 Primary Flagship Pillars
   const primaryServices = services.filter((s) => s.slug === 'laravel-development' || s.slug === 'flutter-app-development');
-  
+
   // 4 Specialized Engineering Disciplines
   const specializedServices = services.filter(
     (s) => s.slug === 'api-design-development' || s.slug === 'devops' || s.slug === 'system-architecture' || s.slug === 'it-consulting'
@@ -28,16 +28,9 @@ export default function Services() {
         {/* Section Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-6">
           <div>
-            <div className="section-label">
-              Capabilities &amp; Offerings
-            </div>
-            <h2 className="text-3xl sm:text-5xl font-bold tracking-tight text-[var(--fg-page)] leading-tight">
-              Specialized engineering disciplines.
-            </h2>
+            <h2 className="text-3xl sm:text-5xl font-bold tracking-tight text-[var(--fg-page)] leading-tight">What I build</h2>
           </div>
-          <p className="text-sm sm:text-base text-[var(--muted-fg)] max-w-md leading-relaxed font-normal">
-            Whether launching a high-growth startup MVP or hardening production infrastructure, I deliver targeted, end-to-end technical execution without agency middlemen.
-          </p>
+          <p className="text-sm sm:text-base text-[var(--muted-fg)] max-w-md leading-relaxed font-normal">I work directly with your team on Laravel backends, Flutter apps, APIs and cloud infrastructure.</p>
         </div>
 
         {/* 2-Tier Balanced Bento Hierarchy */}
@@ -54,7 +47,7 @@ export default function Services() {
                   <div>
                     <div className="flex items-center justify-between mb-6">
                       <div className="flex items-center gap-3">
-                        <div className="w-11 h-11 rounded-2xl bg-[var(--accent)]/10 text-[var(--accent)] flex items-center justify-center border border-[var(--accent)]/20 shadow-xs group-hover:bg-[var(--accent)] group-hover:text-white transition-all">
+                        <div className="w-11 h-11 rounded-2xl bg-[var(--accent)]/10 text-[var(--accent)] flex items-center justify-center border border-[var(--accent)]/20 shadow-xs group-hover:bg-[var(--accent)] group-hover:text-white transition-colors">
                           <Icon className="w-5 h-5" />
                         </div>
                         <span className="text-[11px] font-mono uppercase tracking-wider font-semibold text-[var(--accent)]">

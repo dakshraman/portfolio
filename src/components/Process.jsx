@@ -6,7 +6,7 @@ import Link from 'next/link';
 const steps = [
   {
     number: '01',
-    title: 'Discovery & System Blueprint',
+    title: 'Plan the system',
     duration: '48–72 Hours',
     description:
       'We dissect your product requirements, user flows, and edge cases. I deliver a comprehensive architecture blueprint: database schema, API contracts, third-party integrations, and milestone timelines.',
@@ -15,7 +15,7 @@ const steps = [
   },
   {
     number: '02',
-    title: 'Rapid Sprint Execution',
+    title: 'Build and review',
     duration: 'Weeks 1–3',
     description:
       'Milestone-driven engineering with complete visibility. You receive access to a staging environment with weekly testable builds, async Loom screen recordings, and real-time Slack/Telegram progress.',
@@ -24,7 +24,7 @@ const steps = [
   },
   {
     number: '03',
-    title: 'Hardening & QA Stress Testing',
+    title: 'Test under load',
     duration: 'Week 4',
     description:
       'Rigorous verification before production: database query profiling, API rate-limiting checks, security audit (OWASP compliance), and cross-device testing on iOS & Android devices.',
@@ -33,7 +33,7 @@ const steps = [
   },
   {
     number: '04',
-    title: 'Zero-Downtime Launch & Warranty',
+    title: 'Launch and support',
     duration: 'Launch Day & Beyond',
     description:
       'Seamless production deployment on your cloud infra (AWS / DigitalOcean / Docker) and App Store / Google Play submission. Every fixed project includes 30 days of complimentary post-launch support.',
@@ -49,16 +49,9 @@ export default function Process() {
         {/* Section Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
           <div>
-            <div className="section-label">
-              Predictable Delivery
-            </div>
-            <h2 className="text-3xl sm:text-5xl font-bold tracking-tight text-[var(--fg-page)] leading-tight">
-              From whiteboard to production in 4 weeks.
-            </h2>
+            <h2 className="text-3xl sm:text-5xl font-bold tracking-tight text-[var(--fg-page)] leading-tight">A four-week sprint</h2>
           </div>
-          <p className="text-sm sm:text-base text-[var(--muted-fg)] max-w-md leading-relaxed font-normal">
-            No endless meetings or opaque agency handoffs. A transparent, high-velocity engineering workflow designed for founders who value speed and reliability.
-          </p>
+          <p className="text-sm sm:text-base text-[var(--muted-fg)] max-w-md leading-relaxed font-normal">From the first database sketch to release, you can follow progress in weekly builds and test each milestone.</p>
         </div>
 
         {/* Connected Horizontal Sprint Timeline (Desktop) & Vertical Journey (Mobile) */}
@@ -78,7 +71,7 @@ export default function Process() {
                   <div>
                     {/* Step Node & Indicator */}
                     <div className="flex items-center justify-between mb-6">
-                      <div className="w-14 h-14 rounded-2xl bg-[var(--card-bg)] border border-[var(--card-border)] text-[var(--fg-page)] flex items-center justify-center font-mono font-bold text-base shadow-sm group-hover:border-[var(--accent)] group-hover:text-[var(--accent)] transition-all">
+                      <div className="w-14 h-14 rounded-2xl bg-[var(--card-bg)] border border-[var(--card-border)] text-[var(--fg-page)] flex items-center justify-center font-mono font-bold text-base shadow-sm group-hover:border-[var(--accent)] group-hover:text-[var(--accent)] transition-colors">
                         {step.number}
                       </div>
 

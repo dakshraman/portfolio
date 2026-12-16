@@ -1,6 +1,6 @@
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
-import { ArrowUpRight, Check, ShieldCheck, Mail, ArrowLeft, Star, Clock, Layers } from 'lucide-react';
+import { ArrowUpRight, Check, ShieldCheck, Mail, ArrowLeft } from 'lucide-react';
 import { services, siteConfig } from '@/data/portfolio';
 import ServiceIcon from './ServiceIcon';
 
@@ -119,12 +119,6 @@ export default async function ServicePage({ params }) {
             <ServiceIcon icon={service.icon} />
           </div>
 
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[var(--card-bg)] border border-[var(--card-border)] text-xs font-mono text-[var(--muted-fg)] shadow-xs mb-4">
-            <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-            <span className="text-[var(--fg-page)] font-semibold">Specialized Capability</span>
-            <span>•</span>
-            <span className="text-amber-500 font-medium">★ 5.0 Rating</span>
-          </div>
 
           <h1 className="text-3xl sm:text-5xl font-bold tracking-tight text-[var(--fg-page)] leading-[1.15] mb-5">
             {service.title.toLowerCase().includes('development') 

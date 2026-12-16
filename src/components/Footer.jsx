@@ -9,11 +9,16 @@ export default function Footer() {
   const [copied, setCopied] = useState(false);
 
   const scrollToTop = () => {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    window.scrollTo({ top: 0, behavior: "auto" });
   };
 
-  const copyEmail = () => {
-    navigator.clipboard.writeText(siteConfig.email);
+  const copyEmail = async () => {
+    try {
+      await navigator.clipboard.writeText(siteConfig.email);
+    } catch {
+      setCopied('failed');
+      return;
+    }
     setCopied(true);
     setTimeout(() => setCopied(false), 2000);
   };
@@ -33,14 +38,14 @@ export default function Footer() {
               </span>
             </div>
             <p className="text-base text-[var(--muted-fg)] max-w-lg leading-relaxed">
-              Senior Freelance Laravel &amp; Flutter Engineer. Building scalable backend architectures, high-concurrency APIs, and cross-platform mobile apps for global startups.
+              Freelance Laravel and Flutter engineer building APIs, cloud platforms and mobile apps for startups.
             </p>
           </div>
 
           <div className="flex items-center gap-3">
-            <a href="#contact" className="btn-primary text-xs py-2.5 px-5">
-              Start a Project
-            </a>
+            <Link href="/#contact" className="btn-primary text-xs py-2.5 px-5">
+              Start a project
+            </Link>
             <button
               onClick={scrollToTop}
               className="w-10 h-10 rounded-full border border-[var(--card-border)] bg-[var(--card-bg)] flex items-center justify-center hover:bg-[var(--muted-bg)] text-[var(--fg-page)] transition-colors cursor-pointer shadow-xs"
@@ -56,10 +61,10 @@ export default function Footer() {
           <div>
             <h4 className="font-semibold text-[var(--fg-page)] mb-3 tracking-tight">Navigation</h4>
             <ul className="space-y-2 text-[var(--muted-fg)]">
-              <li><Link href="#projects" className="hover:text-[var(--fg-page)] transition-colors">Selected Work</Link></li>
-              <li><Link href="#services" className="hover:text-[var(--fg-page)] transition-colors">Services</Link></li>
-              <li><Link href="#pricing" className="hover:text-[var(--fg-page)] transition-colors">Sprint Pricing</Link></li>
-              <li><Link href="#blog" className="hover:text-[var(--fg-page)] transition-colors">Technical Writing</Link></li>
+              <li><Link href="/#projects" className="hover:text-[var(--fg-page)] transition-colors">Selected Work</Link></li>
+              <li><Link href="/#services" className="hover:text-[var(--fg-page)] transition-colors">Services</Link></li>
+              <li><Link href="/#pricing" className="hover:text-[var(--fg-page)] transition-colors">Sprint Pricing</Link></li>
+              <li><Link href="/#blog" className="hover:text-[var(--fg-page)] transition-colors">Technical Writing</Link></li>
               <li>
                 <a 
                   href="/Raman-Daksh.pdf" 
@@ -120,9 +125,9 @@ export default function Footer() {
               <div>Dehradun, India · IST (UTC+5:30)</div>
               <button
                 onClick={copyEmail}
-                className="text-[var(--accent)] hover:underline block cursor-pointer text-left"
+                className="text-[var(--accent)] hover:underline block cursor-pointer text-left select-all"
               >
-                {copied ? 'Copied ✓' : siteConfig.email}
+                {copied === true ? 'Email copied' : siteConfig.email}
               </button>
               <div className="text-emerald-500 font-medium flex items-center gap-1.5">
                 <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />

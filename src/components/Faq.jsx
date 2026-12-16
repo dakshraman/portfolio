@@ -12,19 +12,12 @@ export default function Faq() {
   };
 
   return (
-    <section className="py-20 md:py-28 relative">
+    <section id="faq" className="py-20 md:py-28 relative">
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="text-center mb-14">
-          <div className="section-label">
-            Frequently Asked Questions
-          </div>
-          <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-[var(--fg-page)] mb-3">
-            Everything you need to know.
-          </h2>
-          <p className="text-sm text-[var(--muted-fg)] max-w-lg mx-auto">
-            Clear answers regarding rates, timezone overlap, delivery timelines, and project engagements.
-          </p>
+          <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-[var(--fg-page)] mb-3">Common questions</h2>
+          <p className="text-sm text-[var(--muted-fg)] max-w-lg mx-auto">Rates, time zones, timelines and support.</p>
         </div>
 
         {/* Accordion Container */}
@@ -35,7 +28,7 @@ export default function Faq() {
             return (
               <div
                 key={item.question}
-                className="bento-card transition-all"
+                className="bento-card transition-colors"
               >
                 <button
                   onClick={() => toggle(idx)}

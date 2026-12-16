@@ -3,7 +3,6 @@ import Link from 'next/link';
 import { Icon } from '@iconify/react';
 import { blogs } from '@/data/portfolio';
 import blogContent from '@/data/blog-content';
-import ProgressBar from '@/components/ProgressBar';
 
 export function generateStaticParams() {
   return blogs.map((b) => ({ slug: b.slug }));
@@ -142,7 +141,7 @@ function renderContent(content) {
       elements.push(
         <h2 key={i} style={{
           fontSize: 'clamp(1.4rem, 2.5vw, 1.8rem)',
-          fontWeight: 700,
+          fontWeight: 600,
           fontFamily: 'var(--font-heading)',
           color: 'var(--fg)',
           marginTop: '3rem',
@@ -327,8 +326,7 @@ export default async function BlogPost({ params }) {
 
   return (
     <>
-      <ProgressBar />
-      <main style={{
+      <article style={{
         maxWidth: '850px',
         margin: '0 auto',
         padding: '8rem 1.5rem 6rem',
@@ -342,9 +340,8 @@ export default async function BlogPost({ params }) {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
         />
         
-        {/* Main Content Container - Glassmorphism Bento Card */}
         <div className="bento-card" style={{
-          padding: 'clamp(2rem, 5vw, 4rem)',
+          padding: 'clamp(1.25rem, 5vw, 4rem)',
         }}>
           
           <Link
@@ -352,9 +349,9 @@ export default async function BlogPost({ params }) {
             style={{
               display: 'inline-flex', alignItems: 'center', gap: '8px',
               fontFamily: 'var(--font-heading)', fontSize: '0.75rem',
-              fontWeight: 700,
+              fontWeight: 600,
               color: 'var(--fg-dim)', textDecoration: 'none',
-              textTransform: 'uppercase', letterSpacing: '0.05em',
+              letterSpacing: 'normal',
               marginBottom: '2.5rem', transition: 'color 0.2s',
             }}
           >
@@ -381,7 +378,7 @@ export default async function BlogPost({ params }) {
 
           <h1 style={{
             fontSize: 'clamp(2rem, 4vw, 3.2rem)',
-            fontWeight: 800,
+            fontWeight: 600,
             fontFamily: 'var(--font-heading)',
             lineHeight: 1.15,
             letterSpacing: '-0.02em',
@@ -409,14 +406,14 @@ export default async function BlogPost({ params }) {
               width: '44px', height: '44px', borderRadius: '50%',
               background: 'var(--fg-page)',
               display: 'flex', alignItems: 'center', justifyContent: 'center',
-              fontFamily: 'var(--font-heading)', fontSize: '0.95rem', fontWeight: 700,
+              fontFamily: 'var(--font-heading)', fontSize: '0.95rem', fontWeight: 600,
               color: 'var(--bg-page)',
             }}>
               RD
             </div>
             <div>
-              <p style={{ fontSize: '1rem', fontWeight: 700, color: 'var(--fg-page)', fontFamily: 'var(--font-heading)' }}>Raman Daksh</p>
-              <p className="font-mono" style={{ fontSize: '0.75rem', color: 'var(--fg-dim)', textTransform: 'uppercase', letterSpacing: '0.05em', marginTop: '2px' }}>
+              <p style={{ fontSize: '1rem', fontWeight: 600, color: 'var(--fg-page)', fontFamily: 'var(--font-heading)' }}>Raman Daksh</p>
+              <p className="font-mono" style={{ fontSize: '0.75rem', color: 'var(--fg-dim)', letterSpacing: 'normal', marginTop: '2px' }}>
                 {formatDate(post.date)} · {post.readTime}
               </p>
             </div>
@@ -442,8 +439,8 @@ export default async function BlogPost({ params }) {
                 style={{
                   display: 'inline-flex', alignItems: 'center', gap: '6px',
                   fontFamily: 'var(--font-heading)', fontSize: '0.85rem',
-                  fontWeight: 700, color: 'var(--accent)', textDecoration: 'none',
-                  textTransform: 'uppercase', letterSpacing: '0.05em',
+                  fontWeight: 600, color: 'var(--accent)', textDecoration: 'none',
+                  letterSpacing: 'normal',
                 }}
               >
                 {cta.label}
@@ -451,7 +448,7 @@ export default async function BlogPost({ params }) {
             </div>
           )}
         </div>
-      </main>
+      </article>
     </>
   );
 }

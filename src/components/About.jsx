@@ -1,5 +1,6 @@
 'use client';
 
+import { useState } from 'react';
 import { Icon } from '@iconify/react';
 import { Terminal, HeartHandshake, CheckCircle2 } from 'lucide-react';
 import { aboutText } from '@/data/portfolio';
@@ -35,18 +36,14 @@ const track2 = [
 ];
 
 export default function About() {
+  const [paused, setPaused] = useState(false);
   return (
     <section id="about" className="py-20 md:py-28 relative">
       <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-12">
         {/* Section Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
           <div>
-            <div className="section-label">
-              Background &amp; Philosophy
-            </div>
-            <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-[var(--fg-page)]">
-              Engineering with purpose.
-            </h2>
+            <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-[var(--fg-page)]">About me</h2>
           </div>
           <p className="text-sm text-[var(--muted-fg)] max-w-md">
             Bridging high-level product strategy with low-level implementation details. Built to scale, not just to demo.
@@ -102,21 +99,22 @@ export default function About() {
             <div className="flex items-center gap-2">
               <Terminal className="w-4 h-4 text-[var(--accent)]" />
               <h3 className="text-xs font-mono uppercase tracking-wider font-semibold text-[var(--fg-page)]">
-                Technical Arsenal · Core Stack &amp; Tooling
+                Tools I use
               </h3>
             </div>
-            <span className="text-[11px] font-mono text-[var(--muted-fg)] hidden sm:inline">
-              Hover to pause &amp; inspect
-            </span>
+            <button className="motion-toggle text-sm text-[var(--accent)] cursor-pointer py-3" onClick={() => setPaused(!paused)}>
+              {paused ? "Resume scrolling" : "Pause scrolling"}
+            </button>
           </div>
 
-          <div className="marquee-container marquee-mask space-y-3.5 overflow-hidden py-2">
+          <div data-paused={paused} className="marquee-container marquee-mask space-y-3.5 overflow-hidden py-2">
             {/* Strip 1: Scrolling Left */}
             <div className="animate-marquee-left gap-3.5">
               {[...track1, ...track1].map((tech, idx) => (
                 <div
+                  aria-hidden={idx >= track1.length}
                   key={`track1-${tech.name}-${idx}`}
-                  className="group shrink-0 px-4 py-2.5 rounded-full bg-[var(--card-bg)] border border-[var(--card-border)] hover:border-[var(--accent)] flex items-center gap-3 shadow-xs hover:shadow-md transition-all cursor-pointer hover:scale-105"
+                  className="group shrink-0 px-4 py-2.5 rounded-full bg-[var(--card-bg)] border border-[var(--card-border)] hover:border-[var(--accent)] flex items-center gap-3 shadow-xs hover:shadow-md transition-colors cursor-pointer "
                 >
                   <Icon icon={tech.icon} className="w-5 h-5 shrink-0 transition-transform group-hover:scale-110" />
                   <span className="text-xs font-semibold text-[var(--fg-page)] tracking-tight">
@@ -133,8 +131,9 @@ export default function About() {
             <div className="animate-marquee-right gap-3.5">
               {[...track2, ...track2].map((tech, idx) => (
                 <div
+                  aria-hidden={idx >= track2.length}
                   key={`track2-${tech.name}-${idx}`}
-                  className="group shrink-0 px-4 py-2.5 rounded-full bg-[var(--card-bg)] border border-[var(--card-border)] hover:border-[var(--accent)] flex items-center gap-3 shadow-xs hover:shadow-md transition-all cursor-pointer hover:scale-105"
+                  className="group shrink-0 px-4 py-2.5 rounded-full bg-[var(--card-bg)] border border-[var(--card-border)] hover:border-[var(--accent)] flex items-center gap-3 shadow-xs hover:shadow-md transition-colors cursor-pointer "
                 >
                   <Icon icon={tech.icon} className="w-5 h-5 shrink-0 transition-transform group-hover:scale-110" />
                   <span className="text-xs font-semibold text-[var(--fg-page)] tracking-tight">

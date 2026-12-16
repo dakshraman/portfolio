@@ -7,25 +7,9 @@
     color-scheme: light;
 
     /* Apple Light Mode Palette */
-    --bg: #f5f5f7;
-    --fg: #1d1d1f;
-    --fg-muted: #6e6e73;
-    --fg-dim: #86868b;
-    --accent: #0071e3;
-    --accent-hover: #0077ed;
     --accent-glow: rgba(0, 113, 227, 0.16);
     --accent-glow-strong: rgba(0, 113, 227, 0.32);
-    --border: rgba(0, 0, 0, 0.1);
-    --border-thick: rgba(0, 0, 0, 0.18);
     
-    --bg-page: #f5f5f7;
-    --fg-page: #1d1d1f;
-    --card-bg: rgba(255, 255, 255, 0.94);
-    --card-border: rgba(0, 0, 0, 0.12);
-    --card-hover-border: rgba(0, 113, 227, 0.55);
-    --muted-bg: rgba(0, 0, 0, 0.05);
-    --muted-fg: #6e6e73;
-    --subtle-border: rgba(0, 0, 0, 0.08);
     --nav-bg: rgba(255, 255, 255, 0.96);
     --grid-color: rgba(0, 0, 0, 0.04);
     --glass-bg: rgba(255, 255, 255, 0.94);
@@ -34,9 +18,6 @@
     --glass-inner-highlight: inset 0 1px 1.5px 0 rgba(255, 255, 255, 0.95);
     --glass-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.09), 0 12px 32px -4px rgba(0, 0, 0, 0.06);
 
-    --font-heading: -apple-system, BlinkMacSystemFont, "SF Pro Display", var(--font-archivo), system-ui, sans-serif;
-    --font-body: -apple-system, BlinkMacSystemFont, "SF Pro Text", var(--font-space-grotesk), system-ui, sans-serif;
-    --font-mono: "SF Mono", Menlo, Monaco, "Courier New", monospace;
 
     --radius-sm: 10px;
     --radius-md: 18px;
@@ -52,25 +33,9 @@
     color-scheme: dark;
 
     /* Apple Dark Mode Palette */
-    --bg: #000000;
-    --fg: #f5f5f7;
-    --fg-muted: #a1a1a6;
-    --fg-dim: #86868b;
-    --accent: #2997ff;
-    --accent-hover: #47a3ff;
     --accent-glow: rgba(41, 151, 255, 0.2);
     --accent-glow-strong: rgba(41, 151, 255, 0.38);
-    --border: rgba(255, 255, 255, 0.1);
-    --border-thick: rgba(255, 255, 255, 0.18);
 
-    --bg-page: #000000;
-    --fg-page: #f5f5f7;
-    --card-bg: rgba(24, 24, 27, 0.85);
-    --card-border: rgba(255, 255, 255, 0.12);
-    --card-hover-border: rgba(41, 151, 255, 0.55);
-    --muted-bg: rgba(255, 255, 255, 0.07);
-    --muted-fg: #a1a1a6;
-    --subtle-border: rgba(255, 255, 255, 0.09);
     --nav-bg: rgba(12, 12, 15, 0.96);
     --grid-color: rgba(255, 255, 255, 0.03);
     --glass-bg: rgba(24, 24, 27, 0.85);
@@ -84,25 +49,9 @@
 
   :root[data-theme="light"] {
     color-scheme: light;
-    --bg: #f5f5f7;
-    --fg: #1d1d1f;
-    --fg-muted: #6e6e73;
-    --fg-dim: #86868b;
-    --accent: #0071e3;
-    --accent-hover: #0077ed;
     --accent-glow: rgba(0, 113, 227, 0.16);
     --accent-glow-strong: rgba(0, 113, 227, 0.32);
-    --border: rgba(0, 0, 0, 0.1);
-    --border-thick: rgba(0, 0, 0, 0.18);
 
-    --bg-page: #f5f5f7;
-    --fg-page: #1d1d1f;
-    --card-bg: rgba(255, 255, 255, 0.94);
-    --card-border: rgba(0, 0, 0, 0.12);
-    --card-hover-border: rgba(0, 113, 227, 0.55);
-    --muted-bg: rgba(0, 0, 0, 0.05);
-    --muted-fg: #6e6e73;
-    --subtle-border: rgba(0, 0, 0, 0.08);
     --nav-bg: rgba(255, 255, 255, 0.96);
     --grid-color: rgba(0, 0, 0, 0.04);
     --glass-bg: rgba(255, 255, 255, 0.94);
@@ -190,59 +139,14 @@
   font-weight: 500;
 }
 
-/* Primary Button - Instant press feedback, no colored glow */
-.btn-primary {
+.btn-primary, .btn-ghost {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 8px;
-  font-family: var(--font-body);
-  font-size: 0.875rem;
-  font-weight: 500;
-  letter-spacing: -0.01em;
-  padding: 10px 20px;
-  border-radius: var(--radius-sm);
-  background: var(--accent);
-  color: #ffffff !important;
   text-decoration: none;
-  transition: background-color 150ms ease-out, transform 100ms ease-out;
 }
-
-.btn-primary:hover {
-  background: var(--accent-hover);
-}
-
-.btn-primary:active {
-  transform: scale(0.97);
-}
-
-/* Ghost Button - Instant press feedback */
-.btn-ghost {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  font-family: var(--font-body);
-  font-size: 0.875rem;
-  font-weight: 500;
-  letter-spacing: -0.01em;
-  padding: 10px 20px;
-  border-radius: var(--radius-sm);
-  background: var(--muted-bg);
-  color: var(--fg-page) !important;
-  border: 1px solid var(--card-border);
-  text-decoration: none;
-  transition: background-color 150ms ease-out, border-color 150ms ease-out, transform 100ms ease-out;
-}
-
-.btn-ghost:hover {
-  background: var(--card-bg);
-  border-color: var(--border-thick);
-}
-
-.btn-ghost:active {
-  transform: scale(0.97);
-}
+.btn-primary { background: var(--accent); }
+.btn-primary:hover { background: var(--accent-hover); }
 
 /* Continuous Marquee Animation for Technical Arsenal */
 @keyframes marquee-scroll-left {
