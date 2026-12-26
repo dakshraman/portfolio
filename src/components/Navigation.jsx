@@ -7,11 +7,12 @@ import ThemeToggle from './ThemeToggle';
 
 const destinations = {
   highlights: 'Work',
+  experience: 'Experience',
+  about: 'Skills',
+  blog: 'Writing',
   services: 'Services',
   process: 'Process',
   pricing: 'Pricing',
-  about: 'About',
-  blog: 'Writing',
 };
 
 export default function Navigation() {

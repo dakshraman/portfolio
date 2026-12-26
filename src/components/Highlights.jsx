@@ -59,7 +59,7 @@ export default function Highlights() {
             Selected projects
           </h2>
           <p className="text-base sm:text-lg text-[var(--muted-fg)] leading-relaxed max-w-3xl font-normal">
-            Explore the software I’ve shipped, from a cloud hosting panel to a neighborhood lending app.
+            Selected builds showing backend, mobile, cloud and developer-tool experience, with live demos and source repositories where available.
           </p>
         </div>
 
@@ -73,11 +73,11 @@ export default function Highlights() {
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
               {/* Content Column */}
               <div className="lg:col-span-6 space-y-6">
-                <div>Open-source cloud hosting</div>
+                <div>Independent project · Cloud infrastructure</div>
                 <div>
                   <h3 className="mb-3">CloudDeck</h3>
                   <p className="text-sm sm:text-base text-[var(--muted-fg)] leading-relaxed">
-                    Traditional control panels consume over 1GB idle RAM before handling any traffic. CloudDeck was engineered with a Go daemon and Next.js frontend to idle under <strong className="text-[var(--fg-page)]">50MB RAM</strong>{' '}while managing multi-PHP (8.1–8.4), automated Let&apos;s Encrypt TLS, MariaDB, Postfix/Dovecot email, and PowerDNS.
+                    Built a self-hosted hosting control panel using a Go background service and Next.js frontend. The system manages PHP runtimes, automated TLS, MariaDB, email and DNS. It illustrates server automation, service integration and full-stack implementation.
                   </p>
                 </div>
 
@@ -104,16 +104,16 @@ export default function Highlights() {
                 {/* Performance Metrics Bento Row */}
                 <div className="grid grid-cols-3 gap-2 sm:gap-3 pt-2">
                   <div className="p-2.5 sm:p-3.5 rounded-xl sm:rounded-2xl bg-[var(--muted-bg)] border border-[var(--subtle-border)] text-center sm:text-left">
-                    <div className="text-base sm:text-2xl font-bold text-[var(--accent)] font-mono">&lt; 50 MB</div>
-                    <div className="text-[10px] sm:text-[11px] font-mono text-[var(--muted-fg)] mt-0.5 truncate">Idle Memory</div>
+                    <div className="text-base sm:text-2xl font-bold text-[var(--accent)] font-mono">Go</div>
+                    <div className="text-[10px] sm:text-[11px] font-mono text-[var(--muted-fg)] mt-0.5 truncate">System daemon</div>
                   </div>
                   <div className="p-2.5 sm:p-3.5 rounded-xl sm:rounded-2xl bg-[var(--muted-bg)] border border-[var(--subtle-border)] text-center sm:text-left">
                     <div className="text-base sm:text-2xl font-bold text-[var(--fg-page)] font-mono">Multi-PHP</div>
                     <div className="text-[10px] sm:text-[11px] font-mono text-[var(--muted-fg)] mt-0.5 truncate">8.1 to 8.4</div>
                   </div>
                   <div className="p-2.5 sm:p-3.5 rounded-xl sm:rounded-2xl bg-[var(--muted-bg)] border border-[var(--subtle-border)] text-center sm:text-left">
-                    <div className="text-base sm:text-2xl font-bold text-emerald-500 font-mono">100%</div>
-                    <div className="text-[10px] sm:text-[11px] font-mono text-[var(--muted-fg)] mt-0.5 truncate">Open Source</div>
+                    <div className="text-base sm:text-2xl font-bold text-emerald-500 font-mono">Source</div>
+                    <div className="text-[10px] sm:text-[11px] font-mono text-[var(--muted-fg)] mt-0.5 truncate">Public repository</div>
                   </div>
                 </div>
 
@@ -173,7 +173,7 @@ export default function Highlights() {
                 <div>
                   <h3 className="mb-3">Borrow Nearby</h3>
                   <p className="text-sm sm:text-base text-[var(--muted-fg)] leading-relaxed">
-                    A live location-based community sharing platform deployed to production on iOS and Android. Built from concept to app store release, allowing neighbors to discover, lend, and borrow items with sub-50ms spatial queries, WebSocket real-time chat, and escrow protections.
+                    A location-based community sharing platform. Built the cross-platform mobile experience and backend integration, including radius-based discovery with PostGIS and real-time messaging through WebSockets.
                   </p>
                 </div>
 
@@ -189,7 +189,7 @@ export default function Highlights() {
                   </div>
                   <div className="flex items-center gap-2 bg-[var(--muted-bg)] px-3 py-2 rounded-xl border border-[var(--subtle-border)]">
                     <Check className="w-3.5 h-3.5 text-emerald-500 shrink-0" />
-                    <span>Encrypted In-App Chat</span>
+                    <span>Real-time In-App Chat</span>
                   </div>
                   <div className="flex items-center gap-2 bg-[var(--muted-bg)] px-3 py-2 rounded-xl border border-[var(--subtle-border)]">
                     <Check className="w-3.5 h-3.5 text-emerald-500 shrink-0" />
@@ -200,12 +200,12 @@ export default function Highlights() {
                 {/* Performance Metrics Bento Row */}
                 <div className="grid grid-cols-3 gap-2 sm:gap-3 pt-2">
                   <div className="p-2.5 sm:p-3.5 rounded-xl sm:rounded-2xl bg-[var(--muted-bg)] border border-[var(--subtle-border)] text-center sm:text-left">
-                    <div className="text-base sm:text-2xl font-bold text-emerald-500 font-mono">&lt; 50 ms</div>
-                    <div className="text-[10px] sm:text-[11px] font-mono text-[var(--muted-fg)] mt-0.5 truncate">Spatial Latency</div>
+                    <div className="text-base sm:text-2xl font-bold text-emerald-500 font-mono">PostGIS</div>
+                    <div className="text-[10px] sm:text-[11px] font-mono text-[var(--muted-fg)] mt-0.5 truncate">Spatial queries</div>
                   </div>
                   <div className="p-2.5 sm:p-3.5 rounded-xl sm:rounded-2xl bg-[var(--muted-bg)] border border-[var(--subtle-border)] text-center sm:text-left">
-                    <div className="text-base sm:text-2xl font-bold text-[var(--fg-page)] font-mono">60 FPS</div>
-                    <div className="text-[10px] sm:text-[11px] font-mono text-[var(--muted-fg)] mt-0.5 truncate">Native UI Feel</div>
+                    <div className="text-base sm:text-2xl font-bold text-[var(--fg-page)] font-mono">WebSockets</div>
+                    <div className="text-[10px] sm:text-[11px] font-mono text-[var(--muted-fg)] mt-0.5 truncate">Real-time chat</div>
                   </div>
                   <div className="p-2.5 sm:p-3.5 rounded-xl sm:rounded-2xl bg-[var(--muted-bg)] border border-[var(--subtle-border)] text-center sm:text-left">
                     <div className="text-base sm:text-xl font-semibold text-[var(--accent)] font-mono whitespace-nowrap">iOS / Android</div>
@@ -241,7 +241,7 @@ export default function Highlights() {
                 <div>
                   <h3 className="mb-3">Devkit</h3>
                   <p className="text-sm sm:text-base text-[var(--muted-fg)] leading-relaxed">
-                    Eliminating boilerplate across full-stack repositories. Devkit packages battle-tested, zero-external-dependency utilities for cryptographically secure tokens, strict payload validation, API contract generators, and standardized logging with 100% strict typing.
+                    An independent TypeScript toolkit with no external runtime dependencies, offering token generation, payload validation, HTTP contracts and reusable development utilities.
                   </p>
                 </div>
 
@@ -261,7 +261,7 @@ export default function Highlights() {
                   </div>
                   <div className="flex items-center gap-2 bg-[var(--muted-bg)] px-3 py-2 rounded-xl border border-[var(--subtle-border)]">
                     <Check className="w-3.5 h-3.5 text-purple-500 shrink-0" />
-                    <span>100% Strict Type Safety</span>
+                    <span>Strict TypeScript Types</span>
                   </div>
                 </div>
 
@@ -269,15 +269,15 @@ export default function Highlights() {
                 <div className="grid grid-cols-3 gap-2 sm:gap-3 pt-2">
                   <div className="p-2.5 sm:p-3.5 rounded-xl sm:rounded-2xl bg-[var(--muted-bg)] border border-[var(--subtle-border)] text-center sm:text-left">
                     <div className="text-base sm:text-2xl font-bold text-purple-500 font-mono">0 Deps</div>
-                    <div className="text-[10px] sm:text-[11px] font-mono text-[var(--muted-fg)] mt-0.5 truncate">Zero CVE Risks</div>
+                    <div className="text-[10px] sm:text-[11px] font-mono text-[var(--muted-fg)] mt-0.5 truncate">Runtime dependencies</div>
                   </div>
                   <div className="p-2.5 sm:p-3.5 rounded-xl sm:rounded-2xl bg-[var(--muted-bg)] border border-[var(--subtle-border)] text-center sm:text-left">
-                    <div className="text-base sm:text-2xl font-bold text-[var(--fg-page)] font-mono">1.4 KB</div>
-                    <div className="text-[10px] sm:text-[11px] font-mono text-[var(--muted-fg)] mt-0.5 truncate">Gzipped Core</div>
+                    <div className="text-base sm:text-2xl font-bold text-[var(--fg-page)] font-mono">TypeScript</div>
+                    <div className="text-[10px] sm:text-[11px] font-mono text-[var(--muted-fg)] mt-0.5 truncate">Typed utilities</div>
                   </div>
                   <div className="p-2.5 sm:p-3.5 rounded-xl sm:rounded-2xl bg-[var(--muted-bg)] border border-[var(--subtle-border)] text-center sm:text-left">
-                    <div className="text-base sm:text-2xl font-bold text-emerald-500 font-mono">4+ Hours</div>
-                    <div className="text-[10px] sm:text-[11px] font-mono text-[var(--muted-fg)] mt-0.5 truncate">Saved per Repo</div>
+                    <div className="text-base sm:text-2xl font-bold text-emerald-500 font-mono">Node / Bun</div>
+                    <div className="text-[10px] sm:text-[11px] font-mono text-[var(--muted-fg)] mt-0.5 truncate">Runtime support</div>
                   </div>
                 </div>
 
@@ -327,7 +327,7 @@ export default function Highlights() {
                 <div>
                   <h3 className="mb-3">Advanced School ERP</h3>
                   <p className="text-sm sm:text-base text-[var(--muted-fg)] leading-relaxed">
-                    Educational institutions often struggle with fragmented paperwork, delayed fee collections, and manual report card generation. Built an end-to-end Laravel platform managing student admissions, online payment gateway reconciliation, automated gradebooks, and staff payroll for 500+ active campus members.
+                    Built a Laravel and PostgreSQL campus administration platform covering student admissions, fee reconciliation, gradebooks, payroll and role-based access.
                   </p>
                 </div>
 
@@ -354,16 +354,16 @@ export default function Highlights() {
                 {/* Performance Metrics Bento Row */}
                 <div className="grid grid-cols-3 gap-2 sm:gap-3 pt-2">
                   <div className="p-2.5 sm:p-3.5 rounded-xl sm:rounded-2xl bg-[var(--muted-bg)] border border-[var(--subtle-border)] text-center sm:text-left">
-                    <div className="text-base sm:text-2xl font-bold text-amber-500 font-mono">500+</div>
-                    <div className="text-[10px] sm:text-[11px] font-mono text-[var(--muted-fg)] mt-0.5 truncate">Active Users</div>
+                    <div className="text-base sm:text-2xl font-bold text-amber-500 font-mono">Laravel</div>
+                    <div className="text-[10px] sm:text-[11px] font-mono text-[var(--muted-fg)] mt-0.5 truncate">Backend</div>
                   </div>
                   <div className="p-2.5 sm:p-3.5 rounded-xl sm:rounded-2xl bg-[var(--muted-bg)] border border-[var(--subtle-border)] text-center sm:text-left">
-                    <div className="text-base sm:text-2xl font-bold text-[var(--fg-page)] font-mono">35%</div>
-                    <div className="text-[10px] sm:text-[11px] font-mono text-[var(--muted-fg)] mt-0.5 truncate">Time Saved</div>
+                    <div className="text-base sm:text-2xl font-bold text-[var(--fg-page)] font-mono">PostgreSQL</div>
+                    <div className="text-[10px] sm:text-[11px] font-mono text-[var(--muted-fg)] mt-0.5 truncate">Data layer</div>
                   </div>
                   <div className="p-2.5 sm:p-3.5 rounded-xl sm:rounded-2xl bg-[var(--muted-bg)] border border-[var(--subtle-border)] text-center sm:text-left">
-                    <div className="text-base sm:text-2xl font-bold text-emerald-500 font-mono">Zero</div>
-                    <div className="text-[10px] sm:text-[11px] font-mono text-[var(--muted-fg)] mt-0.5 truncate">Discrepancy</div>
+                    <div className="text-base sm:text-2xl font-bold text-emerald-500 font-mono">RBAC</div>
+                    <div className="text-[10px] sm:text-[11px] font-mono text-[var(--muted-fg)] mt-0.5 truncate">Access control</div>
                   </div>
                 </div>
 

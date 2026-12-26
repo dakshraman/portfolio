@@ -6,7 +6,6 @@ import Process from '@/components/Process';
 import PricingEngagements from '@/components/PricingEngagements';
 import Experience from '@/components/Experience';
 import About from '@/components/About';
-import Testimonials from '@/components/Testimonials';
 import Blog from '@/components/Blog';
 import Faq from '@/components/Faq';
 import Contact from '@/components/Contact';
@@ -16,14 +15,13 @@ export default function Home() {
     <>
       <Hero />
       <Highlights />
+      <Experience />
+      <About />
       <Projects />
+      <Blog />
       <Services />
       <Process />
       <PricingEngagements />
-      <Experience />
-      <About />
-      <Testimonials />
-      <Blog />
       <Faq />
       <Contact />
     </>

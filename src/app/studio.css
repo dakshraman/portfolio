@@ -86,7 +86,7 @@ footer > div:first-child {
   color: var(--accent);
 }
 .menu {
-  gap: 36px;
+  gap: 24px;
   font-size: 13px;
   color: var(--muted-fg);
 }

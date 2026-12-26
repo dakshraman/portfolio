@@ -9,7 +9,7 @@ const track1 = [
   { name: 'Laravel', icon: 'logos:laravel', category: 'Backend', color: '#FF2D20' },
   { name: 'Flutter', icon: 'logos:flutter', category: 'Mobile', color: '#02569B' },
   { name: 'PHP', icon: 'logos:php', category: 'Backend', color: '#777BB4' },
-  { name: 'Python', icon: 'logos:python', category: 'Backend', color: '#3776AB' },
+  { name: 'Go', icon: 'logos:go', category: 'Projects', color: '#00ADD8' },
   { name: 'REST APIs', icon: 'tabler:api', category: 'Backend', color: '#0071E3' },
   { name: 'MySQL', icon: 'logos:mysql-icon', category: 'Database', color: '#4479A1' },
   { name: 'PostgreSQL', icon: 'logos:postgresql', category: 'Database', color: '#4169E1' },
@@ -29,7 +29,7 @@ const track2 = [
   { name: 'Tailwind CSS', icon: 'logos:tailwindcss-icon', category: 'Styling', color: '#06B6D4' },
   { name: 'Vue.js', icon: 'logos:vue', category: 'Frontend', color: '#4FC08D' },
   { name: 'CI/CD Pipelines', icon: 'logos:github-actions', category: 'DevOps', color: '#2088FF' },
-  { name: 'Cyber Security', icon: 'carbon:security', category: 'Hardening', color: '#EE1111' },
+  { name: 'AI Coding Assistants', icon: 'carbon:bot', category: 'Engineering Workflow', color: '#EE1111' },
   { name: 'Android', icon: 'logos:android-icon', category: 'Mobile', color: '#3DDC84' },
   { name: 'iOS', icon: 'logos:apple', category: 'Mobile', color: '#8E8E93' },
   { name: 'System Architecture', icon: 'carbon:flow-modeler', category: 'Architecture', color: '#0071E3' },
@@ -46,14 +46,14 @@ export default function About() {
             <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-[var(--fg-page)]">About me</h2>
           </div>
           <p className="text-sm text-[var(--muted-fg)] max-w-md">
-            Bridging high-level product strategy with low-level implementation details. Built to scale, not just to demo.
+            Backend and full-stack engineering, mobile app development and independent developer tools.
           </p>
         </div>
 
         {/* Narrative & Principles Bento Card */}
         <div className="bento-card p-6 sm:p-9 mb-14">
           <h3 className="text-xl sm:text-2xl font-bold text-[var(--fg-page)] mb-4">
-            Code that scales with your ambition.
+            How I work
           </h3>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-sm sm:text-base text-[var(--muted-fg)] leading-relaxed font-normal mb-8">
             {aboutText.map((paragraph, i) => (
@@ -69,10 +69,10 @@ export default function About() {
               </div>
               <div>
                 <h4 className="text-xs font-bold text-[var(--fg-page)] uppercase tracking-wider font-mono">
-                  Pragmatic Architecture
+                  Engineering fundamentals
                 </h4>
                 <p className="text-xs text-[var(--muted-fg)] mt-1 leading-relaxed">
-                  No over-engineering. Choosing proven patterns for current reality and future growth.
+                  Choose fit-for-purpose architecture, model data carefully and define clear interfaces.
                 </p>
               </div>
             </div>
@@ -83,16 +83,29 @@ export default function About() {
               </div>
               <div>
                 <h4 className="text-xs font-bold text-[var(--fg-page)] uppercase tracking-wider font-mono">
-                  Clear Ownership
+                  AI-assisted, human-owned
                 </h4>
                 <p className="text-xs text-[var(--muted-fg)] mt-1 leading-relaxed">
-                  Proactive communication, transparent daily standups, and reliable delivery timelines.
+                  Use AI for exploration, implementation and debugging; review the output, test behavior and take responsibility for the result.
                 </p>
               </div>
             </div>
           </div>
         </div>
 
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 mb-10">
+          {[
+            ['Backend & APIs', 'PHP, Laravel, REST APIs, Sanctum/JWT, queues, WebSockets'],
+            ['Mobile & Web', 'Flutter, Dart, JavaScript, TypeScript, React, Vue.js'],
+            ['Data & Deployment', 'PostgreSQL, MySQL, Redis, PostGIS, SQLite, Linux, Docker, Nginx, Git, CI/CD'],
+            ['Independent Projects', 'Go, Next.js, Node.js, Bun, AI-assisted developer tools'],
+          ].map(([title, detail]) => (
+            <div key={title} className="bento-card p-5">
+              <h3 className="text-sm font-semibold text-[var(--fg-page)] mb-2">{title}</h3>
+              <p className="text-sm text-[var(--muted-fg)] leading-relaxed">{detail}</p>
+            </div>
+          ))}
+        </div>
         {/* Technical Arsenal: Continuous Moving Strips (No Enclosing Card) */}
         <div>
           <div className="flex items-center justify-between mb-5 px-1">

@@ -27,8 +27,8 @@ const steps = [
     title: 'Test under load',
     duration: 'Week 4',
     description:
-      'Rigorous verification before production: database query profiling, API rate-limiting checks, security audit (OWASP compliance), and cross-device testing on iOS & Android devices.',
-    deliverables: ['Zero Critical Vulnerabilities', 'Stress-Tested API Pipelines', 'Automated Test Coverage'],
+      'Rigorous verification before production: database query profiling, API rate-limiting checks, security review using OWASP guidance, and cross-device testing on iOS & Android devices.',
+    deliverables: ['Security Review Findings', 'Stress-Tested API Pipelines', 'Automated Test Coverage'],
     icon: ShieldCheck,
   },
   {
@@ -37,7 +37,7 @@ const steps = [
     duration: 'Launch Day & Beyond',
     description:
       'Seamless production deployment on your cloud infra (AWS / DigitalOcean / Docker) and App Store / Google Play submission. Every fixed project includes 30 days of complimentary post-launch support.',
-    deliverables: ['Live Production Deployment', 'Store Review Approval', '30-Day Bug Warranty'],
+    deliverables: ['Live Production Deployment', 'Store Submission', '30-Day Bug Warranty'],
     icon: Rocket,
   },
 ];

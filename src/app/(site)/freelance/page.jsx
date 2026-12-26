@@ -3,14 +3,14 @@ import { ArrowUpRight, ShieldCheck, Mail, Clock, Rocket } from 'lucide-react';
 import { siteConfig, services, testimonials } from '@/data/portfolio';
 
 export const metadata = {
-  title: 'Hire Senior Freelance Laravel & Flutter Developer',
+  title: 'Hire Freelance Laravel & Flutter Developer',
   description:
-    'Hire Raman Daksh for freelance Laravel and Flutter development. Senior engineering partner for scalable backends, high-throughput APIs, and cross-platform apps.',
+    'Hire Raman Daksh for freelance Laravel and Flutter development. Engineering partner for scalable backends, high-throughput APIs, and cross-platform apps.',
   keywords: [
     'Hire Freelance Developer',
     'Hire Laravel Developer India',
     'Freelance Flutter Developer',
-    'Senior Full Stack Engineer',
+    'Full Stack Engineer',
     'Hire Remote Developer',
     'Fractional CTO Laravel',
     'Dehradun Developer',
@@ -20,7 +20,7 @@ export const metadata = {
     canonical: 'https://dakshraman.in/freelance',
   },
   openGraph: {
-    title: 'Hire Senior Freelance Laravel & Flutter Developer | Raman Daksh',
+    title: 'Hire Freelance Laravel & Flutter Developer | Raman Daksh',
     description:
       'Direct engineering partnerships with founders. High-performance Laravel backends, REST APIs, and Flutter mobile apps. 20+ products shipped.',
     url: 'https://dakshraman.in/freelance',
@@ -130,13 +130,13 @@ export default function FreelancePage() {
         {/* Key Metrics Bento */}
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-20">
           <div className="bento-card p-5">
-            <div className="text-3xl font-extrabold font-mono text-[var(--fg-page)]">4+ Years</div>
+            <div className="text-3xl font-extrabold font-mono text-[var(--fg-page)]">Since 2024</div>
             <div className="text-xs text-[var(--muted-fg)] mt-1 font-medium">Hands-On Engineering</div>
             <div className="text-[11px] text-[var(--accent)] font-mono mt-0.5">Laravel, Flutter, APIs</div>
           </div>
           <div className="bento-card p-5">
-            <div className="text-3xl font-extrabold font-mono text-[var(--accent)]">20+</div>
-            <div className="text-xs text-[var(--muted-fg)] mt-1 font-medium">Production Launches</div>
+            <div className="text-3xl font-extrabold font-mono text-[var(--accent)]">Full Stack</div>
+            <div className="text-xs text-[var(--muted-fg)] mt-1 font-medium">Product Delivery</div>
             <div className="text-[11px] text-[var(--muted-fg)] font-mono mt-0.5">Startups &amp; Businesses</div>
           </div>
           <div className="bento-card p-5">

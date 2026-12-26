@@ -38,7 +38,7 @@ export default function Footer() {
               </span>
             </div>
             <p className="text-base text-[var(--muted-fg)] max-w-lg leading-relaxed">
-              Freelance Laravel and Flutter engineer building APIs, cloud platforms and mobile apps for startups.
+              Software engineer building Laravel APIs, Flutter apps and cloud tools. Open to international remote work and relocation.
             </p>
           </div>
 
@@ -61,6 +61,7 @@ export default function Footer() {
           <div>
             <h4 className="font-semibold text-[var(--fg-page)] mb-3 tracking-tight">Navigation</h4>
             <ul className="space-y-2 text-[var(--muted-fg)]">
+              <li><Link href="/#experience" className="hover:text-[var(--fg-page)] transition-colors">Experience</Link></li>
               <li><Link href="/#projects" className="hover:text-[var(--fg-page)] transition-colors">Selected Work</Link></li>
               <li><Link href="/#services" className="hover:text-[var(--fg-page)] transition-colors">Services</Link></li>
               <li><Link href="/#pricing" className="hover:text-[var(--fg-page)] transition-colors">Sprint Pricing</Link></li>
@@ -131,7 +132,7 @@ export default function Footer() {
               </button>
               <div className="text-emerald-500 font-medium flex items-center gap-1.5">
                 <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
-                <span>Available for Hire</span>
+                <span>Remote / Relocation</span>
               </div>
             </div>
           </div>

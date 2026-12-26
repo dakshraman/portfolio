@@ -1,61 +1,78 @@
 export const siteConfig = {
   name: 'Raman Daksh',
-  role: 'Freelance Laravel & Flutter Developer',
+  role: 'Software Engineer | Backend, Full-Stack & Mobile',
   email: 'ramandaksh6161@gmail.com',
-  location: 'Remote (Worldwide)',
+  location: 'Dehradun, India · International remote / relocation',
   github: 'https://github.com/dakshraman',
   linkedin: 'https://linkedin.com/in/dakshraman',
   instagram: 'https://instagram.com/dakshraman',
   telegram: 'https://t.me/dakshraman',
-  availability: 'Available for freelance & consulting',
-  tagline: 'I help startups and businesses ship scalable products faster — from idea to production.',
+  availability: 'Open to international remote work and visa-sponsored relocation',
+  tagline: 'Building Laravel APIs, Flutter apps and cloud developer tools with AI-assisted engineering.',
   description:
-    '4+ years turning complex requirements into clean, maintainable code. Creator of CloudDeck and trusted across 20+ production web and mobile projects.',
+    'Professional engineering experience since 2024, spanning backend APIs, mobile integrations, databases and Linux deployment. Creator of CloudDeck and open-source developer tools.',
 };
 
 export const experiences = [
   {
-    role: 'Laravel Developer',
+    role: 'Laravel Developer / Full-Stack Engineer',
     company: 'InsideSoftwares',
-    period: '2025 – Present',
+    period: 'Jun 2025 – Present',
     location: 'Dehradun, India',
     description:
-      'Architecting and shipping Laravel applications from concept to production — delivering clean code that scales globally.',
-    technologies: ['Laravel', 'Flutter', 'REST APIs'],
+      'Develop and deploy Laravel backend APIs and microservices; design PostgreSQL schemas, optimize Eloquent queries, implement Redis caching and queue jobs, and integrate authentication, payments, webhooks and third-party APIs.',
+    technologies: ['Laravel', 'PostgreSQL', 'Redis', 'REST APIs'],
   },
   {
-    role: 'Full Stack Laravel Developer',
+    role: 'Full-Stack Laravel Developer',
     company: 'AK Software Solutions',
-    period: '2025 – 2025',
-    location: 'Remote',
+    period: 'Jan 2025 – Jun 2025',
+    location: 'Dehradun, India',
     description:
-      'Leading full-stack delivery for web applications — from database design to deployment, ensuring 99.9% uptime across regions.',
+      'Delivered Laravel, MySQL and Vue.js applications with modular migrations, indexing and role-based permissions. Configured Linux VPS hosting, Nginx reverse proxies, TLS and scheduled jobs.',
     technologies: ['Laravel', 'MySQL', 'Vue.js'],
   },
   {
-    role: 'API Developer (Laravel/Flutter)',
+    role: 'API Developer (Laravel & Flutter) / Technology Executive',
     company: 'Pearl Organisation',
-    period: '2024 – 2025',
-    location: 'Remote',
+    period: 'May 2024 – May 2025',
+    location: 'Dehradun, India',
     description:
-      'Built and maintained RESTful APIs powering Flutter mobile apps — serving 5K+ daily active users internationally.',
+      'Built Laravel JSON APIs for Apnademand to synchronize the e-commerce site and mobile app. Developed mobile integrations for real-time messaging, push notifications, location queries, API contracts and offline-first SQLite.',
     technologies: ['Laravel', 'Flutter', 'Dart'],
   },
   {
-    role: 'Reputation Manager',
+    role: 'Technical Operations & Reputation Specialist',
     company: 'Zenvista Meditech',
-    period: '2022 – 2022',
-    location: 'Remote',
+    period: 'May 2022 – Oct 2022',
+    location: 'Rudrapur, India',
     description:
-      'Drove digital presence strategy using data analytics — increasing online engagement by 40% for global campaigns.',
+      'Supported digital operations, analytics, technical data tracking and search visibility.',
     technologies: ['SEO', 'Analytics', 'Strategy'],
   },
 ];
 
 export const projects = [
   {
+    title: 'Laravel AI Debugger',
+    description: 'Runtime diagnostics for stack traces, SQL context and AI-assisted debugging, with secret sanitization before analysis.',
+    tags: ['Laravel', 'PHP', 'CLI', 'Developer Tools'],
+    category: 'Developer Tools',
+    github: 'https://github.com/dakshraman/laravel-ai-debugger',
+    icon: 'toolkit',
+  },
+  {
+    title: 'Devkit',
+    description: 'Zero-external-dependency TypeScript utilities for token generation, payload validation and HTTP contracts.',
+    tags: ['TypeScript', 'Node.js', 'Bun', 'API'],
+    category: 'Developer Tools',
+    link: 'https://devkit.dakshraman.in',
+    github: 'https://github.com/dakshraman/devkit',
+    icon: 'toolkit',
+  },
+  {
     title: 'CloudDeck — Open-Source Cloud Hosting Control Panel',
-    description: 'The modern, blazing-fast cPanel alternative. Multi-PHP (8.1–8.4), polyglot app runtimes, MariaDB, Postfix/Dovecot email, PowerDNS, and 1-click SSL under 50MB idle RAM.',
+    description: 'A self-hosted control panel for PHP and other application runtimes, MariaDB, email, DNS and automated TLS, built with Go and Next.js.',
     tags: ['Go', 'Next.js', 'DevOps', 'Linux', 'Full Stack'],
     category: 'Cloud / DevOps',
     link: 'https://clouddeck.dakshraman.in',
@@ -64,21 +81,21 @@ export const projects = [
   },
   {
     title: 'E-Learning Mobile App',
-    description: 'Built a live-streaming e-learning platform serving students across Android and iOS — with zero downtime during peak hours.',
+    description: 'Built a cross-platform mobile learning experience with live streaming for Android and iOS.',
     tags: ['Flutter', 'Android', 'iOS'],
     category: 'E-Learning',
     icon: 'learning',
   },
   {
     title: 'Omnichannel Campaign Manager',
-    description: 'Built an omnichannel campaign engine that sends 50K+ messages/day across email, WhatsApp, and SMS.',
+    description: 'Built an omnichannel campaign engine for email, WhatsApp and SMS.',
     tags: ['Laravel', 'API', 'Messaging'],
     category: 'Marketing',
     icon: 'messaging',
   },
   {
     title: 'Educational CRM System',
-    description: 'CRM system managing 10K+ student leads with automated follow-ups — increasing conversion rates by 35%.',
+    description: 'Built a CRM for student leads and automated follow-up workflows.',
     tags: ['Laravel', 'Vue.js', 'CRM'],
     category: 'Education',
     icon: 'enterprise',
@@ -92,7 +109,7 @@ export const projects = [
   },
   {
     title: 'Telehealth Appointment App',
-    description: 'Doctor-patient booking platform handling 1K+ appointments/month with secure video consultations.',
+    description: 'Contributed to a doctor-patient booking platform with video consultations.',
     tags: ['Laravel', 'Backend'],
     category: 'Healthcare',
     icon: 'health',
@@ -142,16 +159,14 @@ export const skills = [
 ];
 
 export const aboutStats = [
-  { value: '4+', label: 'Years Experience' },
-  { value: '20+', label: 'Projects Delivered' },
-  { value: '28+', label: 'GitHub Repos' },
-  { value: '16', label: 'Technologies' },
+  { value: '2024', label: 'Professional Engineering Since' },
+  { value: 'MCA', label: 'Computer Applications' },
 ];
 
 export const aboutText = [
-  "I don't just write code — I solve business problems. Every line I ship is designed to scale, perform, and stay maintainable as your product grows.",
-  'From MVPs that launch in weeks to enterprise systems handling thousands of users, I bring the full stack — Laravel backend, Flutter mobile, cloud infrastructure — under one roof.',
-  "I work closely with founders and teams who value quality over shortcuts. If you need a developer who thinks about your business goals, not just tickets — let's talk.",
+  'I am a software engineer focused on Laravel/PHP, REST APIs, Flutter and full-stack product development. My professional engineering work began in 2024; I also build independent developer tools and products.',
+  'I use AI coding assistants extensively for implementation and debugging. My goal is to use them as engineering tools, while understanding the problem, reviewing changes, testing behavior and owning the result.',
+  'I hold an MCA from Uttaranchal University (2022–2024) and a BCA from Kumaun University (2019–2022). Based in Dehradun, I am open to international remote collaboration and visa-sponsored relocation.',
 ];
 
 export const services = [
@@ -161,7 +176,7 @@ export const services = [
     description: "Get a backend that doesn't break at scale. I build Laravel applications that handle growth — from MVP to millions of requests.",
     features: ['REST API Development', 'Admin Panels', 'Queue & Job Processing', 'Payment Integrations'],
     icon: 'laravel',
-    seoDescription: 'Hire a Senior Freelance Laravel Developer for custom web applications, REST APIs, admin panels, and enterprise-grade platforms. 4+ years of Laravel experience.',
+    seoDescription: 'Hire a freelance Laravel developer for custom web applications, REST APIs, admin panels and enterprise platforms.',
   },
   {
     slug: 'flutter-app-development',
@@ -220,7 +235,7 @@ export const faqItems = [
   },
   {
     question: 'Do you work with international clients across different countries and timezones?',
-    answer: 'Yes. I work with founders, CTOs, and product teams across 195+ countries worldwide (North America, Europe, UK, Australia, Middle East, Asia, and Latin America). I guarantee 3–5 hours of synchronous live meeting overlap in your local workday (EST, PST, GMT, CET, AEST, GST) paired with structured async Loom screen recordings, Slack/Discord communication, and direct GitHub pull requests. Invoices are issued in your preferred currency (USD, EUR, GBP, AUD, etc.) via Stripe, Wise, or SWIFT Wire.',
+    answer: 'Based in India (IST), I am open to collaborating with international teams. We can agree on meeting overlap, async updates, code review and invoicing arrangements according to the project and time zone.',
   },
   {
     question: 'How long does a typical project take?',
@@ -247,7 +262,7 @@ export const faqItems = [
 export const highlights = [
   {
     title: 'CloudDeck',
-    description: 'The modern, blazing-fast, open-source cPanel alternative. Multi-PHP (8.1–8.4), Nginx, MariaDB, PowerDNS, and automated SSL in under 50MB idle RAM.',
+    description: 'A self-hosted control panel for PHP, Nginx, MariaDB, PowerDNS and automated TLS.',
     tags: ['Go', 'Next.js', 'DevOps', 'Linux'],
     github: 'https://clouddeck.dakshraman.in',
     backend: 'https://github.com/dakshraman/clouddeck',
@@ -264,7 +279,7 @@ export const highlights = [
   },
   {
     title: 'Borrow Nearby',
-    description: 'A live location-based lending platform — Flutter app on the App Store with a Laravel API backend. Built from concept to production.',
+    description: 'A neighborhood lending platform with a Flutter app and Laravel API backend.',
     tags: ['Flutter', 'Laravel', 'API', 'Mobile'],
     github: 'https://borrownearby.in',
     accent: '#22C55E',
@@ -272,7 +287,7 @@ export const highlights = [
   },
   {
     title: 'Advanced School ERP',
-    description: 'End-to-end school management system handling academics, payments, and payroll for 500+ students.',
+    description: 'Campus management system handling academics, payments and payroll.',
     tags: ['ERP', 'Full Stack', 'Laravel'],
     github: 'https://erp-web-lctn.onrender.com/',
     accent: '#F59E0B',

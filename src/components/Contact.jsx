@@ -162,8 +162,8 @@ ${formState.message}
 
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-14">
-          <h2 className="text-3xl sm:text-5xl font-bold tracking-tight text-[var(--fg-page)] leading-tight mb-4">Tell me about your project</h2>
-          <p className="text-base sm:text-lg text-[var(--muted-fg)] leading-relaxed font-normal">Share your goals, budget and timeline. I’ll reply with a proposal within 24 hours.</p>
+          <h2 className="text-3xl sm:text-5xl font-bold tracking-tight text-[var(--fg-page)] leading-tight mb-4">Let’s work together</h2>
+          <p className="text-base sm:text-lg text-[var(--muted-fg)] leading-relaxed font-normal">For full-time international roles and relocation opportunities, contact me directly. For freelance projects, use the project brief below.</p>
         </div>
 
         {/* ========================================================
@@ -257,11 +257,12 @@ ${formState.message}
 
               {/* Direct Contact Card */}
               <div className="bento-card p-6 space-y-3">
-                <div className="text-xs font-mono text-[var(--muted-fg)] uppercase">Direct Channels</div>
+                <div className="text-xs font-mono text-[var(--muted-fg)] uppercase">Recruiter &amp; Direct Contact</div>
                 <div className="text-sm font-bold font-mono text-[var(--fg-page)] break-all">
                   {siteConfig.email}
                 </div>
 
+                <a href={`mailto:${siteConfig.email}?subject=Software%20Engineering%20Opportunity`} className="btn-primary inline-flex w-full justify-center">Discuss a software engineering role <Mail size={15} /></a>
                 <div className="pt-2 flex items-center gap-2">
                   <button
                     onClick={copyEmail}

@@ -1,273 +1,68 @@
-const fs = require('fs');
-const path = require('path');
-const PDFDocument = require('pdfkit');
-
-function generateResume(outputPath) {
-  // A4 size: 595.28 x 841.89 points
-  // 36pt (0.5 in) margins leaves 523.28pt content width, 769.89pt content height
+/* Regenerates the international engineering resume from verified portfolio facts.
+ * Pass an output path to test generation without changing the public download. */
+async function main() {
+  const [{ default: fs }, { default: path }, { default: PDFDocument }] = await Promise.all([
+    import('node:fs'),
+    import('node:path'),
+    import('pdfkit'),
+  ]);
+  const target = process.argv[2] || path.join(__dirname, '../public/Raman-Daksh.pdf');
   const doc = new PDFDocument({
     size: 'A4',
-    margins: { top: 32, bottom: 32, left: 36, right: 36 },
-    info: {
-      Title: 'Raman Daksh - Resume',
-      Author: 'Raman Daksh',
-      Subject: 'Software Engineer Resume',
-      Keywords: 'Software Engineer, Laravel, Flutter, Dart, PHP, Go, PostgreSQL, Redis, REST APIs, Full Stack',
-    }
+    margins: { top: 30, bottom: 30, left: 36, right: 36 },
+    info: { Title: 'Raman Daksh | Software Engineer', Author: 'Raman Daksh' },
   });
-
-  const writeStream = fs.createWriteStream(outputPath);
-  doc.pipe(writeStream);
-
-  const black = '#000000';
-  const textDark = '#1a1a1a';
-  const textMuted = '#333333';
-  const ruleColor = '#000000';
-
-  const marginX = 36;
-  const contentWidth = 595.28 - marginX * 2; // 523.28pt
-
-  function drawSectionHeader(title) {
-    doc.moveDown(0.35);
-    const y = doc.y;
-    doc.fillColor(black)
-       .font('Helvetica-Bold')
-       .fontSize(10.5)
-       .text(title.toUpperCase(), marginX, y, { characterSpacing: 0.8 });
-
-    // Solid black horizontal line spanning full width (Jake's Resume / LaTeX style)
-    doc.moveTo(marginX, y + 12.5)
-       .lineTo(marginX + contentWidth, y + 12.5)
-       .lineWidth(0.6)
-       .strokeColor(ruleColor)
-       .stroke();
-
-    doc.y = y + 16.5;
-  }
-
-  // ==========================================
-  // HEADER (Classic Centered Minimal LaTeX Style)
-  // ==========================================
-  doc.fillColor(black)
-     .font('Helvetica-Bold')
-     .fontSize(22)
-     .text('RAMAN DAKSH', { align: 'center', characterSpacing: 1 });
-
-  doc.moveDown(0.15);
-  doc.fillColor(textDark)
-     .font('Helvetica')
-     .fontSize(8.5);
-
-  const contactText = '+91 8958224019   |   ramandaksh6161@gmail.com   |   linkedin.com/in/dakshraman   |   github.com/dakshraman   |   dakshraman.in';
-  doc.text(contactText, { align: 'center' });
-
-  // ==========================================
-  // TECHNICAL SKILLS (NO versions, cleanly categorized)
-  // ==========================================
-  drawSectionHeader('Technical Skills');
-
-  const skillsData = [
-    { cat: 'Languages:', items: 'PHP, Dart, TypeScript, JavaScript, Go, Python, C++, SQL, HTML/CSS' },
-    { cat: 'Frameworks & Libraries:', items: 'Laravel, Flutter, Next.js, React, Vue.js, Inertia.js, Tailwind CSS, BLoC' },
-    { cat: 'Databases & Storage:', items: 'PostgreSQL, MySQL, MariaDB, PostGIS, Redis, SQLite, Firebase' },
-    { cat: 'DevOps & Infrastructure:', items: 'Docker, Linux, Nginx, Git, GitHub Actions, CI/CD, PowerDNS, Let\'s Encrypt' },
-    { cat: 'Architecture & Design:', items: 'RESTful APIs, WebSockets, Microservices, Authentication (JWT/Sanctum), Queue Workers' },
-  ];
-
-  skillsData.forEach(s => {
-    const y = doc.y;
-    doc.fillColor(black).font('Helvetica-Bold').fontSize(8.5).text(s.cat, marginX, y, { width: 130 });
-    doc.fillColor(textDark).font('Helvetica').fontSize(8.5).text(s.items, marginX + 132, y, { width: contentWidth - 132 });
-    doc.y += 1.2;
-  });
-
-  // ==========================================
-  // WORK EXPERIENCE (LinkedIn Synchronized, Google XYZ Format)
-  // ==========================================
-  drawSectionHeader('Experience');
-
-  const experiences = [
-    {
-      company: 'InsideSoftwares',
-      location: 'Dehradun, India',
-      role: 'Laravel Developer / Full-Stack Engineer',
-      period: 'June 2025 – Present',
-      bullets: [
-        'Architect and deploy high-concurrency Laravel backend APIs and microservices, ensuring sub-50ms P99 API response latencies.',
-        'Engineer scalable relational database schemas in PostgreSQL with eager-loaded Eloquent queries, Redis caching, and automated queue jobs.',
-        'Integrate secure Sanctum/JWT token authentication, automated webhooks, payment gateways, and third-party partner APIs.'
-      ]
-    },
-    {
-      company: 'AK Software Solutions',
-      location: 'Dehradun, India',
-      role: 'Full Stack Laravel Developer',
-      period: 'Jan 2025 – June 2025',
-      bullets: [
-        'Led end-to-end full-stack development for client web applications using Laravel, MySQL, and Vue.js with 99.9% production uptime.',
-        'Designed modular database migrations, optimized indexing on relational tables, and implemented role-based access control (RBAC).',
-        'Configured hardened Linux VPS server environments with Nginx reverse proxy, automated Let\'s Encrypt SSL, and scheduled cron jobs.'
-      ]
-    },
-    {
-      company: 'Pearl Organisation',
-      location: 'Dehradun, India',
-      role: 'API Developer (Laravel & Flutter) / Technology Executive',
-      period: 'May 2024 – May 2025',
-      bullets: [
-        'Architected and maintained RESTful APIs powering cross-platform Flutter applications serving 5,000+ daily active international users.',
-        'Engineered real-time chat infrastructure, push notification pipelines via Firebase Cloud Messaging, and optimized spatial queries for geolocation.',
-        'Collaborated closely with mobile engineers to enforce strict OpenAPI payload contracts, offline-first SQLite caching, and fluid 60 FPS UI.'
-      ]
-    },
-    {
-      company: 'Zenvista Meditech Pvt. Ltd.',
-      location: 'Rudrapur, India',
-      role: 'Technical Operations & Reputation Specialist',
-      period: 'May 2022 – Oct 2022',
-      bullets: [
-        'Managed digital presence analytics, technical data tracking, and search visibility — increasing client organic engagement by 40%.'
-      ]
-    }
-  ];
-
-  experiences.forEach((exp, idx) => {
-    const y1 = doc.y;
-    // Line 1: Company (Bold) on left, Location on right
-    doc.fillColor(black).font('Helvetica-Bold').fontSize(9).text(exp.company, marginX, y1);
-    doc.fillColor(textMuted).font('Helvetica').fontSize(8.5).text(exp.location, marginX, y1, { align: 'right' });
-
-    // Line 2: Role (Italic) on left, Period on right
-    const y2 = doc.y + 0.5;
-    doc.fillColor(textDark).font('Helvetica-Oblique').fontSize(8.5).text(exp.role, marginX, y2);
-    doc.fillColor(textMuted).font('Helvetica-Oblique').fontSize(8).text(exp.period, marginX, y2, { align: 'right' });
-
-    doc.moveDown(0.18);
-
-    // Bullet points with tight, professional indentation
-    exp.bullets.forEach(b => {
-      const by = doc.y;
-      doc.fillColor(black).font('Helvetica').fontSize(8.5).text('•', marginX + 6, by);
-      doc.fillColor(textDark).font('Helvetica').fontSize(8).lineGap(1).text(b, marginX + 16, by, { width: contentWidth - 16 });
-      doc.y += 0.8;
-    });
-
-    if (idx < experiences.length - 1) doc.moveDown(0.2);
-  });
-
-  // ==========================================
-  // PROJECTS (GitHub & Flagships, NO versions)
-  // ==========================================
-  drawSectionHeader('Projects');
-
-  const projects = [
-    {
-      name: 'CloudDeck — Linux Hosting Control Panel',
-      tools: 'Go, Next.js, TypeScript, Linux Daemons, Docker, MariaDB, PowerDNS',
-      linkText: 'clouddeck.dakshraman.in | github.com/dakshraman/clouddeck',
-      linkUrl: 'https://clouddeck.dakshraman.in',
-      bullets: [
-        'Architected an open-source cPanel alternative featuring a compiled Go background daemon idling under 50MB RAM vs. 1GB+ standard.',
-        'Engineered daemon managing multi-PHP FPM sockets, automated Let\'s Encrypt TLS issuance, MariaDB, Postfix/Dovecot email, and PowerDNS.'
-      ]
-    },
-    {
-      name: 'Borrow Nearby — Peer-to-Peer Mobile Marketplace',
-      tools: 'Flutter, Dart, Laravel, PostgreSQL, PostGIS, WebSockets, Firebase',
-      linkText: 'borrownearby.in (iOS & Android)',
-      linkUrl: 'https://borrownearby.in',
-      bullets: [
-        'Developed a cross-platform mobile community sharing platform deployed to production on iOS and Android.',
-        'Implemented sub-50ms PostGIS spatial indexing for equipment discovery within custom radiuses, real-time WebSocket chat, and escrow protections.'
-      ]
-    },
-    {
-      name: 'Devkit — Zero-Dependency TypeScript Runtime SDK',
-      tools: 'TypeScript, ECMAScript Modules, Web Crypto API, Bun/Node',
-      linkText: 'devkit.dakshraman.in | github.com/dakshraman/devkit',
-      linkUrl: 'https://devkit.dakshraman.in',
-      bullets: [
-        'Engineered a zero-external-dependency TypeScript toolkit (1.4KB gzipped) for token generation, payload validation, and HTTP contracts.',
-        'Guaranteed zero CVE dependency vulnerabilities with 100% strict type safety across Node, Bun, and Cloudflare Workers runtimes.'
-      ]
-    },
-    {
-      name: 'Advanced School ERP — Enterprise Campus Management Platform',
-      tools: 'Laravel, PostgreSQL, Inertia.js, React, Tailwind CSS, RBAC',
-      linkText: 'erp-web-lctn.onrender.com | github.com/dakshraman/eduai',
-      linkUrl: 'https://erp-web-lctn.onrender.com/',
-      bullets: [
-        'Built comprehensive campus management SaaS managing student admissions, automated gradebooks, and staff payroll for 500+ active users.',
-        'Integrated automated online fee gateway reconciliation and granular 5-role RBAC permissions for administration, teachers, and parents.'
-      ]
-    }
-  ];
-
-  projects.forEach((proj, idx) => {
-    const py = doc.y;
-    // Project title (Bold) | Tech (Italic) on left, links on right
-    doc.fillColor(black).font('Helvetica-Bold').fontSize(8.5).text(proj.name, marginX, py, { continued: true });
-    doc.fillColor(textMuted).font('Helvetica').fontSize(8).text(`  |  ${proj.tools}`);
-    doc.fillColor(textMuted).font('Helvetica-Oblique').fontSize(7.5).text(proj.linkText, marginX, py, { align: 'right' });
-
-    doc.moveDown(0.12);
-
-    proj.bullets.forEach(b => {
-      const by = doc.y;
-      doc.fillColor(black).font('Helvetica').fontSize(8.5).text('•', marginX + 6, by);
-      doc.fillColor(textDark).font('Helvetica').fontSize(8).lineGap(1).text(b, marginX + 16, by, { width: contentWidth - 16 });
-      doc.y += 0.6;
-    });
-
-    if (idx < projects.length - 1) doc.moveDown(0.15);
-  });
-
-  // ==========================================
-  // EDUCATION
-  // ==========================================
-  drawSectionHeader('Education');
-
-  const eduItems = [
-    {
-      school: 'Uttaranchal University',
-      location: 'Dehradun, India',
-      degree: 'Master of Computer Applications (MCA) — Computer Science & Software Engineering',
-      period: '2022 – 2024'
-    },
-    {
-      school: 'Kumaun University',
-      location: 'Rudrapur, India',
-      degree: 'Bachelor of Computer Applications (BCA)',
-      period: '2019 – 2022'
-    }
-  ];
-
-  eduItems.forEach((edu, idx) => {
-    const ey = doc.y;
-    doc.fillColor(black).font('Helvetica-Bold').fontSize(8.5).text(edu.school, marginX, ey);
-    doc.fillColor(textMuted).font('Helvetica').fontSize(8).text(edu.location, marginX, ey, { align: 'right' });
-
-    const ey2 = doc.y + 0.5;
-    doc.fillColor(textDark).font('Helvetica-Oblique').fontSize(8).text(edu.degree, marginX, ey2);
-    doc.fillColor(textMuted).font('Helvetica-Oblique').fontSize(8).text(edu.period, marginX, ey2, { align: 'right' });
-
-    if (idx < eduItems.length - 1) doc.moveDown(0.2);
-  });
-
+  const stream = fs.createWriteStream(target);
+  doc.pipe(stream);
+  const width = doc.page.width - 72;
+  const text = (value, options = {}) => doc.font('Helvetica').fontSize(9).fillColor('#222222').text(value, { width, lineGap: 0.6, ...options });
+  const heading = (value) => {
+    doc.moveDown(0.35).font('Helvetica-Bold').fontSize(10).fillColor('#222222').text(value.toUpperCase(), { width });
+    doc.moveTo(36, doc.y).lineTo(36 + width, doc.y).lineWidth(0.5).stroke('#888888');
+    doc.moveDown(0.2);
+  };
+  const title = (value) => doc.font('Helvetica-Bold').fontSize(9).fillColor('#111111').text(value, { width, lineGap: 0.7 });
+  const bullet = (value) => text('• ' + value, { indent: 8 });
+  doc.font('Helvetica-Bold').fontSize(20).fillColor('#111111').text('RAMAN DAKSH', { align: 'center' });
+  doc.font('Helvetica-Bold').fontSize(11).text('Software Engineer | Backend, Full-Stack & Mobile', { align: 'center' });
+  text('Dehradun, India | +91 8958224019 | ramandaksh6161@gmail.com', { align: 'center' });
+  text('dakshraman.in | github.com/dakshraman | linkedin.com/in/dakshraman', { align: 'center' });
+  text('Open to international remote work and visa-sponsored relocation', { align: 'center' });
+  heading('Summary');
+  text('Software engineer focused on Laravel/PHP, REST APIs, Flutter and full-stack product development. Professional engineering experience since 2024, including backend services, database design, payment integrations, mobile APIs and Linux deployments. Builds open-source developer tools and applies AI-assisted development to implementation and debugging.');
+  heading('Technical Skills');
+  text('Backend: PHP, Laravel, REST APIs, authentication (Sanctum/JWT), queues, WebSockets, Go');
+  text('Frontend & mobile: Flutter, Dart, TypeScript, JavaScript, React, Next.js, Vue.js, Inertia.js');
+  text('Data & infrastructure: PostgreSQL, MySQL/MariaDB, Redis, PostGIS, SQLite, Firebase, Docker, Linux, Nginx, Git, CI/CD');
+  text('AI-assisted engineering: AI coding assistants, runtime diagnostics, context-aware debugging, secret sanitization');
+  heading('Professional Experience');
+  title('InsideSoftwares | Laravel Developer / Full-Stack Engineer · Jun 2025 – Present | Dehradun, India');
+  bullet('Develop and deploy Laravel backend APIs and microservices; design PostgreSQL schemas, optimize Eloquent queries and implement Redis caching and queue jobs.');
+  bullet('Integrate authentication, payment gateways, webhooks and third-party APIs for production applications.');
+  title('AK Software Solutions | Full-Stack Laravel Developer · Jan 2025 – Jun 2025 | Dehradun, India');
+  bullet('Delivered Laravel, MySQL and Vue.js applications; implemented modular migrations, indexing and role-based permissions.');
+  bullet('Configured Linux VPS hosting with Nginx reverse proxy, TLS certificates and scheduled jobs.');
+  title('Pearl Organisation | API Developer (Laravel & Flutter) / Technology Executive · May 2024 – May 2025 | Dehradun, India');
+  bullet('Built Laravel JSON APIs for Apnademand to synchronize the e-commerce site and mobile app; developed mobile features including real-time messaging, push notifications and location queries.');
+  bullet('Collaborated on API payload contracts and offline-first SQLite integration for mobile applications.');
+  title('Zenvista Meditech | Technical Operations & Reputation Specialist · May 2022 – Oct 2022 | Rudrapur, India');
+  bullet('Supported digital operations, analytics, technical data tracking and search visibility.');
+  heading('Selected Projects');
+  title('CloudDeck | Go, Next.js, TypeScript, Linux');
+  text('Open-source hosting control panel managing PHP runtimes, TLS, databases, DNS and mail through a Go background service. github.com/dakshraman/clouddeck');
+  title('Borrow Nearby | Flutter, Laravel, PostgreSQL/PostGIS, WebSockets');
+  text('Built a neighborhood lending app with radius-based discovery, real-time messaging and a cross-platform mobile interface. borrownearby.in');
+  title('Laravel AI Debugger | PHP, Laravel, CLI');
+  text('Open-source runtime diagnostics tool for stack traces, SQL context, secret sanitization and AI-assisted debugging. github.com/dakshraman/laravel-ai-debugger');
+  title('Devkit | TypeScript, Node.js, Bun');
+  text('Zero-external-dependency utilities for token generation, payload validation and HTTP contracts. devkit.dakshraman.in');
+  title('Advanced School ERP | Laravel, PostgreSQL, Inertia.js, React');
+  text('Campus administration system covering admissions, fee reconciliation, gradebooks, payroll and role-based access. github.com/dakshraman/eduai');
+  heading('Education');
+  text('MCA, Computer Applications | Uttaranchal University, Dehradun | 2022–2024');
+  text('BCA, Computer Applications | Kumaun University, Rudrapur | 2019–2022');
   doc.end();
-
-  return new Promise((resolve, reject) => {
-    writeStream.on('finish', resolve);
-    writeStream.on('error', reject);
-  });
+  await new Promise((resolve, reject) => { stream.on('finish', resolve); stream.on('error', reject); });
+  console.log('Generated resume:', target);
 }
-
-const targetPath = path.join(__dirname, '../public/Raman-Daksh.pdf');
-generateResume(targetPath)
-  .then(() => {
-    console.log('Successfully generated professional Jake\'s Resume standard PDF at:', targetPath);
-  })
-  .catch(err => {
-    console.error('Failed to generate resume:', err);
-    process.exit(1);
-  });
+main().catch((err) => { console.error(err); process.exitCode = 1; });

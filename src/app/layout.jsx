@@ -5,16 +5,19 @@ import { LocaleProvider } from '@/context/LocaleContext';
 
 export const metadata = {
   title: {
-    default: 'Raman Daksh | Senior Laravel & Flutter Developer',
+    default: 'Raman Daksh | Software Engineer | Backend, Full-Stack & Mobile',
     template: '%s | Raman Daksh',
   },
   description:
-    'Senior Freelance Laravel & Flutter Developer with 4+ years of experience architecting scalable backend APIs, cloud systems, and cross-platform mobile apps for startups and high-growth businesses.',
+    'Software engineer specializing in Laravel, PHP, Flutter, APIs, cloud developer tools and AI-assisted development. Open to international remote work and visa-sponsored relocation.',
   keywords: [
     'Raman Daksh',
     'Freelance Laravel Developer',
     'Freelance Flutter Developer',
-    'Senior Software Engineer',
+    'Software Engineer',
+    'Backend Engineer',
+    'AI-Assisted Software Development',
+    'International Remote Software Engineer',
     'Full Stack Developer',
     'REST API Architecture',
     'Flutter App Developer',
@@ -33,23 +36,23 @@ export const metadata = {
     locale: 'en_US',
     url: 'https://dakshraman.in',
     siteName: 'Raman Daksh',
-    title: 'Raman Daksh | Senior Laravel & Flutter Developer',
+    title: 'Raman Daksh | Software Engineer | Backend, Full-Stack & Mobile',
     description:
-      'Senior Freelance Laravel & Flutter Developer with 4+ years of experience architecting scalable backend APIs, cloud systems, and cross-platform mobile apps.',
+      'Software engineer specializing in Laravel, Flutter, APIs, cloud tools and AI-assisted development. Open to international remote work and relocation.',
     images: [
       {
         url: 'https://dakshraman.in/og.png',
         width: 1200,
         height: 630,
-        alt: 'Raman Daksh - Senior Freelance Laravel & Flutter Developer',
+        alt: 'Raman Daksh - Software Engineer',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Raman Daksh | Senior Laravel & Flutter Developer',
+    title: 'Raman Daksh | Software Engineer | Backend, Full-Stack & Mobile',
     description:
-      'Senior Freelance Laravel & Flutter Developer with 4+ years of experience architecting scalable backend APIs, cloud systems, and cross-platform mobile apps.',
+      'Software engineer specializing in Laravel, Flutter, APIs, cloud tools and AI-assisted development. Open to international remote work and relocation.',
     images: ['https://dakshraman.in/og.png'],
     creator: '@dakshraman',
   },
@@ -84,7 +87,7 @@ const rootJsonLdGraph = {
       name: 'Raman Daksh',
       alternateName: ['Raman Daksh Portfolio', 'dakshraman'],
       description:
-        'Senior Freelance Laravel & Flutter Engineer architecting high-scale backends, REST APIs, and cross-platform mobile apps.',
+        'Software engineer building backend APIs, cross-platform mobile apps and cloud developer tools.',
       publisher: {
         '@id': 'https://dakshraman.in/#person',
       },
@@ -96,9 +99,9 @@ const rootJsonLdGraph = {
       name: 'Raman Daksh',
       url: 'https://dakshraman.in',
       image: 'https://dakshraman.in/og.png',
-      jobTitle: 'Senior Freelance Laravel & Flutter Developer',
+      jobTitle: 'Software Engineer',
       description:
-        'Senior software engineer with 4+ years of experience specializing in Laravel backend architecture, REST API design, DevOps, and Flutter cross-platform mobile app development.',
+        'Software engineer with professional engineering experience since 2024. Focused on Laravel backend APIs, Flutter development, databases, Linux deployment and AI-assisted engineering.',
       email: 'ramandaksh6161@gmail.com',
       address: {
         '@type': 'PostalAddress',
@@ -128,12 +131,15 @@ const rootJsonLdGraph = {
         'Firebase',
         'Next.js',
         'Tailwind CSS',
+        'Go',
+        'TypeScript',
+        'AI-assisted software development',
       ],
     },
     {
       '@type': 'ProfessionalService',
       '@id': 'https://dakshraman.in/#service',
-      name: 'Raman Daksh - Senior Freelance Laravel & Flutter Engineering',
+      name: 'Raman Daksh - Freelance Laravel & Flutter Engineering',
       image: 'https://dakshraman.in/og.png',
       url: 'https://dakshraman.in',
       provider: {
@@ -159,13 +165,6 @@ const rootJsonLdGraph = {
         dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
         opens: '09:00',
         closes: '21:00',
-      },
-      aggregateRating: {
-        '@type': 'AggregateRating',
-        ratingValue: '5.0',
-        reviewCount: '20',
-        bestRating: '5',
-        worstRating: '1',
       },
       hasOfferCatalog: {
         '@type': 'OfferCatalog',
