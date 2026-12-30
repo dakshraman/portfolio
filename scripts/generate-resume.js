@@ -8,16 +8,16 @@
  * Uses PDFKit built-in Helvetica so CI/Netlify builds reproduce it exactly.
  *
  * Usage:
- *   node scripts/generate-resume.js           verify public/Raman-Daksh.pdf checksum
- *   node scripts/generate-resume.js --write   regenerate public/Raman-Daksh.pdf
+ *   node scripts/generate-resume.js           verify public/Raman-Daksh-Backend-Engineer.pdf checksum
+ *   node scripts/generate-resume.js --write   regenerate public/Raman-Daksh-Backend-Engineer.pdf
  * After --write, update APPROVED_HASH below to the printed SHA-256.
  */
 const fs = require('node:fs');
 const path = require('node:path');
 const { createHash } = require('node:crypto');
 
-const APPROVED_HASH = 'f681b689517339abd154d4b5502dcecc492d722d0cbb558b1beee6596421e656';
-const PDF_PATH = path.join(__dirname, '../public/Raman-Daksh.pdf');
+const APPROVED_HASH = 'f0d1bb30e570709c9b8b9e417f6a4008846b0bec2637967c34ef9b511565208f';
+const PDF_PATH = path.join(__dirname, '../public/Raman-Daksh-Backend-Engineer.pdf');
 
 // Palette — navy/slate, used sparingly for hierarchy.
 const NAVY = '#16283f';

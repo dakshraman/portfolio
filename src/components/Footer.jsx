@@ -38,7 +38,7 @@ export default function Footer() {
               </span>
             </div>
             <p className="text-base text-[var(--muted-fg)] max-w-lg leading-relaxed">
-              Software engineer building Laravel APIs, Flutter apps and cloud tools. Open to international remote work and relocation.
+              Backend / Platform Engineer — Laravel/PHP APIs, PostgreSQL, Redis and Linux deployment, with Flutter integration as a secondary skill. Open to international remote work and relocation.
             </p>
           </div>
 
@@ -65,10 +65,12 @@ export default function Footer() {
               <li><Link href="/#projects" className="hover:text-[var(--fg-page)] transition-colors">Selected Work</Link></li>
               <li><Link href="/#services" className="hover:text-[var(--fg-page)] transition-colors">Services</Link></li>
               <li><Link href="/#pricing" className="hover:text-[var(--fg-page)] transition-colors">Sprint Pricing</Link></li>
-              <li><Link href="/#blog" className="hover:text-[var(--fg-page)] transition-colors">Technical Writing</Link></li>
+              <li><Link href="/#case-studies" className="hover:text-[var(--fg-page)] transition-colors">Case Studies</Link></li>
+              <li><Link href="/resume" className="hover:text-[var(--fg-page)] transition-colors">Resume</Link></li>
+              <li><Link href="/hire" className="hover:text-[var(--fg-page)] transition-colors">Hire Me</Link></li>
               <li>
                 <a 
-                  href="/Raman-Daksh.pdf" 
+                  href="/Raman-Daksh-Backend-Engineer.pdf" 
                   target="_blank" 
                   rel="noopener noreferrer" 
                   className="hover:text-[var(--accent)] font-semibold text-[var(--fg-page)] transition-colors inline-flex items-center gap-1"

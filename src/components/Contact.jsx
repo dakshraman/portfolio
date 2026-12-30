@@ -39,7 +39,7 @@ export default function Contact() {
     { id: '< $3,000', label: '< $3,000' },
     { id: '$3,000 – $6,000', label: '$3,000 – $6,000' },
     { id: '$6,000 – $15,000+', label: '$6,000 – $15,000+' },
-    { id: 'Hourly / Retainer ($45–$65/hr)', label: 'Hourly ($45–$65/hr)' },
+    { id: 'Weekly embedded (quoted in writing)', label: 'Weekly embedded' },
   ];
 
   const timelineList = [

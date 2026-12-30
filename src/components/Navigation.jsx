@@ -9,7 +9,7 @@ const destinations = {
   highlights: 'Work',
   experience: 'Experience',
   about: 'Skills',
-  blog: 'Writing',
+  'case-studies': 'Case Studies',
   services: 'Services',
   process: 'Process',
   pricing: 'Pricing',
@@ -65,6 +65,8 @@ export default function Navigation() {
               {label}
             </Link>
           ))}
+          <Link href="/resume" onClick={() => setOpen(false)}>Resume</Link>
+          <Link href="/hire" onClick={() => setOpen(false)}>Hire</Link>
         </div>
         <div className="flex items-center gap-3">
           <ThemeToggle />

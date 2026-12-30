@@ -9,3 +9,9 @@
   from = "/api/contact"
   to = "/.netlify/functions/contact"
   status = 200
+
+[[redirects]]
+  from = "/Raman-Daksh.pdf"
+  to = "/Raman-Daksh-Backend-Engineer.pdf"
+  status = 301
+  force = true

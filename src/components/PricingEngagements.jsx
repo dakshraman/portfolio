@@ -312,18 +312,18 @@ export default function PricingEngagements() {
                     Embed a backend/platform engineer (Laravel/PHP, Linux deployment) into your team for roadmap features and refactoring, with reviewed pull requests.
                   </p>
 
-                  {/* Hourly / Weekly Rates */}
+                  {/* Weekly embedded rate — quoted, no hourly rate card */}
                   <div className="p-5 rounded-2xl bg-black/[0.03] dark:bg-white/[0.04] border border-[var(--subtle-border)] mb-7">
                     <div className="flex items-baseline gap-2">
                       <span className="text-3xl sm:text-4xl font-extrabold font-mono text-[var(--fg-page)]">
-                        {formatPrice(45)} – {formatPrice(65)}
+                        Weekly rate
                       </span>
                       <span className="text-sm text-[var(--muted-fg)] font-mono">
-                        / hour
+                        quoted in writing
                       </span>
                     </div>
                     <div className="text-xs text-[var(--muted-fg)] mt-1.5">
-                      Flexible packages from 10 to 30 hours per week · Billed weekly with tracked time logs
+                      Flexible capacity from 10 to 30 hours per week · Fixed weekly rate agreed in writing before starting — no hourly rate card
                     </div>
                   </div>
 
@@ -379,7 +379,7 @@ export default function PricingEngagements() {
                     Estimate Your Weekly Block
                   </h3>
                   <p className="text-xs text-[var(--muted-fg)] leading-relaxed mb-6">
-                    Adjust the weekly hours below to estimate the budget and output for an embedded engineering sprint.
+                    Adjust the weekly hours below to plan capacity and output for an embedded engineering sprint. The weekly rate is quoted in writing against scope.
                   </p>
 
                   {/* Slider Control */}
@@ -408,9 +408,9 @@ export default function PricingEngagements() {
                     </div>
 
                     <div className="mt-4 pt-3 border-t border-[var(--subtle-border)] flex items-center justify-between">
-                      <span className="text-xs text-[var(--muted-fg)]">Estimated Weekly Cost:</span>
-                      <span className="font-mono font-bold text-lg text-[var(--fg-page)]">
-                        {formatPrice(selectedHours * 50)} – {formatPrice(selectedHours * 60)}
+                      <span className="text-xs text-[var(--muted-fg)]">Engagement model:</span>
+                      <span className="font-mono font-bold text-base text-[var(--fg-page)]">
+                        Fixed weekly rate, quoted in writing
                       </span>
                     </div>
                   </div>
