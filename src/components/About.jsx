@@ -46,7 +46,7 @@ export default function About() {
             <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-[var(--fg-page)]">About me</h2>
           </div>
           <p className="text-sm text-[var(--muted-fg)] max-w-md">
-            Backend and full-stack engineering, mobile app development and independent developer tools.
+            Backend/platform engineering first; Flutter integration and independent developer tools second.
           </p>
         </div>
 
@@ -86,7 +86,7 @@ export default function About() {
                   AI-assisted, human-owned
                 </h4>
                 <p className="text-xs text-[var(--muted-fg)] mt-1 leading-relaxed">
-                  Use AI for exploration, implementation and debugging; review the output, test behavior and take responsibility for the result.
+                  AI assists implementation; I own the result — PHPUnit/Pest feature tests, a review checklist (auth, validation, N+1s), query profiling, and rollback notes on deploys.
                 </p>
               </div>
             </div>
@@ -96,9 +96,9 @@ export default function About() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 mb-10">
           {[
             ['Backend & APIs', 'PHP, Laravel, REST APIs, Sanctum/JWT, queues, WebSockets'],
-            ['Mobile & Web', 'Flutter, Dart, JavaScript, TypeScript, React, Vue.js'],
+            ['Flutter Integration (Secondary)', 'Flutter, Dart, API contracts, offline-first SQLite'],
             ['Data & Deployment', 'PostgreSQL, MySQL, Redis, PostGIS, SQLite, Linux, Docker, Nginx, Git, CI/CD'],
-            ['Independent Projects', 'Go, Next.js, Node.js, Bun, AI-assisted developer tools'],
+            ['Independent Projects', 'Go, Next.js, TypeScript developer tools (CloudDeck, Devkit)'],
           ].map(([title, detail]) => (
             <div key={title} className="bento-card p-5">
               <h3 className="text-sm font-semibold text-[var(--fg-page)] mb-2">{title}</h3>

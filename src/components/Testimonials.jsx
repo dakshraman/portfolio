@@ -11,6 +11,7 @@ const projectTags = [
 ];
 
 export default function Testimonials() {
+  if (!testimonials.length) return null;
   return (
     <section id="testimonials" className="py-20 md:py-32 relative">
       <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-12">

@@ -234,13 +234,13 @@ ${formState.message}
                 </h3>
 
                 <p className="text-xs sm:text-sm text-[var(--muted-fg)] leading-relaxed">
-                  Every project is handled personally — from database schema and architecture to pixel-perfect Flutter UI. No junior handoffs or agency overhead.
+                  Every project is handled personally — database schema, API and deployment. No handoffs or agency overhead.
                 </p>
 
                 <div className="space-y-3 pt-2">
                   <div className="flex items-center gap-2.5 text-xs text-[var(--fg-page)]">
                     <Check className="w-4 h-4 text-emerald-500 shrink-0" />
-                    <span>Guaranteed response within 12–24 hours</span>
+                    <span>Response within 1–2 business days</span>
                   </div>
                   <div className="flex items-center gap-2.5 text-xs text-[var(--fg-page)]">
                     <Check className="w-4 h-4 text-emerald-500 shrink-0" />

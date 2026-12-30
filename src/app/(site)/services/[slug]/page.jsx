@@ -21,7 +21,7 @@ export async function generateMetadata({ params }) {
     title: `Hire Freelance ${roleTitle}`,
     description:
       service.seoDescription ||
-      `Hire Raman Daksh for freelance ${service.title.toLowerCase()}. ${service.description} Fast turnaround, scalable architecture, and guaranteed 30-day bug warranty.`,
+      `${service.title} by Raman Daksh, Backend / Platform Engineer. ${service.description}`,
     keywords: [
       `Freelance ${service.title}`,
       `Hire ${roleTitle}`,
@@ -197,7 +197,7 @@ export default async function ServicePage({ params }) {
               No Agency Overhead
             </h3>
             <p className="text-xs sm:text-sm text-[var(--muted-fg)] leading-relaxed">
-              Work 1-on-1 with a senior engineer who writes and deploys the code. Faster iterations and complete transparency.
+              Work 1-on-1 with the engineer who writes and deploys the code, with tests and review notes in the open.
             </p>
           </div>
 

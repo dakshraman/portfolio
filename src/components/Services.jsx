@@ -15,11 +15,11 @@ const serviceIcons = {
 
 export default function Services() {
   // 2 Primary Flagship Pillars
-  const primaryServices = services.filter((s) => s.slug === 'laravel-development' || s.slug === 'flutter-app-development');
+  const primaryServices = services.filter((s) => s.slug === 'laravel-development' || s.slug === 'devops');
 
   // 4 Specialized Engineering Disciplines
   const specializedServices = services.filter(
-    (s) => s.slug === 'api-design-development' || s.slug === 'devops' || s.slug === 'system-architecture' || s.slug === 'it-consulting'
+    (s) => s.slug === 'flutter-app-development' || s.slug === 'it-consulting'
   );
 
   return (
@@ -30,7 +30,7 @@ export default function Services() {
           <div>
             <h2 className="text-3xl sm:text-5xl font-bold tracking-tight text-[var(--fg-page)] leading-tight">What I build</h2>
           </div>
-          <p className="text-sm sm:text-base text-[var(--muted-fg)] max-w-md leading-relaxed font-normal">I work directly with your team on Laravel backends, Flutter apps, APIs and cloud infrastructure.</p>
+          <p className="text-sm sm:text-base text-[var(--muted-fg)] max-w-md leading-relaxed font-normal">Backend/platform core: Laravel APIs and Linux deployment. Flutter integration and codebase audits as secondary work.</p>
         </div>
 
         {/* 2-Tier Balanced Bento Hierarchy */}

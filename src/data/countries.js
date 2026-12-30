@@ -10,7 +10,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "AX",
@@ -20,7 +20,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "AL",
@@ -30,7 +30,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "DZ",
@@ -40,7 +40,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "AS",
@@ -50,7 +50,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "AD",
@@ -60,7 +60,7 @@ export const ALL_COUNTRIES = [
     "symbol": "€",
     "rate": 0.92,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "AO",
@@ -70,7 +70,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "AI",
@@ -80,7 +80,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "AQ",
@@ -90,7 +90,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "AG",
@@ -100,7 +100,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "AR",
@@ -110,7 +110,7 @@ export const ALL_COUNTRIES = [
     "symbol": "ARS$",
     "rate": 1020,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "AM",
@@ -120,7 +120,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "AW",
@@ -130,7 +130,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "AU",
@@ -140,7 +140,7 @@ export const ALL_COUNTRIES = [
     "symbol": "A$",
     "rate": 1.53,
     "primaryTz": "Australia/Sydney",
-    "overlap": "4–6h morning overlap (AEST/AWST)"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "AT",
@@ -150,7 +150,7 @@ export const ALL_COUNTRIES = [
     "symbol": "€",
     "rate": 0.92,
     "primaryTz": "Europe/Vienna",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "AZ",
@@ -160,7 +160,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "BS",
@@ -170,7 +170,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "BH",
@@ -180,7 +180,7 @@ export const ALL_COUNTRIES = [
     "symbol": "BD",
     "rate": 0.38,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "BD",
@@ -190,7 +190,7 @@ export const ALL_COUNTRIES = [
     "symbol": "৳",
     "rate": 120,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "BB",
@@ -200,7 +200,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "BY",
@@ -210,7 +210,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "BE",
@@ -220,7 +220,7 @@ export const ALL_COUNTRIES = [
     "symbol": "€",
     "rate": 0.92,
     "primaryTz": "Europe/Brussels",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "BZ",
@@ -230,7 +230,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "BJ",
@@ -240,7 +240,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "BM",
@@ -250,7 +250,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "BT",
@@ -260,7 +260,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "BO",
@@ -270,7 +270,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "BA",
@@ -280,7 +280,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "BW",
@@ -290,7 +290,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "BV",
@@ -300,7 +300,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "BR",
@@ -310,7 +310,7 @@ export const ALL_COUNTRIES = [
     "symbol": "R$",
     "rate": 5.8,
     "primaryTz": "America/Sao_Paulo",
-    "overlap": "4–5h daily overlap (BRT)"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "IO",
@@ -320,7 +320,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "VG",
@@ -330,7 +330,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "BN",
@@ -340,7 +340,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "BG",
@@ -350,7 +350,7 @@ export const ALL_COUNTRIES = [
     "symbol": "лв",
     "rate": 1.8,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "BF",
@@ -360,7 +360,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "BI",
@@ -370,7 +370,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "KH",
@@ -380,7 +380,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "CM",
@@ -390,7 +390,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "CA",
@@ -400,7 +400,7 @@ export const ALL_COUNTRIES = [
     "symbol": "CA$",
     "rate": 1.38,
     "primaryTz": "America/Toronto",
-    "overlap": "4–5h live daily overlap (EST/PST)"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "CV",
@@ -410,7 +410,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "BQ",
@@ -420,7 +420,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "KY",
@@ -430,7 +430,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "CF",
@@ -440,7 +440,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "TD",
@@ -450,7 +450,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "CL",
@@ -460,7 +460,7 @@ export const ALL_COUNTRIES = [
     "symbol": "CLP$",
     "rate": 970,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "CN",
@@ -470,7 +470,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "CX",
@@ -480,7 +480,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "CC",
@@ -490,7 +490,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "CO",
@@ -500,7 +500,7 @@ export const ALL_COUNTRIES = [
     "symbol": "COL$",
     "rate": 4400,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "KM",
@@ -510,7 +510,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "CG",
@@ -520,7 +520,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "CD",
@@ -530,7 +530,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "CK",
@@ -540,7 +540,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "CR",
@@ -550,7 +550,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "CI",
@@ -560,7 +560,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "HR",
@@ -570,7 +570,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "CU",
@@ -580,7 +580,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "CW",
@@ -590,7 +590,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "CY",
@@ -600,7 +600,7 @@ export const ALL_COUNTRIES = [
     "symbol": "€",
     "rate": 0.92,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "CZ",
@@ -610,7 +610,7 @@ export const ALL_COUNTRIES = [
     "symbol": "Kč",
     "rate": 23.8,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "DK",
@@ -620,7 +620,7 @@ export const ALL_COUNTRIES = [
     "symbol": "kr",
     "rate": 6.9,
     "primaryTz": "Europe/Copenhagen",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "DJ",
@@ -630,7 +630,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "DM",
@@ -640,7 +640,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "DO",
@@ -650,7 +650,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "EC",
@@ -660,7 +660,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "EG",
@@ -670,7 +670,7 @@ export const ALL_COUNTRIES = [
     "symbol": "E£",
     "rate": 49.5,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "SV",
@@ -680,7 +680,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "GQ",
@@ -690,7 +690,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "ER",
@@ -700,7 +700,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "EE",
@@ -710,7 +710,7 @@ export const ALL_COUNTRIES = [
     "symbol": "€",
     "rate": 0.92,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "SZ",
@@ -720,7 +720,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "ET",
@@ -730,7 +730,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "FK",
@@ -740,7 +740,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "FO",
@@ -750,7 +750,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "FJ",
@@ -760,7 +760,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "FI",
@@ -770,7 +770,7 @@ export const ALL_COUNTRIES = [
     "symbol": "€",
     "rate": 0.92,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "FR",
@@ -780,7 +780,7 @@ export const ALL_COUNTRIES = [
     "symbol": "€",
     "rate": 0.92,
     "primaryTz": "Europe/Paris",
-    "overlap": "5–6h direct afternoon overlap (CET/CEST)"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "GF",
@@ -790,7 +790,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "PF",
@@ -800,7 +800,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "TF",
@@ -810,7 +810,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "GA",
@@ -820,7 +820,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "GM",
@@ -830,7 +830,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "GE",
@@ -840,7 +840,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "DE",
@@ -850,7 +850,7 @@ export const ALL_COUNTRIES = [
     "symbol": "€",
     "rate": 0.92,
     "primaryTz": "Europe/Berlin",
-    "overlap": "5–6h direct afternoon overlap (CET/CEST)"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "GH",
@@ -860,7 +860,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "GI",
@@ -870,7 +870,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "GR",
@@ -880,7 +880,7 @@ export const ALL_COUNTRIES = [
     "symbol": "€",
     "rate": 0.92,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "GL",
@@ -890,7 +890,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "GD",
@@ -900,7 +900,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "GP",
@@ -910,7 +910,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "GU",
@@ -920,7 +920,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "GT",
@@ -930,7 +930,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "GG",
@@ -940,7 +940,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "GN",
@@ -950,7 +950,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "GW",
@@ -960,7 +960,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "GY",
@@ -970,7 +970,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "HT",
@@ -980,7 +980,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "HM",
@@ -990,7 +990,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "HN",
@@ -1000,7 +1000,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "HK",
@@ -1010,7 +1010,7 @@ export const ALL_COUNTRIES = [
     "symbol": "HK$",
     "rate": 7.78,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "HU",
@@ -1020,7 +1020,7 @@ export const ALL_COUNTRIES = [
     "symbol": "Ft",
     "rate": 380,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "IS",
@@ -1030,7 +1030,7 @@ export const ALL_COUNTRIES = [
     "symbol": "kr",
     "rate": 138,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "IN",
@@ -1050,7 +1050,7 @@ export const ALL_COUNTRIES = [
     "symbol": "Rp",
     "rate": 15800,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "IR",
@@ -1060,7 +1060,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "IQ",
@@ -1070,7 +1070,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "IE",
@@ -1080,7 +1080,7 @@ export const ALL_COUNTRIES = [
     "symbol": "€",
     "rate": 0.92,
     "primaryTz": "Europe/Dublin",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "IM",
@@ -1090,7 +1090,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "IL",
@@ -1100,7 +1100,7 @@ export const ALL_COUNTRIES = [
     "symbol": "₪",
     "rate": 3.7,
     "primaryTz": "Asia/Jerusalem",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "IT",
@@ -1110,7 +1110,7 @@ export const ALL_COUNTRIES = [
     "symbol": "€",
     "rate": 0.92,
     "primaryTz": "Europe/Rome",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "JM",
@@ -1120,7 +1120,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "JP",
@@ -1130,7 +1130,7 @@ export const ALL_COUNTRIES = [
     "symbol": "¥",
     "rate": 154,
     "primaryTz": "Asia/Tokyo",
-    "overlap": "5–6h direct overlap (JST)"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "JE",
@@ -1140,7 +1140,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "JO",
@@ -1150,7 +1150,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "KZ",
@@ -1160,7 +1160,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "KE",
@@ -1170,7 +1170,7 @@ export const ALL_COUNTRIES = [
     "symbol": "KSh",
     "rate": 130,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "KI",
@@ -1180,7 +1180,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "KW",
@@ -1190,7 +1190,7 @@ export const ALL_COUNTRIES = [
     "symbol": "KD",
     "rate": 0.31,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "KG",
@@ -1200,7 +1200,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "LA",
@@ -1210,7 +1210,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "LV",
@@ -1220,7 +1220,7 @@ export const ALL_COUNTRIES = [
     "symbol": "€",
     "rate": 0.92,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "LB",
@@ -1230,7 +1230,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "LS",
@@ -1240,7 +1240,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "LR",
@@ -1250,7 +1250,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "LY",
@@ -1260,7 +1260,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "LI",
@@ -1270,7 +1270,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "LT",
@@ -1280,7 +1280,7 @@ export const ALL_COUNTRIES = [
     "symbol": "€",
     "rate": 0.92,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "LU",
@@ -1290,7 +1290,7 @@ export const ALL_COUNTRIES = [
     "symbol": "€",
     "rate": 0.92,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "MO",
@@ -1300,7 +1300,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "MG",
@@ -1310,7 +1310,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "MW",
@@ -1320,7 +1320,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "MY",
@@ -1330,7 +1330,7 @@ export const ALL_COUNTRIES = [
     "symbol": "RM",
     "rate": 4.45,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "MV",
@@ -1340,7 +1340,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "ML",
@@ -1350,7 +1350,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "MT",
@@ -1360,7 +1360,7 @@ export const ALL_COUNTRIES = [
     "symbol": "€",
     "rate": 0.92,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "MH",
@@ -1370,7 +1370,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "MQ",
@@ -1380,7 +1380,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "MR",
@@ -1390,7 +1390,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "MU",
@@ -1400,7 +1400,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "YT",
@@ -1410,7 +1410,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "MX",
@@ -1420,7 +1420,7 @@ export const ALL_COUNTRIES = [
     "symbol": "Mex$",
     "rate": 20.4,
     "primaryTz": "America/Mexico_City",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "FM",
@@ -1430,7 +1430,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "MD",
@@ -1440,7 +1440,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "MC",
@@ -1450,7 +1450,7 @@ export const ALL_COUNTRIES = [
     "symbol": "€",
     "rate": 0.92,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "MN",
@@ -1460,7 +1460,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "ME",
@@ -1470,7 +1470,7 @@ export const ALL_COUNTRIES = [
     "symbol": "€",
     "rate": 0.92,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "MS",
@@ -1480,7 +1480,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "MA",
@@ -1490,7 +1490,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "MZ",
@@ -1500,7 +1500,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "MM",
@@ -1510,7 +1510,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "NA",
@@ -1520,7 +1520,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "NR",
@@ -1530,7 +1530,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "NP",
@@ -1540,7 +1540,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "NL",
@@ -1550,7 +1550,7 @@ export const ALL_COUNTRIES = [
     "symbol": "€",
     "rate": 0.92,
     "primaryTz": "Europe/Amsterdam",
-    "overlap": "5–6h direct afternoon overlap (CET/CEST)"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "NC",
@@ -1560,7 +1560,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "NZ",
@@ -1570,7 +1570,7 @@ export const ALL_COUNTRIES = [
     "symbol": "NZ$",
     "rate": 1.68,
     "primaryTz": "Pacific/Auckland",
-    "overlap": "4+ hours daily overlap (NZST)"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "NI",
@@ -1580,7 +1580,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "NE",
@@ -1590,7 +1590,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "NG",
@@ -1600,7 +1600,7 @@ export const ALL_COUNTRIES = [
     "symbol": "₦",
     "rate": 1650,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "NU",
@@ -1610,7 +1610,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "NF",
@@ -1620,7 +1620,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "KP",
@@ -1630,7 +1630,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "MK",
@@ -1640,7 +1640,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "MP",
@@ -1650,7 +1650,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "NO",
@@ -1660,7 +1660,7 @@ export const ALL_COUNTRIES = [
     "symbol": "kr",
     "rate": 10.9,
     "primaryTz": "Europe/Oslo",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "OM",
@@ -1670,7 +1670,7 @@ export const ALL_COUNTRIES = [
     "symbol": "OMR",
     "rate": 0.385,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "PK",
@@ -1680,7 +1680,7 @@ export const ALL_COUNTRIES = [
     "symbol": "Rs",
     "rate": 278,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "PW",
@@ -1690,7 +1690,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "PS",
@@ -1700,7 +1700,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "PA",
@@ -1710,7 +1710,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "PG",
@@ -1720,7 +1720,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "PY",
@@ -1730,7 +1730,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "PE",
@@ -1740,7 +1740,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "PH",
@@ -1750,7 +1750,7 @@ export const ALL_COUNTRIES = [
     "symbol": "₱",
     "rate": 58.5,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "PN",
@@ -1760,7 +1760,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "PL",
@@ -1770,7 +1770,7 @@ export const ALL_COUNTRIES = [
     "symbol": "zł",
     "rate": 4.05,
     "primaryTz": "Europe/Warsaw",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "PT",
@@ -1780,7 +1780,7 @@ export const ALL_COUNTRIES = [
     "symbol": "€",
     "rate": 0.92,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "PR",
@@ -1790,7 +1790,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "QA",
@@ -1800,7 +1800,7 @@ export const ALL_COUNTRIES = [
     "symbol": "QR",
     "rate": 3.64,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "RE",
@@ -1810,7 +1810,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "RO",
@@ -1820,7 +1820,7 @@ export const ALL_COUNTRIES = [
     "symbol": "lei",
     "rate": 4.6,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "RU",
@@ -1830,7 +1830,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "RW",
@@ -1840,7 +1840,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "WS",
@@ -1850,7 +1850,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "SM",
@@ -1860,7 +1860,7 @@ export const ALL_COUNTRIES = [
     "symbol": "€",
     "rate": 0.92,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "ST",
@@ -1870,7 +1870,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "SA",
@@ -1880,7 +1880,7 @@ export const ALL_COUNTRIES = [
     "symbol": "SAR",
     "rate": 3.75,
     "primaryTz": "Asia/Riyadh",
-    "overlap": "6+ hours direct overlap (AST)"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "SN",
@@ -1890,7 +1890,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "RS",
@@ -1900,7 +1900,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "SC",
@@ -1910,7 +1910,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "SL",
@@ -1920,7 +1920,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "SG",
@@ -1930,7 +1930,7 @@ export const ALL_COUNTRIES = [
     "symbol": "S$",
     "rate": 1.34,
     "primaryTz": "Asia/Singapore",
-    "overlap": "6+ hours direct overlap (SGT)"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "SX",
@@ -1940,7 +1940,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "SK",
@@ -1950,7 +1950,7 @@ export const ALL_COUNTRIES = [
     "symbol": "€",
     "rate": 0.92,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "SI",
@@ -1960,7 +1960,7 @@ export const ALL_COUNTRIES = [
     "symbol": "€",
     "rate": 0.92,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "SB",
@@ -1970,7 +1970,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "SO",
@@ -1980,7 +1980,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "ZA",
@@ -1990,7 +1990,7 @@ export const ALL_COUNTRIES = [
     "symbol": "R",
     "rate": 18.2,
     "primaryTz": "Africa/Johannesburg",
-    "overlap": "6+ hours direct overlap (SAST)"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "GS",
@@ -2000,7 +2000,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "KR",
@@ -2010,7 +2010,7 @@ export const ALL_COUNTRIES = [
     "symbol": "₩",
     "rate": 1390,
     "primaryTz": "Asia/Seoul",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "SS",
@@ -2020,7 +2020,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "ES",
@@ -2030,7 +2030,7 @@ export const ALL_COUNTRIES = [
     "symbol": "€",
     "rate": 0.92,
     "primaryTz": "Europe/Madrid",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "LK",
@@ -2040,7 +2040,7 @@ export const ALL_COUNTRIES = [
     "symbol": "Rs",
     "rate": 295,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "BL",
@@ -2050,7 +2050,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "SH",
@@ -2060,7 +2060,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "KN",
@@ -2070,7 +2070,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "LC",
@@ -2080,7 +2080,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "MF",
@@ -2090,7 +2090,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "PM",
@@ -2100,7 +2100,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "VC",
@@ -2110,7 +2110,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "SD",
@@ -2120,7 +2120,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "SR",
@@ -2130,7 +2130,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "SJ",
@@ -2140,7 +2140,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "SE",
@@ -2150,7 +2150,7 @@ export const ALL_COUNTRIES = [
     "symbol": "kr",
     "rate": 10.8,
     "primaryTz": "Europe/Stockholm",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "CH",
@@ -2160,7 +2160,7 @@ export const ALL_COUNTRIES = [
     "symbol": "CHF",
     "rate": 0.88,
     "primaryTz": "Europe/Zurich",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "SY",
@@ -2170,7 +2170,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "TW",
@@ -2180,7 +2180,7 @@ export const ALL_COUNTRIES = [
     "symbol": "NT$",
     "rate": 32.5,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "TJ",
@@ -2190,7 +2190,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "TZ",
@@ -2200,7 +2200,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "TH",
@@ -2210,7 +2210,7 @@ export const ALL_COUNTRIES = [
     "symbol": "฿",
     "rate": 34.5,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "TL",
@@ -2220,7 +2220,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "TG",
@@ -2230,7 +2230,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "TK",
@@ -2240,7 +2240,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "TO",
@@ -2250,7 +2250,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "TT",
@@ -2260,7 +2260,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "TN",
@@ -2270,7 +2270,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "TR",
@@ -2280,7 +2280,7 @@ export const ALL_COUNTRIES = [
     "symbol": "₺",
     "rate": 35.2,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "TM",
@@ -2290,7 +2290,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "TC",
@@ -2300,7 +2300,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "TV",
@@ -2310,7 +2310,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "UM",
@@ -2320,7 +2320,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "VI",
@@ -2330,7 +2330,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "UG",
@@ -2340,7 +2340,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "UA",
@@ -2350,7 +2350,7 @@ export const ALL_COUNTRIES = [
     "symbol": "₴",
     "rate": 41.5,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "AE",
@@ -2360,7 +2360,7 @@ export const ALL_COUNTRIES = [
     "symbol": "AED",
     "rate": 3.67,
     "primaryTz": "Asia/Dubai",
-    "overlap": "6+ hours direct overlap (GST)"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "GB",
@@ -2370,7 +2370,7 @@ export const ALL_COUNTRIES = [
     "symbol": "£",
     "rate": 0.79,
     "primaryTz": "Europe/London",
-    "overlap": "5–6h direct afternoon overlap (GMT/BST)"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "US",
@@ -2380,7 +2380,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "America/New_York",
-    "overlap": "4–5h live daily overlap (EST/PST)"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "UY",
@@ -2390,7 +2390,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "UZ",
@@ -2400,7 +2400,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "VU",
@@ -2410,7 +2410,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "VA",
@@ -2420,7 +2420,7 @@ export const ALL_COUNTRIES = [
     "symbol": "€",
     "rate": 0.92,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "VE",
@@ -2430,7 +2430,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "VN",
@@ -2440,7 +2440,7 @@ export const ALL_COUNTRIES = [
     "symbol": "₫",
     "rate": 25400,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "WF",
@@ -2450,7 +2450,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "EH",
@@ -2460,7 +2460,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "YE",
@@ -2470,7 +2470,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "ZM",
@@ -2480,7 +2480,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   },
   {
     "code": "ZW",
@@ -2490,7 +2490,7 @@ export const ALL_COUNTRIES = [
     "symbol": "$",
     "rate": 1,
     "primaryTz": "UTC",
-    "overlap": "Guaranteed 4h+ live synchronous overlap"
+    "overlap": "Async-first · agreed overlap window"
   }
 ];
 

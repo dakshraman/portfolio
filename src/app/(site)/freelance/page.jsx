@@ -1,18 +1,18 @@
 import Link from 'next/link';
 import { ArrowUpRight, ShieldCheck, Mail, Clock, Rocket } from 'lucide-react';
-import { siteConfig, services, testimonials } from '@/data/portfolio';
+import { siteConfig, services } from '@/data/portfolio';
 
 export const metadata = {
-  title: 'Hire Freelance Laravel & Flutter Developer',
+  title: 'Hire Backend / Platform Engineer (Laravel/PHP)',
   description:
-    'Hire Raman Daksh for freelance Laravel and Flutter development. Engineering partner for scalable backends, high-throughput APIs, and cross-platform apps.',
+    'Hire Raman Daksh, Backend / Platform Engineer: Laravel/PHP APIs, Linux deployment, codebase audits; Flutter integration secondary.',
   keywords: [
     'Hire Freelance Developer',
     'Hire Laravel Developer India',
     'Freelance Flutter Developer',
     'Full Stack Engineer',
     'Hire Remote Developer',
-    'Fractional CTO Laravel',
+    'Codebase Audit',
     'Dehradun Developer',
     'MVP Developer for Startups',
   ],
@@ -20,9 +20,9 @@ export const metadata = {
     canonical: 'https://dakshraman.in/freelance',
   },
   openGraph: {
-    title: 'Hire Freelance Laravel & Flutter Developer | Raman Daksh',
+    title: 'Hire Backend / Platform Engineer | Raman Daksh',
     description:
-      'Direct engineering partnerships with founders. High-performance Laravel backends, REST APIs, and Flutter mobile apps. 20+ products shipped.',
+      'Backend/platform engineering for founders: Laravel APIs, deployment and audits, with verifiable open-source projects.',
     url: 'https://dakshraman.in/freelance',
     images: [{ url: '/og.png', width: 1200, height: 630, alt: 'Hire Raman Daksh' }],
   },
@@ -35,11 +35,11 @@ const freelanceFaqs = [
   },
   {
     q: 'Do you work with clients in US, UK, and European timezones?',
-    a: 'Yes. Over 80% of my client base is international. I offer 3 to 4 hours of live synchronous daily overlap with EST/PST/GMT hours, paired with clear async Loom screen recordings and daily Slack/Discord standup reports.',
+    a: 'I work async-first from Dehradun, India (IST): written updates, recorded walkthroughs and reviewed pull requests, with a small agreed overlap window for meetings set per team. I do not promise fixed daily overlap with US hours.',
   },
   {
     q: 'What are your standard engagement models?',
-    a: 'I offer two transparent models: Fixed-Price Product Sprints (best for MVPs and scoped milestones with 30-day bug warranty) and Fractional Retainers ($45–$65/hour, 10–30 hours/week embedded into your engineering team).',
+    a: 'Fixed-price scoped milestones, or a weekly embedded rate agreed in writing before starting. No published hourly rate card.',
   },
   {
     q: 'What happens after the product is launched?',
@@ -95,10 +95,10 @@ export default function FreelancePage() {
         {/* Hero Banner */}
         <div className="max-w-4xl mb-16">
 
-          <h1 className="text-3xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-[var(--fg-page)] leading-[1.1] mb-6">Freelance Laravel and Flutter development</h1>
+          <h1 className="text-3xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-[var(--fg-page)] leading-[1.1] mb-6">Backend / platform engineering (Laravel/PHP)</h1>
 
           <p className="text-base sm:text-lg text-[var(--muted-fg)] leading-relaxed max-w-3xl mb-8">
-            Work directly with me to design your API, build your Laravel backend and ship your Flutter app on iOS and Android.
+            Work directly with me on your Laravel API and deployment; Flutter client integration where the project needs it.
           </p>
 
           <div className="flex flex-wrap items-center gap-3 sm:gap-4">
@@ -212,47 +212,20 @@ export default function FreelancePage() {
             <div className="bento-card p-8">
               <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[var(--muted-bg)] text-[var(--muted-fg)] text-xs font-mono font-bold uppercase tracking-wider mb-4 border border-[var(--subtle-border)]">
                 <Clock className="w-3.5 h-3.5" />
-                <span>Fractional Staff Engineer</span>
+                <span>Embedded Engineer</span>
               </div>
               <h3 className="text-2xl font-bold text-[var(--fg-page)] mb-2">Embedded Developer Retainer</h3>
               <p className="text-sm text-[var(--muted-fg)] mb-6 leading-relaxed">
-                Add senior technical capacity to your team. Work on roadmap features, refactoring critical bottlenecks, and reviewing PRs with daily async updates.
+                Add backend/platform capacity to your team. Work on roadmap features, refactoring critical bottlenecks, and reviewing PRs with daily async updates.
               </p>
               <div className="p-4 rounded-2xl bg-[var(--muted-bg)] border border-[var(--subtle-border)] mb-6">
-                <div className="text-2xl font-mono font-bold text-[var(--fg-page)]">$45 – $65 / hour</div>
-                <div className="text-xs text-[var(--muted-fg)] mt-1">10–30 hrs/week · Weekly billing · Cancel anytime</div>
+                <div className="text-2xl font-mono font-bold text-[var(--fg-page)]">Weekly rate</div>
+                <div className="text-xs text-[var(--muted-fg)] mt-1">Agreed in writing · Weekly billing · Cancel anytime</div>
               </div>
               <Link href="/#contact" className="w-full btn-ghost justify-center">
                 Check Retainer Availability
               </Link>
             </div>
-          </div>
-        </div>
-
-        {/* Client Endorsements */}
-        <div className="mb-20">
-          <div className="section-label mb-2">Verified Feedback</div>
-          <h2 className="text-2xl sm:text-3xl font-bold text-[var(--fg-page)] mb-8">
-            What Founders Say
-          </h2>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            {testimonials.map((t, idx) => (
-              <div key={idx} className="bento-card p-7 flex flex-col justify-between">
-                <p className="text-sm sm:text-base text-[var(--fg-page)] italic leading-relaxed mb-6">
-                  &ldquo;{t.quote}&rdquo;
-                </p>
-                <div className="flex items-center gap-3 pt-4 border-t border-[var(--subtle-border)]">
-                  <div className="w-9 h-9 rounded-full bg-[var(--accent)]/10 text-[var(--accent)] font-bold text-xs flex items-center justify-center">
-                    {t.avatar}
-                  </div>
-                  <div>
-                    <div className="text-sm font-semibold text-[var(--fg-page)]">{t.name}</div>
-                    <div className="text-xs text-[var(--muted-fg)] font-mono">{t.role}</div>
-                  </div>
-                </div>
-              </div>
-            ))}
           </div>
         </div>
 

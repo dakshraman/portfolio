@@ -14,7 +14,7 @@ export default function Experience() {
           </div>
           <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4">
             <p className="text-sm text-[var(--muted-fg)] max-w-md">
-              Professional software engineering experience since 2024, plus earlier technical operations experience.
+              Professional engineering since May 2024 (~2.5 years), plus an earlier reputation-management role. Titles and dates match LinkedIn.
             </p>
             <a
               href="/Raman-Daksh.pdf"

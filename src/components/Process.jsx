@@ -24,11 +24,11 @@ const steps = [
   },
   {
     number: '03',
-    title: 'Test under load',
+    title: 'Verify before release',
     duration: 'Week 4',
     description:
-      'Rigorous verification before production: database query profiling, API rate-limiting checks, security review using OWASP guidance, and cross-device testing on iOS & Android devices.',
-    deliverables: ['Security Review Findings', 'Stress-Tested API Pipelines', 'Automated Test Coverage'],
+      'Verification before production: PHPUnit/Pest feature tests, query profiling and N+1 checks, auth/rate-limit review, and a written rollback step. Performance numbers are only quoted where measured.',
+    deliverables: ['Feature Test Results', 'Query / N+1 Findings', 'Rollback Notes'],
     icon: ShieldCheck,
   },
   {

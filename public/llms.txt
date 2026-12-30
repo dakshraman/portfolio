@@ -1,44 +1,45 @@
-# Raman Daksh - Senior Freelance Laravel & Flutter Engineer
+# Raman Daksh — Backend / Platform Engineer
 
-> Senior freelance full-stack software engineer with 4+ years of production experience architecting scalable Laravel backends, high-concurrency REST APIs, and cross-platform Flutter iOS & Android applications for startups and product teams worldwide.
+> Backend / Platform Engineer with professional engineering experience since May 2024 (~2.5 years): Laravel/PHP REST APIs, MySQL/PostgreSQL, Redis queues, Linux deployment and open-source developer tools. Flutter app integration is a secondary skill. Based in Dehradun, India; async-first remote work with an agreed overlap window; open to visa-sponsored relocation.
 
-## Identity & Core Expertise
+## Identity
 
 - **Name**: Raman Daksh
-- **Role**: Senior Freelance Laravel & Flutter Developer / Systems Architect
-- **Location**: Dehradun, Uttarakhand, India (Working remotely worldwide with US, UK, and EU timezone overlap)
+- **Role**: Backend / Platform Engineer (Laravel/PHP, APIs, Linux deployment)
+- **Location**: Dehradun, Uttarakhand, India
 - **Email**: ramandaksh6161@gmail.com
 - **Website**: https://dakshraman.in
 - **GitHub**: https://github.com/dakshraman
 - **LinkedIn**: https://linkedin.com/in/dakshraman
-- **Telegram**: https://t.me/dakshraman
 
-## Core Engineering Disciplines
+## Experience (matches LinkedIn)
 
-- [Laravel Backend Architecture & APIs](https://dakshraman.in/services/laravel-development): Custom multi-tenant architectures, queue workers, Redis caching, payment gateway reconciliation, and resilient API transformers.
-- [Flutter Mobile App Development](https://dakshraman.in/services/flutter-app-development): Production-grade iOS and Android applications from a unified Dart codebase with BLoC state management, offline-first SQLite synchronization, and 60 FPS native feel.
-- [API Design & Integration](https://dakshraman.in/services/api-design-development): High-throughput RESTful endpoints with OAuth2/Sanctum authentication, strict schema validation, rate-limiting, and comprehensive Postman/OpenAPI contracts.
-- [DevOps & Cloud Systems](https://dakshraman.in/services/devops): Linux server hardening, Docker containerization, automated Let's Encrypt TLS certificates, CI/CD GitHub Actions, and high-availability cloud deployments.
-- [System Architecture](https://dakshraman.in/services/system-architecture): Microservices, database schema indexing, low-latency spatial indexing (PostGIS), and scalable distributed cloud topology.
-- [IT Consulting & Code Audits](https://dakshraman.in/services/it-consulting): Comprehensive codebase diagnostics, N+1 query elimination, security audits, and engineering team acceleration.
+- PHP Developer, Inside Softwares, Full-time, Dec 2025–Present, Dehradun, on-site
+- Laravel Developer, Ak Software Solutions, Full-time, Apr 2025–Nov 2025, on-site
+- Technology Executive, PEARL ORGANISATION, Full-time, May 2024–Apr 2025, Dehradun, on-site
+- Reputation Manager, ZENVISTA MEDITECH PRIVATE LIMITED, Full-time, May 2022–Nov 2022, Rudrapur (pre-engineering)
 
-## Featured Production Flagships
+## Core work
 
-- [CloudDeck](https://clouddeck.dakshraman.in) ([GitHub](https://github.com/dakshraman/clouddeck)): Lightweight, open-source cloud hosting control panel. Engineered with a Go daemon and Next.js frontend to idle under 50MB RAM while managing multi-PHP (8.1–8.4), automated Let's Encrypt TLS, MariaDB, Postfix/Dovecot, and PowerDNS.
-- [Borrow Nearby](https://borrownearby.in): Hyperlocal peer-to-peer mobile marketplace in production on iOS and Android. Features sub-50ms PostGIS geospatial queries, real-time WebSocket chat, and escrow protections.
-- [Devkit](https://devkit.dakshraman.in) ([GitHub](https://github.com/dakshraman/devkit)): Zero-dependency TypeScript utility toolkit. 1.4KB gzipped core for cryptographic tokens, type-inferred contract validation, and timing-attack-resistant comparisons.
-- [Advanced School ERP](https://erp-web-lctn.onrender.com/) ([GitHub](https://github.com/dakshraman/schoolerp-parent)): Enterprise campus operations management system built with Laravel, managing student admissions, automated report cards, Razorpay fee reconciliation, and 5-tier RBAC for 500+ active campus members.
-- [Laravel AI Debugger](https://github.com/dakshraman/laravel-ai-debugger): Open-source AI debugging assistant for Laravel applications (800+ GitHub stars).
+- [Backend APIs (Laravel/PHP)](https://dakshraman.in/services/laravel-development): REST APIs, auth/RBAC, queues, payments, webhooks — shipped with PHPUnit/Pest feature tests and query/N+1 checks.
+- [Platform & Deployment](https://dakshraman.in/services/devops): Linux/Nginx, Docker, CI/CD, TLS, documented rollback steps.
+- [Flutter Integration (secondary)](https://dakshraman.in/services/flutter-app-development): Flutter clients against documented APIs, offline-first caching where needed.
+- [Codebase & API Audit](https://dakshraman.in/services/it-consulting): query/N+1 profiling, auth and rate-limit review, prioritised fix list.
 
-## Technical Articles & Guides
+## How AI is used
 
-- [Building Scalable REST APIs with Laravel](https://dakshraman.in/blog/building-scalable-rest-apis-with-laravel): Architecture blueprint for high-performance Laravel APIs with Redis and queues.
-- [Flutter State Management: BLoC vs Provider](https://dakshraman.in/blog/flutter-state-management-bloc-vs-provider-2025): Performance benchmarks and architectural comparison for production mobile apps.
-- [Laravel Reverb vs Pusher vs Soketi](https://dakshraman.in/blog/laravel-reverb-vs-other-websockets): In-depth WebSocket benchmark and cost-per-connection breakdown.
-- [Laravel vs Django in 2025](https://dakshraman.in/blog/laravel-vs-django-2025): Practical comparison for startup MVP speed, concurrency, and operational maintenance.
+AI coding assistants help with implementation and debugging; output is human-owned: feature tests for changed behaviour, a code-review checklist (auth, validation, N+1 queries, error handling), query profiling before optimising, and rollback/incident notes on deploys. Performance numbers are only quoted where measured.
 
-## Hiring & Engagement Models
+## Verifiable projects
 
-- **Sprint MVP Model**: 3–5 week fixed-price deliverable milestone with guaranteed timeline, milestone payments, and 30-day complimentary post-launch bug warranty.
-- **Embedded Retainer**: $45–$65/hour (10–30 hours/week) direct technical partnership embedded into engineering teams.
-- **Inquiry & Scope**: Contact via [Contact Form](https://dakshraman.in/#contact) or email at ramandaksh6161@gmail.com.
+- [CloudDeck](https://clouddeck.dakshraman.in) ([GitHub](https://github.com/dakshraman/clouddeck)): open-source self-hosted hosting control panel (Go daemon + Next.js) managing 4 PHP runtime versions (8.1–8.4), MariaDB, Postfix/Dovecot email, PowerDNS and automated Let's Encrypt TLS.
+- [Borrow Nearby](https://borrownearby.in): neighbourhood lending marketplace — Flutter app (iOS/Android), Laravel API, PostGIS radius search, WebSocket chat, offline-first SQLite.
+- [Advanced School ERP](https://erp-web-lctn.onrender.com/): Laravel + PostgreSQL campus platform — admissions, fee reconciliation, gradebooks, payroll, 5-role RBAC.
+- [Laravel AI Debugger](https://github.com/dakshraman/laravel-ai-debugger): open-source CLI diagnostics with secret/PII sanitisation before external analysis.
+- [Laravel Browser Guard](https://github.com/dakshraman/laravel-browser-guard): open-source fingerprinting + Redis sliding-window rate-limit middleware.
+- [Devkit](https://devkit.dakshraman.in) ([GitHub](https://github.com/dakshraman/devkit)): TypeScript toolkit with 0 external runtime dependencies.
+
+## Engagement
+
+- Fixed-price scoped milestones, or a weekly embedded rate agreed in writing before starting. No published hourly rate card.
+- Contact: [contact form](https://dakshraman.in/#contact) or ramandaksh6161@gmail.com.

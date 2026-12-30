@@ -5,28 +5,28 @@ import { LocaleProvider } from '@/context/LocaleContext';
 
 export const metadata = {
   title: {
-    default: 'Raman Daksh | Software Engineer | Backend, Full-Stack & Mobile',
+    default: 'Raman Daksh | Backend / Platform Engineer',
     template: '%s | Raman Daksh',
   },
   description:
-    'Software engineer specializing in Laravel, PHP, Flutter, APIs, cloud developer tools and AI-assisted development. Open to international remote work and visa-sponsored relocation.',
+    'Backend / Platform Engineer (since May 2024): Laravel/PHP APIs, Linux deployment and developer tools; Flutter integration secondary. Async-first remote; open to visa-sponsored relocation.',
   keywords: [
     'Raman Daksh',
-    'Freelance Laravel Developer',
-    'Freelance Flutter Developer',
+    'Backend Platform Engineer',
+    'Laravel API Developer',
     'Software Engineer',
     'Backend Engineer',
     'AI-Assisted Software Development',
     'International Remote Software Engineer',
-    'Full Stack Developer',
+    'Platform Engineer',
     'REST API Architecture',
     'Flutter App Developer',
-    'DevOps Consultant',
-    'System Architect',
+    'Linux Deployment',
+    'Codebase Audit',
     'Cloud Deployment',
     'Dehradun Developer',
-    'Hire Laravel Developer',
-    'Hire Flutter Engineer',
+    'Hire Backend Engineer',
+    'Flutter API Integration',
   ],
   authors: [{ name: 'Raman Daksh' }],
   creator: 'Raman Daksh',
@@ -36,23 +36,23 @@ export const metadata = {
     locale: 'en_US',
     url: 'https://dakshraman.in',
     siteName: 'Raman Daksh',
-    title: 'Raman Daksh | Software Engineer | Backend, Full-Stack & Mobile',
+    title: 'Raman Daksh | Backend / Platform Engineer',
     description:
-      'Software engineer specializing in Laravel, Flutter, APIs, cloud tools and AI-assisted development. Open to international remote work and relocation.',
+      'Backend / Platform Engineer: Laravel/PHP APIs, Linux deployment, developer tools. Flutter integration secondary.',
     images: [
       {
         url: 'https://dakshraman.in/og.png',
         width: 1200,
         height: 630,
-        alt: 'Raman Daksh - Software Engineer',
+        alt: 'Raman Daksh - Backend / Platform Engineer',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Raman Daksh | Software Engineer | Backend, Full-Stack & Mobile',
+    title: 'Raman Daksh | Backend / Platform Engineer',
     description:
-      'Software engineer specializing in Laravel, Flutter, APIs, cloud tools and AI-assisted development. Open to international remote work and relocation.',
+      'Backend / Platform Engineer: Laravel/PHP APIs, Linux deployment, developer tools. Flutter integration secondary.',
     images: ['https://dakshraman.in/og.png'],
     creator: '@dakshraman',
   },
@@ -87,7 +87,7 @@ const rootJsonLdGraph = {
       name: 'Raman Daksh',
       alternateName: ['Raman Daksh Portfolio', 'dakshraman'],
       description:
-        'Software engineer building backend APIs, cross-platform mobile apps and cloud developer tools.',
+        'Backend / Platform Engineer building Laravel APIs, Linux deployment tooling and developer tools.',
       publisher: {
         '@id': 'https://dakshraman.in/#person',
       },
@@ -99,9 +99,9 @@ const rootJsonLdGraph = {
       name: 'Raman Daksh',
       url: 'https://dakshraman.in',
       image: 'https://dakshraman.in/og.png',
-      jobTitle: 'Software Engineer',
+      jobTitle: 'Backend / Platform Engineer',
       description:
-        'Software engineer with professional engineering experience since 2024. Focused on Laravel backend APIs, Flutter development, databases, Linux deployment and AI-assisted engineering.',
+        'Backend / Platform Engineer, professional engineering since May 2024 (~2.5 years). Laravel/PHP APIs, databases, Linux deployment; Flutter integration secondary.',
       email: 'ramandaksh6161@gmail.com',
       address: {
         '@type': 'PostalAddress',
@@ -176,7 +176,7 @@ const rootJsonLdGraph = {
               '@type': 'Service',
               name: 'Full-Cycle MVP Product Sprint (Laravel + Flutter)',
               description:
-                'Production-ready MVP development: high-concurrency Laravel backend, REST APIs, and native iOS & Android Flutter apps delivered in 3–5 weeks.',
+                'Scoped MVP development: Laravel backend and REST APIs, with Flutter client integration where needed.',
             },
           },
           {
@@ -194,7 +194,7 @@ const rootJsonLdGraph = {
               '@type': 'Service',
               name: 'Flutter Cross-Platform Mobile Apps',
               description:
-                'High-performance iOS and Android mobile app development with BLoC state management and offline-first storage.',
+                'Flutter iOS/Android integration against documented APIs, with offline-first storage where needed.',
             },
           },
           {

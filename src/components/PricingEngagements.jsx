@@ -177,7 +177,7 @@ export default function PricingEngagements() {
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-[var(--fg-page)]">
                       <div className="flex items-start gap-2">
                         <Check className="w-4 h-4 text-[var(--accent)] shrink-0 mt-0.5" />
-                        <span>Laravel scalable backend &amp; REST APIs</span>
+                        <span>Laravel backend &amp; REST APIs</span>
                       </div>
                       <div className="flex items-start gap-2">
                         <Check className="w-4 h-4 text-[var(--accent)] shrink-0 mt-0.5" />
@@ -309,7 +309,7 @@ export default function PricingEngagements() {
                     Fractional Staff Developer
                   </h3>
                   <p className="text-sm text-[var(--muted-fg)] leading-relaxed mb-6">
-                    Embed a senior Laravel and Flutter specialist into your team without the long hiring cycle or payroll overhead. Perfect for shipping roadmap features and refactoring critical infrastructure.
+                    Embed a backend/platform engineer (Laravel/PHP, Linux deployment) into your team for roadmap features and refactoring, with reviewed pull requests.
                   </p>
 
                   {/* Hourly / Weekly Rates */}

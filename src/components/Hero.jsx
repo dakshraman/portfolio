@@ -27,9 +27,9 @@ export default function Hero() {
       <div className="hero-grid">
         <div className="identity">
           <h1>Raman Daksh</h1>
-          <h2>Software Engineer | Backend, Full-Stack &amp; Mobile</h2>
+          <h2>Backend / Platform Engineer</h2>
           <p className="intro-copy">
-            I build Laravel APIs, Flutter apps and cloud tools, combining practical engineering with AI-assisted development.
+            Laravel/PHP APIs, Linux deployment and developer tools since May 2024 (~2.5 years). Flutter integration as a secondary skill.
           </p>
           <div className="hero-actions">
             <a href="#highlights" className="btn-primary">
@@ -48,7 +48,7 @@ export default function Hero() {
       </div>
       <div className="hero-foot">
         <div>
-          <strong>2024</strong> Engineering since
+          <strong>May 2024</strong> Engineering since (~2.5 yrs)
         </div>
         <div>
           <strong>MCA</strong> Computer Applications
